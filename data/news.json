@@ -1,6 +1,720 @@
 {
- "maj": "2026-11-29T14:07",
+ "maj": "2026-11-30T16:44",
  "articles": [
+  {
+   "id": "d5135f1cc1d281c0479aaa3fdd4cfd2f",
+   "titre": "Faut-il acheter la Renault 4 électrique la moins chère ? Notre essai sur 2 000 km",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/354329-faut-il-acheter-la-renault-4-electrique-la-moins-chere-notre-essai-sur-2-000-km/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-11-30T16:44",
+   "recap": "La Renault 4 E‑Tech électrique, version EV40 Évolution, 120 ch, 40 kWh, 29 990 € (prime possible jusqu’à 7 070 €), a été testée sur près de 2 000 km en Alsace et à Paris. Le design, inspiré de la 4L, est apprécié, tout comme le coffre de 420 L et l’habitacle lumineux. La consommation moyenne se situe entre 15,2 et 18 kWh/100 km, avec une autonomie WLTP annoncée de 308 km mais réelle de 240‑250 km à 10 °C. La recharge rapide atteint 80 % en 30 min, mais la batterie se décharge rapidement sur autoroute, rendant l’autonomie moins fiable que la MG4 Urban. Le prix est attractif pour une petite famille, mais les performances de batterie et la gestion de la charge restent des points faibles.",
+   "points_cles": [
+    "Design inspiré de la 4L, coffre de 420 L",
+    "Consommation moyenne 15‑18 kWh/100 km, autonomie réelle 240‑250 km",
+    "Recharge rapide 80 % en 30 min",
+    "Prix de 29 990 € (prime possible)",
+    "Performances de batterie moins fiables que la MG4 Urban"
+   ],
+   "mots_cles": [
+    "Renault 4 E‑Tech",
+    "Batterie 40 kWh",
+    "Consommation",
+    "Recharge rapide",
+    "Coffre 420 L"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "aa6731cc621566fc22df248381543525",
+   "titre": "Dans le Tarn, ce tracteur électrique débarque à une borne de recharge rapide ! À quelle puissance charge-t-il ?",
+   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/utilitaires/354143-dans-le-tarn-ce-tracteur-electrique-debarque-a-une-borne-de-recharge-rapide-a-quelle-puissance-charge-t-il/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-11-30T16:44",
+   "recap": "Un tracteur agricole Fendt e100 Vario a été photographié en train de se recharger à une borne publique du réseau Le Plein Tarnais dans le Tarn. Le véhicule possède une batterie de 100 kWh, comparable à celle de certains SUV électriques. Selon l’auteur de la photo, le tracteur a mis 58 minutes pour passer de 37 % à 100 % de charge, avec une puissance maximale théorique de 80 kW et un pic de 79 kW mesuré sur place. Fendt indique que 20 % à 80 % de charge peut être réalisé en 45 minutes, et que le tracteur peut également se brancher sur une borne AC jusqu’à 22 kW via une prise CCS. La scène soulève la question de l’adaptabilité des bornes publiques aux besoins agricoles, notamment en termes d’espace de stationnement et de durée de charge. Le constructeur annonce une autonomie pouvant atteindre cinq heures, mais celle-ci varie selon les tâches.",
+   "points_cles": [
+    "Tracteur Fendt e100 Vario rechargé à une borne publique",
+    "Batterie de 100 kWh, puissance de charge jusqu’à 80 kW",
+    "Charge de 20 % à 80 % en 45 minutes",
+    "Infrastructures publiques compatibles via CCS",
+    "Défis logistiques pour les tracteurs sur les bornes"
+   ],
+   "mots_cles": [
+    "Fendt e100 Vario",
+    "batterie 100 kWh",
+    "recharge rapide",
+    "Le Plein Tarnais",
+    "CCS"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "8b12aaf24b39af1dda5df196210036c3",
+   "titre": "Le BYD Whale n'est pas encore le monospace électrique dont les Européens rêvent",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354238-le-byd-whale-nest-pas-encore-le-monospace-electrique-dont-les-europeens-revent/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-11-30T16:44",
+   "recap": "Le BYD Whale est le troisième monospace électrique de BYD, présenté au salon de Guangzhou. Il mesure 5,27 m de long, 2 m de large et 1,92 m de haut, et est conçu principalement pour le marché chinois. Sa batterie offre 900 km d’autonomie (CLTC) ou environ 750 km (WLTP) et peut être rechargée de 10 % à 97 % en 9 minutes grâce à la technologie Flash Charge. Une version hybride rechargeable est également disponible, avec 400 km d’autonomie électrique. Le véhicule est plus grand et plus lourd que les modèles européens, ce qui limite son attractivité en Europe.",
+   "points_cles": [
+    "Monospace électrique de BYD présenté à Guangzhou",
+    "Dimensions 5,27 m × 2 m × 1,92 m, poids >2,5 t",
+    "Autonomie 900 km (CLTC) / 750 km (WLTP) et recharge Flash Charge 10–97 % en 9 min",
+    "Version hybride rechargeable avec 400 km d’autonomie électrique",
+    "Conçu principalement pour le marché chinois, moins adapté aux routes européennes"
+   ],
+   "mots_cles": [
+    "BYD Whale",
+    "monospace électrique",
+    "Flash Charge",
+    "autonomie 900 km",
+    "hybride rechargeable"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "463a7f54485e2e1431ba12fe4c9b82ef",
+   "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+   "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-11-30T16:43",
+   "recap": "Dario Amodei, dirigeant d’Anthropic, publie un plaidoyer appelant à encadrer légalement le développement des IA les plus puissantes. Il expose cinq principes : évaluation obligatoire des risques, tests publics, évaluateurs internes, délai de 60‑90 jours avant d’utiliser un nouveau modèle pour améliorer ses successeurs, et seuils de capacités au-delà desquels un modèle serait bloqué. Le texte souligne que l’autorégulation ne suffit pas, car une seule entreprise défectueuse pourrait mettre le public en danger. Amodei propose également des lois américaines (MATCH Act, AI OVERWATCH Act, Chip Security Act) pour renforcer les contrôles, notamment sur l’export de puces vers la Chine. Le document reste vague sur les agences, le financement et la définition des seuils de capacité, et il reste à voir quels acteurs de l’IA soutiendront ces mesures.",
+   "points_cles": [
+    "Amodei appelle à une législation stricte pour réguler les IA puissantes",
+    "Cinq principes clés : risques, tests, évaluateurs, délai d’amélioration, seuils de capacité",
+    "L’autorégulation est jugée insuffisante, un seul échec peut être catastrophique",
+    "Les propositions incluent des lois américaines ciblant l’export de puces",
+    "Les détails pratiques (agences, financement, seuils) restent flous"
+   ],
+   "mots_cles": [
+    "Dario Amodei",
+    "Anthropic",
+    "IA puissantes",
+    "législation",
+    "seuils de capacité"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0e46750398157a9a69595e781ff17366",
+   "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+   "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-11-30T16:43",
+   "recap": "Le LG G6 55\" OLED evo 2026 est proposé à 1 299 € sur Darty, soit une baisse de 489 € (≈27 %) par rapport à son prix de référence de 1 788 €. Le téléviseur, doté d’une dalle 4K UHD, d’une fréquence native de 120 Hz, de quatre ports HDMI 2.1, et du processeur α11 AI 4K Gen3, offre un contraste élevé, une luminosité améliorée grâce au Brightness Booster Ultra, et un traitement antireflet Premium. Il supporte Dolby Vision, HDR10, HLG, Dolby Atmos, AMD FreeSync, Nvidia G‑Sync, ALLM, et est compatible avec WebOS 26, Wi‑Fi 6E, Bluetooth 5.3, AirPlay et Google Cast. La promotion intervient juste avant les fêtes, période où les consommateurs cherchent à profiter de nouveaux écrans pour le cinéma et les jeux vidéo. Le texte suggère que cette remise constitue une bonne affaire pour les acheteurs potentiels.",
+   "points_cles": [
+    "LG G6 55\" OLED evo 2026 à 1 299 € (27 % de remise)",
+    "Dalle 4K UHD 120 Hz, HDMI 2.1, processeur α11 AI",
+    "Compatibilité Dolby Vision, HDR10, Dolby Atmos, FreeSync, G‑Sync",
+    "Promotion alignée avec les fêtes et le Cyber Monday",
+    "Bonne valeur pour cinéma et jeux vidéo"
+   ],
+   "mots_cles": [
+    "LG G6",
+    "OLED evo",
+    "Black Friday",
+    "Cyber Monday",
+    "HDMI 2.1",
+    "Dolby Vision"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "45fc13db6e3c71384938e5746aa9f750",
+   "titre": "DIRECT - Procès du financement libyen: Nicolas Sarkozy condamné à 5 ans de prison ferme",
+   "lien": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-11-30T16:42",
+   "recap": "Le tribunal d'appel a confirmé la condamnation de Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs, sans mandat de dépôt immédiat, ainsi qu’une amende de 100 000 € et une inéligibilité de cinq ans. Claude Guéant, également condamné à cinq ans de prison ferme, a vu son appartement confisqué et a reçu une interdiction de vote. Alexandre Djouhri, intermédiaire, a été condamné à cinq ans d’emprisonnement (deux ans ferme) et à 3 millions € d’amende, avec interdiction de gérer une entreprise. Les condamnés doivent verser 7 000 € à chaque famille de victimes de l’attentat du DC‑10, 24 000 € à chaque association de partie civile, et 5 millions € à l’État libyen. Les avocats de Sarkozy et Guéant ont annoncé un pourvoi en cassation, et la peine de prison est suspendue jusqu’à l’examen du recours, à l’exception de la privation de droits civiques. La cour a souligné que le comportement de Sarkozy a «fragilisé triplement les institutions françaises».",
+   "points_cles": [
+    "Sarkozy condamné à 5 ans de prison ferme, amende 100 000 € et inéligibilité 5 ans.",
+    "Guéant condamné à 5 ans de prison ferme, confiscation d’appartement et inéligibilité 5 ans.",
+    "Djouhri condamné à 5 ans d’emprisonnement (2 ans ferme), 3 millions € d’amende et interdiction de gérer entreprise 15 ans.",
+    "Condamnés doivent verser 7 000 € aux familles victimes, 24 000 € aux associations, 5 millions € à l’État libyen.",
+    "Pourvoi en cassation annoncé par les avocats de Sarkozy et Guéant.",
+    ""
+   ],
+   "mots_cles": [
+    "Sarkozy",
+    "Guéant",
+    "Djouhri",
+    "prison ferme",
+    "partie civile"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7f8e71d27720bd704128beccabf0b36d",
+   "titre": "Espagne: après sa percée aux législatives, Vox pose les conditions de son appui à la droite",
+   "lien": "https://www.rfi.fr/fr/europe/20261130-espagne-apr%C3%A8s-sa-perc%C3%A9e-aux-l%C3%A9gislatives-vox-pose-les-conditions-de-son-appui-%C3%A0-la-droite",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-11-30T16:42",
+   "recap": "Après les élections législatives espagnoles, le Parti populaire (PP) a remporté 134 sièges et Vox 52, faisant de Vox le partenaire indispensable pour une majorité absolue. Le leader de Vox, Santiago Abascal, a fixé deux conditions majeures pour soutenir le PP : la préférence nationale et la remigration des immigrés. Il exige également la dérégulation économique, des baisses fiscales, l'exclusion des sans-papiers du système de santé et la taxation des transferts d'argent à l'étranger. Le PP, dirigé par Alberto Núñez Feijóo, n’a pas encore entamé de négociations mais reste ouvert à toute formule d’alliance, tout en restant prudent face aux exigences d’extrême droite. Certaines de ces propositions ont déjà été intégrées dans des accords régionaux entre le PP et Vox.",
+   "points_cles": [
+    "PP gagne 134 sièges, Vox 52",
+    "Vox exige préférence nationale et remigration",
+    "PP reste ouvert mais prudent",
+    "Accords régionaux intègrent déjà la priorité nationale",
+    "Vox veut dérégulation et baisses fiscales"
+   ],
+   "mots_cles": [
+    "Vox",
+    "Parti populaire",
+    "préférence nationale",
+    "remigration",
+    "coalition"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "afcb9c12a445befbea096f9cc952f3d5",
+   "titre": "France: l'eurodéputée Rima Hassan condamnée à six de mois de prison avec sursis pour apologie du terrorisme",
+   "lien": "https://www.rfi.fr/fr/france/20261130-france-l-eurod%C3%A9put%C3%A9e-rima-hassan-condamn%C3%A9e-%C3%A0-six-de-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-11-30T16:42",
+   "recap": "L'eurodéputée LFI franco‑palestinienne Rima Hassan a été condamnée le 30 novembre à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme. La décision fait suite à un tweet publié en mars, citant un survivant d’un attentat meurtrier de 1972 à l’aéroport de Tel‑Aviv, et valorisant un « tueur ». Le tribunal correctionnel de Paris a jugé que la publication banalisait l’attentat et valorisait le meurtrier. Le parquet avait demandé dix mois de prison avec sursis et deux ans d’inéligibilité. Hassan, âgée de 34 ans, a déclaré qu’elle était la « élue la plus poursuivie de la Ve République » et a dénoncé une tentative d’intimidation politique. Son avocat a souligné que la justice ne devait pas devenir un instrument d’intimidation.",
+   "points_cles": [
+    "Condamnation à six mois de prison avec sursis pour apologie du terrorisme",
+    "Tweet citant survivant d’un attentat de 1972 à Tel‑Aviv",
+    "Parquet avait demandé dix mois et deux ans d’inéligibilité",
+    "Hassan déclare être victime d’une intimidation politique",
+    "Avocat affirme que la justice ne doit pas être instrument d’intimidation"
+   ],
+   "mots_cles": [
+    "Rima Hassan",
+    "apologie du terrorisme",
+    "prison avec sursis",
+    "intimidation politique",
+    "LFI"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5b22a490933f6b897527604efabc529e",
+   "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
+   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-11-30T16:41",
+   "recap": "Le mardi 1er décembre, les syndicats de la fonction publique et du privé appellent à une journée de grève pour réclamer de meilleurs salaires. La CGT et la CFDT mobilisent environ 150 villes, dont Paris où le parcours reliera la place d'Italie à la place de la République. Les revendications portent sur une hausse du point d'indice, un plan pluriannuel de revalorisation et une augmentation de 10 % des salaires. Les étudiants et les enseignants se joignent à la mobilisation, avec des perturbations attendues dans les cantines et services périscolaires. Les transports publics (SNCF, RATP) déclarent ne pas être impactés. La grève suit l'annonce d'une hausse du SMIC de 1,6 % le 1er décembre, mais les agents publics ne bénéficient pas de cette augmentation.",
+   "points_cles": [
+    "Mobilisation de 150 villes, y compris Paris",
+    "Revendication d'une hausse du point d'indice et de 10 % de salaires",
+    "Participation d'étudiants et d'enseignants",
+    "Perturbations attendues dans cantines",
+    "Transports publics déclarés non impactés"
+   ],
+   "mots_cles": [
+    "grève",
+    "point d'indice",
+    "salaires",
+    "étudiants",
+    "cantines"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c39b1d9fc79bf67be02ca7f582f813ae",
+   "titre": "La broderie d’or : un savoir-faire précieux",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-broderie-d-or-un-savoir-faire-precieux-rochefort_8307099.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-11-30T16:41",
+   "recap": "La broderie d’or est un métier d’art millénaire présent sur les vêtements royaux, les ornements religieux et les uniformes militaires, notamment ceux de la Marine royale sous Louis XIV. À Rochefort-sur-Mer, l’atelier Le Bégonia d’Or, dirigé par Sylvie Deschamps, perpétue cette tradition depuis 32 ans. Deschamps utilise un fil en coton glacé et des aiguilles fines pour poser l’or point par point, en employant des fils métalliques fabriqués en France, allant du plaqué or aux métaux purs (12 carats, 24 carats, voire or massif). Elle forme également des stagiaires, comme Thierry Tarrade, qui enseigne l’usage du fil plaqué or. Récemment, l’atelier a restauré un drapeau militaire abîmé, ainsi qu’une broderie d’argent sur un tombeau à la Maison Pierre Loti, démontrant la valeur historique et la précision de ce savoir‑faire. Le travail de Deschamps conserve un lien direct avec l’histoire militaire et culturelle de Rochefort, où la broderie d’or a longtemps été pratiquée par les militaires.",
+   "points_cles": [
+    "Métier d’art millénaire présent sur vêtements royaux et uniformes militaires",
+    "Sylvie Deschamps perpétue la tradition à Rochefort depuis 32 ans",
+    "Utilisation de fil en coton glacé et fils métalliques français, allant du plaqué or à l’or massif",
+    "Restauration d’un drapeau militaire et d’une broderie d’argent à la Maison Pierre Loti",
+    "Formation de stagiaires par Thierry Tarrade au Bégonia d’Or"
+   ],
+   "mots_cles": [
+    "broderie d’or",
+    "Rochefort",
+    "atelier Le Bégonia d’Or",
+    "Sylvie Deschamps",
+    "restauration"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2f49901dddde6a00fe5b3d1e32960fdd",
+   "titre": "Les pompes à chaleur plébiscitées par les Français",
+   "lien": "https://www.franceinfo.fr/economie/les-pompes-a-chaleur-plebiscitees-par-les-francais_8307129.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-11-30T16:41",
+   "recap": "Un sondage révèle que plus de 8 Français sur 10 considèrent la pompe à chaleur comme un chauffage d'avenir et souhaitent abandonner le gaz, le voyant comme moins coûteux et moins polluant, surtout face à la hausse continue des prix du gaz. Le texte mentionne également des vidéos et audios sur l'essor de la pompe à chaleur, les sanctions possibles pour les pays à fortes émissions de gaz à effet de serre, les propositions de scientifiques pour une alimentation saine et durable, ainsi que la réorganisation de la production de brut par les pays exportateurs de pétrole. L'article souligne que les Français sont de plus en plus favorables aux pompes à chaleur, mais ne fournit pas de données précises sur les chiffres ou les acteurs impliqués.",
+   "points_cles": [
+    "Sondage : 80% des Français favorisent la pompe à chaleur",
+    "Perception : moins coûteuse et moins polluante que le gaz",
+    "Contexte : hausse des prix du gaz",
+    "Réactions : vidéos et audios sur le sujet",
+    "Absence de données chiffrées précises"
+   ],
+   "mots_cles": [
+    "pompe à chaleur",
+    "gaz",
+    "sous‑système de chauffage",
+    "prix du gaz",
+    "soutien public"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "678f7adc7e6db5c13b2ebb7fd099df54",
+   "titre": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-11-30T16:40",
+   "recap": "Nicolas Sarkozy, ancien président français, a été condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l’affaire du financement libyen de sa campagne présidentielle de 2007. La décision inclut également une interdiction d’exercer toute fonction publique et une peine d’inéligibilité de cinq ans, avec exécution provisoire. Ainsi, il ne pourra pas voter ni se présenter aux élections françaises, notamment à la présidentielle de 2027, malgré un pourvoi en cassation. Il a également été condamné à une amende de 100 000 €.",
+   "points_cles": [
+    "Condamnation à 5 ans de prison ferme",
+    "Interdiction d’exercer fonction publique 5 ans",
+    "Inéligibilité 5 ans",
+    "Amende de 100 000 €"
+   ],
+   "mots_cles": [
+    "Nicolas Sarkozy",
+    "financement libyen",
+    "inéligibilité",
+    "prison ferme",
+    "amende"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5d4ee8fd6c372f7b40157267fcf3658f",
+   "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
+   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-11-30T16:40",
+   "recap": "Le 1er décembre, syndicats de la fonction publique et du privé appellent à une journée de grève pour réclamer de meilleurs salaires. La CGT et la CFDT mobilisent environ 150 villes, notamment Paris où le parcours reliera la place d'Italie à la place de la République. Les revendications portent sur l'augmentation du point d'indice pour les agents publics et sur une hausse de 10 % des salaires du privé et du public. Les étudiants et les enseignants se joignent à la mobilisation, avec des perturbations attendues dans les cantines et services périscolaires. Les transporteurs SNCF et RATP déclarent que la grève n'affectera pas le trafic. La mobilisation suit l'annonce d'une hausse du SMIC de 1,6 % le 1er décembre, mais les agents publics ne bénéficient pas de cette augmentation.",
+   "points_cles": [
+    "Grève du 1er décembre par syndicats publics et privés",
+    "150 villes mobilisées, parcours parisien défini",
+    "Revendications : point d'indice + 10 % de salaires",
+    "Participation étudiante et enseignante, perturbations scolaires",
+    "Transporteurs déclarent pas d'impact"
+   ],
+   "mots_cles": [
+    "grève",
+    "salaires",
+    "point d'indice",
+    "étudiants",
+    "transport"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "cb835ca1bdef12c0abd9fcf2776372d1",
+   "titre": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
+   "lien": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-11-30T16:40",
+   "recap": "Le consultant en affaires publiques Cédric Viot, chargé de récolter les parrainages pour la candidature de Teddy Riner à la présidentielle, a quitté la campagne le 30 novembre, confirmant une information de TF1/LCI. Viot, ancien assistant parlementaire du député socialiste Jean-Marie Le Guen, était responsable des parrainages après le départ de François Braun, l’ancien ministre de la Santé, en novembre. Le retrait intervient alors que Riner, quintuple médaillé d’or olympique, a suscité la polémique par ses déclarations sur l’Ukraine, déclarant qu’il ne comprenait pas l’envoi de troupes. Ce départ s’ajoute à celui d’Aline Poulain‑Guerza, ex‑conseillère de plusieurs ministres, qui a quitté l’équipe après avoir mené le lancement de la candidature. La campagne de Riner est donc en pleine mutation avec plusieurs membres clés qui partent, ce qui pourrait impacter son organisation et sa visibilité politique.",
+   "points_cles": [
+    "Cédric Viot quitte la campagne de Teddy Riner",
+    "François Braun a déjà quitté l’équipe",
+    "Riner a fait polémique sur l’Ukraine",
+    "Aline Poulain‑Guerza a quitté l’équipe après le lancement",
+    "La campagne subit plusieurs départs clés"
+   ],
+   "mots_cles": [
+    "Teddy Riner",
+    "Cédric Viot",
+    "François Braun",
+    "Aline Poulain‑Guerza",
+    "Ukraine"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "32bac6d334aa97a86dbdd982ed194ec8",
+   "titre": "Une colle à chromosomes pour lutter contre l’infertilité",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/11/29/une-colle-a-chromosomes-pour-lutter-contre-l-infertilite_6816366_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-11-30T16:39",
+   "recap": "Une équipe allemande a développé une formule qui, chez les souris, réduit les anomalies chromosomiques qui augmentent avec l’âge des ovocytes, dans le but d’améliorer le succès des fécondations in vitro.",
+   "points_cles": [
+    "Formule développée par une équipe allemande",
+    "Réduit les anomalies chromosomiques liées à l’âge",
+    "Testée sur des souris",
+    "Objectif : améliorer les fécondations in vitro"
+   ],
+   "mots_cles": [
+    "chromosomes",
+    "infertilité",
+    "fécondation in vitro",
+    "souris",
+    "formule",
+    "allemande"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "75de6ba0e29adadcf6afcfbe462efff3",
+   "titre": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-11-30T16:39",
+   "recap": "L’Institut Paris Région, financé par le conseil régional, met en garde contre les défis liés aux centres de données pour l’intelligence artificielle en Île-de-France. Il estime que la puissance électrique de ces centres pourrait presque être multipliée par six d’ici à 2035 sur le territoire francilien. Cette croissance exponentielle pose des enjeux énergétiques et environnementaux majeurs pour la région.",
+   "points_cles": [
+    "Multiplication de la puissance électrique par six d’ici 2035",
+    "Enjeux énergétiques et environnementaux majeurs",
+    "Institut Paris Région alerte sur ces défis"
+   ],
+   "mots_cles": [
+    "IA",
+    "centres de données",
+    "Île-de-France",
+    "puissance électrique",
+    "environnement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "66a5f7910314d56d5794166024a298bb",
+   "titre": "En Pologne, le président de la République, Karol Nawrocki, met son veto à un assouplissement de la législation sur l’avortement",
+   "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-pologne-le-president-de-la-republique-karol-nawrocki-met-son-veto-a-un-assouplissement-de-la-legislation-sur-l-avortement_6816650_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-11-30T16:38",
+   "recap": "Le 20 octobre, la majorité de centre droit a voté des lois visant à dépénaliser partiellement l’aide à l’avortement et à rétablir l’autorisation de l’IVG en cas d’anomalie fœtale. Le président polonais Karol Nawrocki, proche du parti nationaliste Droit et Justice, a opposé son veto à ces mesures, les annulant ainsi. Les lois concernées auraient modifié la législation sur l’avortement en la rendant moins restrictive. Le veto du président a donc suspendu ces changements législatifs, laissant la situation actuelle inchangée. La décision soulève des enjeux politiques et sociaux autour de la réglementation de l’avortement en Pologne.",
+   "points_cles": [
+    "Veto du président Karol Nawrocki",
+    "Lois votées le 20 octobre",
+    "Dépénalisation partielle de l’aide à l’avortement",
+    "Réintroduction de l’IVG pour anomalies fœtales",
+    "Situation légale inchangée après veto"
+   ],
+   "mots_cles": [
+    "Karol Nawrocki",
+    "Droit et Justice",
+    "avortement",
+    "IVG",
+    "veto"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "20d865a0c481e39297ed988e72442d55",
+   "titre": "En images : ce que contient le disque d’or à l’attention des « extraterrestres » arrimé à Voyager 1",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/11/30/en-images-ce-que-contient-le-disque-d-or-a-l-attention-des-extraterrestres-arrime-a-voyager-1_6816633_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-11-30T16:38",
+   "recap": "En 1977, la sonde Voyager 1 a été lancée avec un disque d’or contenant des sons de la Terre, des salutations dans 55 langues, de la musique et 116 illustrations et photographies. Ces images ont été sélectionnées pour présenter la planète à un éventuel extraterrestre, reflétant ainsi l’esthétique et les valeurs de l’époque.",
+   "points_cles": [
+    "Lancement de Voyager 1 en 1977",
+    "Disque d’or avec sons, salutations et musique",
+    "116 illustrations et photos",
+    "Objectif de présenter la Terre aux extraterrestres"
+   ],
+   "mots_cles": [
+    "Voyager 1",
+    "disque d’or",
+    "illustrations",
+    "salutations",
+    "musique",
+    "extraterrestres"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b347dbd76f504c65311153ed2ce0af64",
+   "titre": "Assistance médicale à la procréation : « Empêcher le recours au diagnostic préimplantatoire crée une médecine à deux vitesses »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/11/29/assistance-medicale-a-la-procreation-empecher-le-recours-au-diagnostic-preimplantatoire-cree-une-medecine-a-deux-vitesses_6816370_3232.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-11-30T16:38",
+   "recap": "Un collectif de patientes, de médecins, de biologistes de la reproduction et de généticiens a publié une tribune au « Monde » appelant le Parlement à adopter une proposition de loi transpartisane. La loi viserait à autoriser le diagnostic préimplantatoire (DPI), un test déjà pratiqué en Espagne, en Belgique ou en Italie, pour les personnes en parcours de fécondation in vitro. Le collectif soutient que l’interdiction actuelle crée une médecine à deux vitesses. La tribune souligne l’importance de l’accès équitable à ce test pour les couples infertiles.",
+   "points_cles": [
+    "Collectif multidisciplinaire réclame l’autorisation du DPI",
+    "DPI pratiqué dans plusieurs pays européens",
+    "Interdiction actuelle crée inégalités médicales",
+    "L’appel est adressé au Parlement via une tribune au Monde"
+   ],
+   "mots_cles": [
+    "diagnostic préimplantatoire",
+    "fécondation in vitro",
+    "médecine à deux vitesses",
+    "proposition de loi",
+    "collectif multidisciplinaire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ec8b6531ec70d7d6dd397ce62a918319",
+   "titre": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-11-30T16:37",
+   "recap": "Julien Sprecher, Français, cède 75 % de sa holding Artessence à Puig, un géant espagnol de la beauté haut de gamme. Cette transaction intervient dans un secteur de parfums de niche en pleine croissance. Aux États‑Unis, principal marché mondial, les parfums de niche représentent désormais 20 % des ventes de parfumerie.",
+   "points_cles": [
+    "Sprecher cède 75 % d’Artessence à Puig",
+    "Puig est un géant espagnol de la beauté haut de gamme",
+    "Le marché des parfums de niche est en croissance",
+    "Aux États‑Unis, les parfums de niche représentent 20 % des ventes"
+   ],
+   "mots_cles": [
+    "Julien Sprecher",
+    "Artessence",
+    "Puig",
+    "parfums de niche",
+    "croissance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2010a243449bee8800bf0fc5cfa01d2e",
+   "titre": "En Suède, après avoir perdu les élections législatives, Ulf Kristersson reste à la tête du gouvernement",
+   "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-suede-apres-avoir-perdu-les-elections-legislatives-ulf-kristersson-reste-a-la-tete-du-gouvernement_6816656_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-11-30T16:37",
+   "recap": "En Suède, après la défaite de son parti lors des élections législatives du 13 septembre, le premier ministre Ulf Kristersson conserve son poste. L’opposition de centre‑gauche, bien qu’ayant remporté la majorité, n’a pas réussi à former une coalition. Kristersson dirige donc un gouvernement minoritaire de droite. Sa capacité à gouverner dépendra du soutien éventuel de l’extrême droite.",
+   "points_cles": [
+    "Kristersson reste premier ministre malgré la défaite",
+    "L’opposition centre‑gauche ne forme pas de coalition",
+    "Gouvernement minoritaire de droite",
+    "Dépendance au soutien de l’extrême droite"
+   ],
+   "mots_cles": [
+    "Suède",
+    "Ulf Kristersson",
+    "élections",
+    "gouvernement minoritaire",
+    "coalition"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "be0c4051c6ad02ef3400b327660a9f97",
+   "titre": "EN DIRECT, guerre en Ukraine : une vague de froid attendue cette semaine dans le pays",
+   "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-une-vague-de-froid-attendue-cette-semaine-dans-le-pays_6816226_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-11-30T16:37",
+   "recap": "Une vague de froid est attendue en Ukraine, avec des températures entre -5°C et -12°C prévues pour les trois prochaines nuits, due à une situation anticyclonique. Parallèlement, l’armée russe continue de bombarder quotidiennement les installations de production et de distribution d’énergie.",
+   "points_cles": [
+    "Vague de froid prévue -5°C à -12°C",
+    "Situation anticyclonique responsable",
+    "Bombardements russes ciblent énergie"
+   ],
+   "mots_cles": [
+    "Ukraine",
+    "vague de froid",
+    "anticyclonique",
+    "bombardements",
+    "énergie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c957622293502086760e81ff09427769",
+   "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-11-30T16:36",
+   "recap": "Bruno Retailleau, candidat des Républicains à la présidentielle 2027, est actuellement dépassé par David Lisnard, maire de Cannes, dans les intentions de vote. Retailleau se donne jusqu’en février pour améliorer sa position. Le 1er lundi soir, Gérard Larcher a organisé une réunion avec les trois autres candidats de la droite et du centre. Lors de cette réunion, Retailleau a défendu l’idée d’une primaire, et, à défaut, de débats publics.",
+   "points_cles": [
+    "Retailleau dépasse par Lisnard dans les sondages",
+    "Il se donne jusqu’en février pour remonter",
+    "Larcher organise une réunion de la droite",
+    "Retailleau propose une primaire ou des débats"
+   ],
+   "mots_cles": [
+    "Bruno Retailleau",
+    "David Lisnard",
+    "Gérard Larcher",
+    "primaires",
+    "débats"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bca1cbca2df378b65c018852bd95b292",
+   "titre": "Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel",
+   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-11-30T16:36",
+   "recap": "Le texte indique que la proportion d’entreprises françaises qui intègrent les risques psychosociaux dans leur évaluation des risques a augmenté. Cependant, la proportion d’entreprises qui ont mis en place des mesures concrètes pour réduire ces risques n’a pas évolué. Il s’agit d’une observation sur la situation actuelle des entreprises françaises en matière de prévention des troubles psychologiques et du stress au travail.",
+   "points_cles": [
+    "Augmentation de l’évaluation des risques psychosociaux",
+    "Pas d’évolution des mesures concrètes",
+    "Focus sur le travail réel pour la prévention"
+   ],
+   "mots_cles": [
+    "risques psychosociaux",
+    "évaluation des risques",
+    "mesures concrètes",
+    "stress au travail"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "559a17d508f12fe8d7a2ba67c61a058f",
+   "titre": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-11-30T16:36",
+   "recap": "Le groupe français Atlantic a inauguré une nouvelle usine de production de pompes à chaleur air‑eau en Saône‑et‑Loire afin de répondre à la demande croissante de ces équipements. Cette décision s’inscrit dans la stratégie de l’entreprise visant à soutenir la transition énergétique et l’électrification des systèmes de chauffage. L’usine permettra de renforcer la capacité de production nationale et de réduire la dépendance aux importations. Atlantic met ainsi en avant la « tendance de fond » de l’électrification, en anticipant une croissance continue du marché des pompes à chaleur en France.",
+   "points_cles": [
+    "Inauguration d’une nouvelle usine en Saône‑et‑Loire",
+    "Production de pompes à chaleur air‑eau",
+    "Réponse à la demande croissante",
+    "Soutien à la transition énergétique",
+    "Renforcement de la capacité nationale"
+   ],
+   "mots_cles": [
+    "Atlantic",
+    "pompes à chaleur",
+    "Saône‑et‑Loire",
+    "électrification",
+    "transition énergétique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1bb073561b33acd40378d3d8d796d9b5",
+   "titre": "Après la défaite de Pedro Sanchez en Espagne, les partis de gauche français dénoncent l’alliance entre la droite et l’extrême droite espagnoles",
+   "lien": "https://www.lemonde.fr/politique/article/2026/11/30/apres-la-defaite-de-pedro-sanchez-en-espagne-les-partis-de-gauche-francais-denoncent-l-alliance-entre-la-droite-et-l-extreme-droite-espagnoles_6816644_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-11-30T16:35",
+   "recap": "Les partis de gauche français ont exprimé leur tristesse après les élections législatives en Espagne, qui ont vu la victoire du Parti populaire et la percée historique de Vox, allié du Rassemblement national au Parlement européen. Les formations de gauche françaises ont dénoncé l’alliance entre la droite et l’extrême droite espagnoles.",
+   "points_cles": [
+    "Victoire du Parti populaire en Espagne",
+    "Percée historique de Vox",
+    "Alliances droite‑extrême droite dénoncées par la gauche française",
+    "Réaction unanime de tristesse de la gauche française"
+   ],
+   "mots_cles": [
+    "Pedro Sanchez",
+    "Parti populaire",
+    "Vox",
+    "Rassemblement national",
+    "Élections espagnoles",
+    "Alliances politiques"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "cd282f8a401fc5e59250ce0f3c7b9ce9",
+   "titre": "« Le plus grand match disputé à Twickenham au cours de ce siècle » : la finale entre le XV de France et l’Afrique du Sud encensée par la presse internationale",
+   "lien": "https://www.lemonde.fr/sport/article/2026/11/30/le-plus-grand-match-dispute-a-twickenham-au-cours-de-ce-siecle-la-presse-etrangere-extatique-apres-la-finale-france-afrique-du-sud_6816623_3242.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-11-30T16:35",
+   "recap": "La finale du Championnat des nations a eu lieu à Twickenham, opposant le XV de France à l’Afrique du Sud. Le match s’est terminé par une victoire de la France, décisive sur le fil. La presse internationale a qualifié cet affrontement de \"plus grand match disputé à Twickenham au cours de ce siècle\". Il est décrit comme un nouvel épisode épique de la rivalité phare du rugby mondial. La victoire française a été saluée comme un moment historique pour le pays. Le match a été largement couvert par les médias internationaux.",
+   "points_cles": [
+    "Victoire de la France sur le fil",
+    "Match qualifié de plus grand à Twickenham ce siècle",
+    "Épisode épique de la rivalité rugby mondial",
+    "Couverture internationale importante"
+   ],
+   "mots_cles": [
+    "Championnat des nations",
+    "Twickenham",
+    "France",
+    "Afrique du Sud",
+    "rivalité rugby",
+    "victoire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2984bb444f48995849bcabd4c9577ec0",
+   "titre": "Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères : « Les candidats à la présidentielle doivent s’engager à convoquer un référendum proposant d’instaurer un scrutin proportionnel et le vote à 16 ans »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/11/30/jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-les-candidats-a-la-presidentielle-doivent-s-engager-a-convoquer-un-referendum-proposant-d-instaurer-un-scrutin-proportionnel-et-le-vote-a-16-ans_6816652_3232.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-11-30T16:35",
+   "recap": "Jean‑Noël Barrot, ministre de l’Europe et des affaires étrangères, a publié une tribune dans le journal Le Monde. Il invite les candidats à la présidentielle à s’engager à convoquer un référendum visant à instaurer un scrutin proportionnel et à abaisser l’âge du vote à 16 ans. Cette proposition est présentée comme un « choc démocratique » destiné à répondre à la polarisation et au mal‑être du pays.",
+   "points_cles": [
+    "Barrot appelle à un référendum sur le scrutin proportionnel et le vote à 16 ans",
+    "Il s’adresse aux candidats à la présidentielle",
+    "L’objectif est de réduire la polarisation et le mal‑être",
+    "La proposition est présentée comme un choc démocratique"
+   ],
+   "mots_cles": [
+    "Jean‑Noël Barrot",
+    "référendum",
+    "scrutin proportionnel",
+    "vote à 16 ans",
+    "polarisation",
+    "mal‑être"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "860e1b44dad8c7c8938f23b293870816",
+   "titre": "EN DIRECT, Nicolas Sarkozy condamné à cinq ans d’emprisonnement ferme dans l’affaire du financement libyen : « Prononcée sans exécution provisoire, la peine d’emprisonnement sera suspendue si l’ancien président fait un pourvoi »",
+   "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-11-30T16:34",
+   "recap": "Nicolas Sarkozy a été condamné à cinq ans d’emprisonnement ferme pour association de malfaiteurs dans l’affaire du financement libyen. La peine est prononcée sans exécution provisoire et sera suspendue s’il fait un pourvoi en cassation. Claude Guéant, ancien secrétaire général de l’Élysée, et Brice Hortefeux, ancien ministre, ont également été condamnés à des peines d’emprisonnement. Les avocats de Sarkozy ont annoncé leur intention de se pourvoir en cassation.",
+   "points_cles": [
+    "Sarkozy condamné à 5 ans d’emprisonnement ferme",
+    "Peine suspendue en cas de pourvoi",
+    "Guéant et Hortefeux également condamnés",
+    "Avocats prévoient cassation"
+   ],
+   "mots_cles": [
+    "Nicolas Sarkozy",
+    "association de malfaiteurs",
+    "financement libyen",
+    "peine d’emprisonnement",
+    "pourvoi en cassation"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "9efbcac9f9312c88467a4e009d121e2c",
    "titre": "Témoignage – À 29 ans, Yoann a acheté sa première voiture électrique d’occasion pour moins de 13 000 €",
@@ -4167,623 +4881,6 @@
     "rétractation",
     "corruption",
     "procès"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0a2f9ae42c5a3bab6ccb61b3f8543868",
-   "titre": "Vous pouvez tester la conduite autonome de Xpeng",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/equipements-et-services/353389-vous-pouvez-tester-la-conduite-autonome-de-xpeng/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-23T15:50",
-   "recap": "Xpeng prévoit de déployer son système de conduite semi‑autonome XNGP en Europe à partir de 2027 et lance une phase de tests ouverts au grand public. Au Mondial de l'Auto, la société a présenté XNGP ainsi que d’autres technologies comme un drone, un robot et des processeurs, se définissant comme une entreprise de \"Physical AI\" plutôt que constructeur automobile. Une campagne d’essais a d’abord été ouverte aux journalistes, puis étendue au public, mais les essais ne seront disponibles qu’à la concession parisienne située au 10 boulevard Gouvion‑Saint‑Cyr (17ᵉ). L’objectif est de démontrer la technologie et de recueillir les retours des utilisateurs. XNGP repose uniquement sur des caméras et devrait être suivi par des offres similaires chez d’autres constructeurs chinois ainsi que chez BMW et Mercedes. La date de lancement commercial en Europe est prévue pour 2027.",
-   "points_cles": [
-    "Xpeng lance des essais publics de son système semi‑autonome XNGP en 2027 en Europe.",
-    "Les essais sont limités à la concession parisienne du 10 boulevard Gouvion‑Saint‑Cyr.",
-    "XNGP utilise uniquement des caméras pour la conduite autonome.",
-    "Xpeng se présente comme une entreprise de \"Physical AI\" et non comme constructeur automobile.",
-    "Des systèmes similaires sont attendus chez d’autres constructeurs chinois, BMW et Mercedes."
-   ],
-   "mots_cles": [
-    "Xpeng",
-    "XNGP",
-    "conduite semi‑autonome",
-    "tests publics",
-    "Europe 2027"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "734668ad4448f435425947c4eb778801",
-   "titre": "Jusqu'à 5 000 € de remise : Leapmotor casse les prix de ses voitures électriques pendant le Black Friday",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/bons-plans/evenement-promotionnel/352940-jusqua-5-000-e-de-remise-leapmotor-casse-les-prix-de-ses-voitures-electriques-pendant-le-black-friday/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-23T15:50",
-   "recap": "Leapmotor, distribué par Stellantis, lance une promotion Black Friday jusqu'au 28 novembre avec jusqu'à 5 000 € de remise sur une sélection de modèles en stock, couvrant toute la gamme électrique, y compris les nouveautés de l'année. La citadine T03 est proposée à 17 210 € (ou 149 € par mois sans apport) avec 275 km d'autonomie WLTP. Le SUV urbain B03X débute à 23 900 € et offre deux batteries (292 ou 382 km d'autonomie). La compacte B05 est en promo à 25 900 €, offrant 401 km (ou 482 km) d'autonomie et une recharge DC 140/168 kW. Le SUV familial C10 coûte 39 530 € avec 510 km d'autonomie et recharge 180 kW. Le SUV compact B10, premier modèle chinois à obtenir l'éco‑score en France, bénéficie d'une remise et d'une prime CEE de 3 750 €, le faisant partir à 25 750 € pour 400 km d'autonomie (450 km avec batterie plus grande).",
-   "points_cles": [
-    "Leapmotor propose jusqu'à 5 000 € de remise jusqu'au 28 novembre.",
-    "Toutes les gammes électriques, y compris les nouveaux modèles, sont concernées.",
-    "La T03 est à 17 210 €, le B03X à 23 900 €, la B05 à 25 900 € en promo.",
-    "Le B10 bénéficie d'une remise + prime CEE, partant à 25 750 €.",
-    "Les autonomies varient de 275 km à 510 km selon les modèles."
-   ],
-   "mots_cles": [
-    "Leapmotor",
-    "Black Friday",
-    "remise",
-    "voitures électriques",
-    "autonomie",
-    "Stellantis"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f71b47aae07181e7b52093f7da069d00",
-   "titre": "Black Friday Week : les meilleures offres du lundi 23 novembre (EN DIRECT)",
-   "lien": "https://www.numerama.com/tech/2382555-black-friday-week-nos-meilleures-trouvailles-du-lundi-23-novembre-mises-a-jour-en-direct.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-23T15:49",
-   "recap": "Le texte présente les meilleures offres du Black Friday Week du lundi 23 novembre, en détaillant les réductions et caractéristiques de plusieurs produits : un vélo électrique Lidl, un jeu vidéo Rayman, des sets LEGO, des wearables comme l’Oura Ring et la Google Pixel Watch, des lunettes Meta Ray‑Ban, un téléviseur Sony Bravia, des écouteurs Shokz, un abonnement Nvidia GeForce Now, et un jeu vidéo Control Resonant. Les prix originaux et les remises sont indiqués, ainsi que des informations techniques ou de contenu additionnel pour chaque article. Les offres varient de 20 % à 51 % de réduction, couvrant des catégories allant du sport à la technologie en passant par le jeu vidéo.",
-   "points_cles": [
-    "Vélo électrique Lidl à 899 € (‑25 %)",
-    "Rayman 30th Anniversary à 17,11 € (‑51 %)",
-    "LEGO Minas Tirith à 583,99 € (‑10 %)",
-    "Oura Ring 5 à 399 € (‑20 %)",
-    "Control Resonant à 59,99 € (‑40 %)"
-   ],
-   "mots_cles": [
-    "Black Friday",
-    "réduction",
-    "Lidl",
-    "LEGO",
-    "Oura Ring"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "29b6fd8d3ec572545f6eca701541ca80",
-   "titre": "La carte Avantage de la SNCF tombe en promo dès aujourd’hui pour le Black Friday",
-   "lien": "https://www.numerama.com/vroom/2382351-la-carte-avantage-de-la-sncf-tombe-en-promo-des-aujourdhui-pour-le-black-friday.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-23T15:49",
-   "recap": "Le Black Friday 2026 voit Trainline proposer la carte Avantage SNCF à 44 € (au lieu de 49 €) grâce à un code promo BLACKFRIDAY26, valable jusqu’au 25 novembre et limité à 6 000 codes. La carte, disponible en versions Jeune, Adulte et Senior, offre 30 % de réduction sur les TGV Inoui et Intercités, 25‑50 % sur les TER, des plafonds de prix en 2ᵈᵉ classe (49 €, 69 €, 89 € selon la durée) et 15 % de réduction sur le bar TGV et certains services. Elle est valable un an, échangeable et remboursable sans frais jusqu’à 7 jours avant le départ. Trainline délivre la carte sous forme PDF/QR et elle peut être utilisée sur toutes les plateformes SNCF, bien qu’elle ne se dématérialise pas automatiquement dans SNCF Connect. L’offre est présentée comme rentable dès le troisième trajet, mais les réductions réelles varient selon les lignes.",
-   "points_cles": [
-    "Trainline propose la carte Avantage à 44 € pour le Black Friday 2026.",
-    "La carte offre 30 % de réduction sur les TGV et 25‑50 % sur les TER.",
-    "Des plafonds de prix garantissent des billets sous 100 € sur les grandes lignes.",
-    "La carte est valable un an, échangeable et remboursable sans frais jusqu’à 7 jours avant le départ.",
-    "L’offre est limitée à 6 000 codes et s’arrête le 25 novembre 2026."
-   ],
-   "mots_cles": [
-    "Trainline",
-    "carte Avantage",
-    "Black Friday",
-    "réduction",
-    "plafonds de prix"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c1006e8ff9719bc22d1cbd1bae36a798",
-   "titre": "Toyota imagine un mini-scooter électrique qui se plie et se recharge dans votre voiture",
-   "lien": "https://www.bevolt.com/fr-fr/deux-roues/actualites/scooters-electriques/353350-toyota-imagine-un-mini-scooter-electrique-qui-se-plie-et-se-recharge-dans-votre-voiture/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-23T15:49",
-   "recap": "Toyota a présenté le BKE Concept, un mini‑scooter électrique pliant conçu pour se glisser dans le coffre d’une Toyota GR86 et se recharger via les prises embarquées de la voiture. Le scooter se replie en environ trente secondes et peut être utilisé pour les courses, le camping ou les derniers kilomètres d’un trajet. Aucun détail technique (puissance, batterie, autonomie, poids, prix) n’a été communiqué et aucune date de commercialisation n’est annoncée. Le concept a été dévoilé lors de la relance de la marque Scion, présentée comme un laboratoire de mobilité expérimentale. Toyota a déjà exploré d’autres petites mobilités, comme un quadricycle électrique et un vélo cargo en France.",
-   "points_cles": [
-    "Mini‑scooter pliant rechargeable via la voiture",
-    "Pas de détails techniques publiés",
-    "Pas de calendrier de commercialisation",
-    "Concept présenté dans le cadre de la relance de Scion",
-    "Toyota a d’autres projets de petites mobilités"
-   ],
-   "mots_cles": [
-    "Toyota",
-    "BKE Concept",
-    "mini‑scooter",
-    "recharge",
-    "Scion"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "191068da243d95b2f2b79cee351aaeae",
-   "titre": "DIRECT - Navires coulés par l'Ukraine en Libye: «L'attaque ne restera pas sans réponse», avertit l'ambassadeur russe à Tripoli",
-   "lien": "https://www.rfi.fr/fr/europe/20261123-direct-l-ukraine-dit-avoir-attaqu%C3%A9-deux-bateaux-russes-pr%C3%A8s-des-c%C3%B4tes-de-la-libye",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-23T15:48",
-   "recap": "Le 22‑23 novembre, l’Ukraine a revendiqué deux attaques contre des navires russes près de la côte libyenne, dont le Merkury, symbole de la marine russe. L’ambassadeur russe à Tripoli, Haydar Aghanine, a déclaré que ces attaques ne resteraient pas sans réponse et a accusé Kiev de compter sur un appui occidental. En parallèle, la nuit du 22 au 23 novembre, des frappes russes à Kiev ont fait au moins 15 morts, dont 11 dans un immeuble. La Russie a intensifié ses attaques sur la capitale ukrainienne ces six derniers mois, tandis que l’UE propose d’interdire la compétition des athlètes russes et de bannir les symboles russes. La Finlande a convoqué l’ambassadeur russe après une violation présumée de son espace aérien, et l’Estonie a fermé ses frontières avec la Russie, accusée par Moscou d’autoriser l’Ukraine à attaquer depuis son espace aérien.",
-   "points_cles": [
-    "Ukraine revendique deux attaques contre navires russes en Libye",
-    "Ambassadeur russe à Tripoli avertit d’une réponse",
-    "Frappes russes à Kiev causent 15 morts",
-    "UE propose sanctions sportives contre la Russie",
-    "Finlande et Estonie réagissent à des violations d’espace aérien"
-   ],
-   "mots_cles": [
-    "Ukraine",
-    "Russie",
-    "Libye",
-    "Navires",
-    "Frappes",
-    "Sanctions"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e05b1e41bfbf7292e9d232e7dac7b050",
-   "titre": "Irak: opération anticorruption à Jurf al-Sakhr, fief des Kataëb Hezbollah",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261123-irak-op%C3%A9ration-anticorruption-%C3%A0-jurf-al-sakhr-fief-des-kata%C3%ABb-hezbollah",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-23T15:48",
-   "recap": "Le gouvernement irakien a annoncé le 23 novembre la saisie de 1,7 million de dollars dans le cadre d’une opération anti‑corruption déjà responsable de 780 millions de dollars. La campagne, qui a permis la saisie de deux milliards et demi de dollars, vise des personnalités de premier plan, notamment parlementaires, hauts fonctionnaires et hommes d’affaires. Elle se concentre sur Jurf el‑Sakhr, un territoire de 60 km au sud de Bagdad, bastion des Kataëb Hezbollah, milice iranienne qui refuse de soumettre ses armes au gouvernement. Le porte‑parole affirme que les fonds saisies seront placés sur un fonds pour l’avenir des générations et pour soutenir les recettes pétrolières et le Trésor public. Les forces de sécurité accusent les Kataëb Hezbollah d’un trafic de pétrole depuis plus de dix ans, accusation que la milice qualifie de mensonge.",
-   "points_cles": [
-    "Saisie de 1,7 M$ dans le cadre d’une campagne anti‑corruption",
-    "Opération concentrée sur Jurf el‑Sakhr, bastion des Kataëb Hezbollah",
-    "Objectif de couper les financements de la milice iranienne",
-    "Fonds destiné à soutenir les recettes pétrolières et le Trésor public",
-    "Accusations de trafic pétrolier depuis plus de dix ans"
-   ],
-   "mots_cles": [
-    "Irak",
-    "anti‑corruption",
-    "Kataëb Hezbollah",
-    "Jurf el‑Sakhr",
-    "saisie",
-    "financement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d239fba60aa65a59fdf6e1e34eeb6f37",
-   "titre": "À Espelette, les producteurs de piment veulent pouvoir irriguer leurs sols en cas de sécheresse",
-   "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/a-espelette-les-producteurs-de-piment-veulent-pouvoir-irriguer-leurs-sols-en-cas-de-secheresse_8296193.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-23T15:47",
-   "recap": "À Espelette, producteurs de piment d'Espelette font face à une sécheresse forte qui menace la récolte. L'irrigation, normalement interdite par le cahier des charges de l'AOP, a été autorisée exceptionnellement pour limiter les pertes. Les agriculteurs, comme Ramuntxo Lecuona, constatent que l'irrigation a permis d'obtenir des fruits plus beaux et mieux développés. En plus de la sécheresse, un champignon a attaqué les plants, réduisant le rendement. Les producteurs demandent désormais un changement du cahier des charges afin de pouvoir irriguer leurs cultures en cas de manque d'eau.",
-   "points_cles": [
-    "Sécheresse forte menace la récolte de piment d'Espelette",
-    "Irrigation autorisée exceptionnellement pour limiter les pertes",
-    "Produit des fruits plus beaux grâce à l'irrigation",
-    "Champignon et canicules aggravent les pertes",
-    "Demande de modification du cahier des charges de l'AOP"
-   ],
-   "mots_cles": [
-    "piment d'Espelette",
-    "sécheresse",
-    "irrigation",
-    "AOP",
-    "récolte"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b4359f70784a66e63189a0a07be7271a",
-   "titre": "L'ostréiculture sur l'archipel de Bréhat, une tradition au rythme des marées",
-   "lien": "https://www.franceinfo.fr/france/bretagne/cotes-d-armor/l-ostreiculture-sur-l-archipel-de-brehat-une-tradition-au-rythme-des-marees_8296205.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-23T15:47",
-   "recap": "L’ostréiculture de l’archipel de Bréhat, pratiquée depuis le XVIIᵉ siècle, suit le rythme des marées. Une famille d’ostréiculteurs, dont François Lemoigne et Alexandre Bechrir, travaille sur cinq hectares, récoltant les huîtres à marée basse, les lavant, les triant et les calibrant pour les ventes d’automne et d’hiver. La production est continue toute l’année, avec des ventes à Lannion et un marché local apprécié par les clients. L’histoire de l’archipel est marquée par une période de pêche à l’Islande (1870‑1920) qui a coûté 2 000 disparus, et par une pêche au homard en déclin. Le métier reste une passion, offrant un cadre paisible et un lien fort avec la nature.",
-   "points_cles": [
-    "Ostréiculture rythmée par les marées depuis le XVIIᵉ siècle",
-    "Récolte, lavage, tri et vente toute l’année",
-    "Période de pêche à l’Islande (1870‑1920) avec 2 000 disparus",
-    "Déclin de la pêche au homard",
-    "Clients satisfaits à Lannion"
-   ],
-   "mots_cles": [
-    "ostréiculture",
-    "marées",
-    "archipel de Bréhat",
-    "pêche à l’Islande",
-    "vente d’huîtres"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "6dd3ddc0c1cfc95c2f1366bbe9c60c6d",
-   "titre": "Origines, objectifs, calendrier… Cinq questions sur la \"règle d'or\" qu'Emmanuel Macron veut mettre en place",
-   "lien": "https://www.franceinfo.fr/economie/budget/origines-objectifs-calendrier-quatre-questions-sur-la-regle-d-or-qu-emmanuel-macron-veut-mettre-en-place_8296010.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-23T15:46",
-   "recap": "Le président Emmanuel Macron envisage d’inscrire une règle d’or budgétaire dans la constitution afin de contraindre les gouvernements à adopter des budgets équilibrés. Cette règle, déjà proposée en 2011 par le gouvernement de François Fillon, fixerait des plafonds de dépenses sur plusieurs années et obligerait les budgets annuels à rester en équilibre, sous peine de censure par le Conseil constitutionnel. Elle viserait à rassurer les marchés, réduire le coût de l’emprunt et contenir le déficit qui dépasse 5 % du PIB et la dette proche de 120 % du PIB. Le texte a déjà été voté par le Sénat et l’Assemblée, et doit être adopté par le Congrès avec une majorité des trois cinquièmes. Le président prévoit de convoquer le Congrès en janvier pour le vote, avec la logistique déjà en cours de préparation.",
-   "points_cles": [
-    "Macron veut une règle d’or budgétaire pour équilibrer les finances publiques.",
-    "La règle fixerait des plafonds de dépenses sur plusieurs années.",
-    "Le texte a déjà été voté par le Sénat et l’Assemblée.",
-    "Le vote final nécessite une majorité des trois cinquièmes au Congrès.",
-    "Le calendrier prévoit une convocation du Congrès en janvier 2024."
-   ],
-   "mots_cles": [
-    "règle d’or budgétaire",
-    "déficit",
-    "dette publique",
-    "Congrès",
-    "Macron"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7e07b0131aeefea7340fd64bfdcf2c1e",
-   "titre": "Vous êtes maire et vous recevez de nombreuses sollicitations de candidats à la présidentielle pour obtenir votre parrainage ? Racontez-nous !",
-   "lien": "https://www.franceinfo.fr/elections/appel-a-temoignages-vous-etes-maire-et-vous-recevez-de-nombreuses-sollicitations-de-candidats-a-la-presidentielle-pour-obtenir-votre-parrainage-racontez-nous_8296022.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-23T15:46",
-   "recap": "À cinq mois de l’élection présidentielle, près de 40 candidats ont déclaré leur intention de se présenter. Pour valider leur participation, chacun doit recueillir 500 signatures d’élus (maires, députés, sénateurs, etc.). Au total, 42 000 élus peuvent offrir leur signature. Selon une étude de l’Association des maires de France, 48,3 % des maires déclarent refuser de parrainer un candidat, notamment les maires de petites communes qui craignent d’être perçus comme soutenant un parti. Le Conseil constitutionnel rend public la liste des parrainages depuis 2016, ce qui alimente la prudence des élus.",
-   "points_cles": [
-    "40 candidats en lice",
-    "500 signatures requises par candidat",
-    "42 000 élus disponibles",
-    "48,3 % des maires refusent de parrainer",
-    "Liste publique des parrainages depuis 2016"
-   ],
-   "mots_cles": [
-    "présidence",
-    "parrainage",
-    "élus",
-    "maires",
-    "signature"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0214c179d7e2f74fff77e12ff8f8025c",
-   "titre": "Le député insoumis Éric Coquerel se dit \"fondamentalement opposé\" au projet d'instauration d'une \"règle d'or\" budgétaire",
-   "lien": "https://www.franceinfo.fr/economie/le-depute-insoumis-eric-coquerel-se-dit-fondamentalement-oppose-au-projet-d-instauration-d-une-regle-d-or-budgetaire_8296287.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-23T15:46",
-   "recap": "Le député insoumis Éric Coquerel, président de la commission des Finances de l’Assemblée nationale, a déclaré le 23 novembre 2023 qu’il était « fondamentalement opposé » au projet d’instauration d’une règle d’or budgétaire proposé par le président Emmanuel Macron. Selon Coquerel, cette règle, qui viserait à limiter le déficit et l’endettement de l’État, constituerait une constitutionnalisation d’une politique économique et imposerait une vision comptable du budget, ce qu’il juge contraire à la souveraineté du suffrage universel et des représentants du peuple. Il critique également le timing de la proposition, affirmant que le président a aggravé le déficit de façon abyssale et impose à ses successeurs de réparer rapidement ce qu’il a lui‑même provoqué.",
-   "points_cles": [
-    "Coquerel oppose la règle d’or budgétaire",
-    "Il la voit comme une constitutionnalisation de la politique économique",
-    "Il critique le timing et l’impact du déficit actuel",
-    "Il défend la souveraineté du suffrage universel"
-   ],
-   "mots_cles": [
-    "Éric Coquerel",
-    "règle d’or budgétaire",
-    "Emmanuel Macron",
-    "déficit",
-    "constitutionnalisation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "119b44a02b79189f94b5fe8eb809e081",
-   "titre": "Mathématiques et IA : prenons le temps de comprendre",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/11/22/mathematiques-et-ia-prenons-le-temps-de-comprendre_6814234_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-23T15:45",
-   "recap": "Dans son article intitulé « Mathématiques et IA : prenons le temps de comprendre », le mathématicien et académicien Étienne Ghys observe que l’intelligence artificielle accélère le domaine des mathématiques. Il souligne toutefois que les mathématiques ne se limitent pas à des résultats numériques ou à des démonstrations formelles. Il met en avant l’importance de la compréhension et de la réflexion critique dans la discipline, même face aux avancées technologiques.",
-   "points_cles": [
-    "Étienne Ghys observe l’accélération de la mathématique par l’IA.",
-    "Il insiste sur la valeur de la compréhension, pas seulement des résultats.",
-    "Les mathématiques restent une discipline de réflexion critique.",
-    "L’IA ne remplace pas la pensée mathématique profonde."
-   ],
-   "mots_cles": [
-    "Étienne Ghys",
-    "intelligence artificielle",
-    "mathématiques",
-    "compréhension",
-    "accélération"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ba076b0db230591a61efef9ca9708840",
-   "titre": "Le Digital Fairness Act, un projet de règlement européen qui affole l’industrie du jeu vidéo",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/11/23/le-digital-fairness-act-un-projet-de-reglement-europeen-qui-affole-l-industrie-du-jeu-video_6814350_4408996.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-11-23T15:45",
-   "recap": "La Commission européenne propose le Digital Fairness Act, un règlement visant à encadrer les pratiques jugées piégeuses dans l’industrie du jeu vidéo, notamment les monnaies virtuelles, les loot boxes et les mécanismes pay-to-win ou pay-to-progress.",
-   "points_cles": [
-    "Le règlement cible les monnaies virtuelles, loot boxes et pay-to-win.",
-    "Il vise à protéger les joueurs contre les pratiques abusives.",
-    "La Commission cherche à instaurer des normes de transparence.",
-    "Les entreprises de jeux vidéo devront se conformer aux nouvelles règles.",
-    "Le projet suscite des réactions mitigées dans l’industrie."
-   ],
-   "mots_cles": [
-    "Digital Fairness Act",
-    "loyauté numérique",
-    "loot boxes",
-    "pay-to-win",
-    "monnaies virtuelles"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2b5032bf2a421333e8f72412f73e8068",
-   "titre": "Guerre en Ukraine : l'Union européenne présente un 22e paquet de sanctions contre la Russie",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-revendique-les-attaques-contre-deux-navires-russes-menees-au-large-de-la-libye_8295668.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-23T15:45",
-   "recap": "L'Union européenne a présenté un 22e paquet de sanctions contre la Russie le 23 novembre, visant notamment 60 banques du système Swift, la flotte fantôme russe et les athlètes russes. Ursula von der Leyen a affirmé que l’objectif est de maintenir la pression pour mettre fin à la guerre d’agression en Ukraine. Le président ukrainien Volodymyr Zelensky a appelé à des négociations rapides incluant l’Europe, les États‑Unis et la Russie, et a revendiqué l’attaque de deux navires russes près de Benghazi. En octobre, la Russie a lancé plus de 4 000 drones à réaction et 153 missiles balistiques sur l’Ukraine, selon le ministre ukrainien de la Défense. L’OTAN se réunit également pour discuter du conflit et de ses répercussions en Europe.",
-   "points_cles": [
-    "UE propose 22e paquet de sanctions ciblant banques, flotte fantôme et sportifs russes",
-    "Zelensky réclame négociations quadripartites rapides",
-    "Russie lance plus de 4 000 drones et 153 missiles balistiques en octobre",
-    "OTAN se réunit sur les répercussions du conflit"
-   ],
-   "mots_cles": [
-    "UE",
-    "sanctions",
-    "Ukraine",
-    "Russie",
-    "OTAN",
-    "Zelensky"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5ace47ea7ce70c6c17b53f5485293721",
-   "titre": "Comment les laboratoires français organisent l’accès de leurs chercheurs à l’IA",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/11/23/comment-les-laboratoires-francais-organisent-l-acces-de-leurs-chercheurs-a-l-ia_6814358_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-23T15:44",
-   "recap": "Les chercheurs du CNRS ont obtenu une dérogation pour recourir aux services d’OpenAI et d’Anthropic. Parallèlement, une infrastructure mutualise les ressources de plus d’une vingtaine d’établissements universitaires pour l’accès à l’IA.",
-   "points_cles": [
-    "CNRS obtient dérogation OpenAI/Anthropic",
-    "Infrastructure mutualisée pour 20+ universités",
-    "Accès à l’IA facilité"
-   ],
-   "mots_cles": [
-    "CNRS",
-    "OpenAI",
-    "Anthropic",
-    "infrastructure mutualisée",
-    "universités"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "528dd22b3151cb8f7c6ef4814a3d9aa8",
-   "titre": "Jensen Huang réintégré à la tête de Nvidia par son conseil d’administration, deux semaines après avoir démissionné à la suite de soupçons d’espionnage chinois",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/23/jensen-huang-reintegre-comme-directeur-general-et-president-de-nvidia-par-le-conseil-d-administration-deux-semaines-apres-avoir-demissionne-suite-a-des-suspicions-d-espionnage-chinois_6814392_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-23T15:43",
-   "recap": "Jensen Huang a été réintégré à la tête de Nvidia par son conseil d’administration, deux semaines après avoir démissionné suite à des soupçons d’espionnage chinois. Le retour de Huang survient après des appels répétés du président américain Donald Trump, proche de l’entrepreneur, à sa réintégration. Le conseil d’administration a accepté la demande de Trump et a réaffecté Huang à son poste de dirigeant. Aucun détail supplémentaire sur les raisons de la démission ou les mesures prises par Nvidia n’est fourni dans le texte. Le contexte met en lumière l’influence de Trump sur les décisions de leadership au sein de la société. La situation reste limitée aux informations mentionnées, sans chiffres ni données précises.",
-   "points_cles": [
-    "Huang réintégré par le conseil d’administration",
-    "Départ de Huang lié à des soupçons d’espionnage chinois",
-    "Trump a appelé à son retour",
-    "Pas de chiffres ou détails supplémentaires"
-   ],
-   "mots_cles": [
-    "Jensen Huang",
-    "Nvidia",
-    "Donald Trump",
-    "espionnage chinois",
-    "réintégration"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "64f28c6b79e4c70c04dcaad9a482b40f",
-   "titre": "Espagne : l’indépendantiste catalan Carles Puigdemont définitivement blanchi par la justice",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/23/espagne-l-independantiste-catalan-carles-puigdemont-definitivement-blanchi-par-la-justice_6814403_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-23T15:43",
-   "recap": "Le Tribunal suprême espagnol a rendu une décision qui ouvre la voie au retour en Espagne du leader indépendantiste catalan Carles Puigdemont. Puigdemont avait déclaré qu’il ne rentrerait pas avant les élections législatives du 29 novembre. La décision de justice ne précise pas de date exacte mais indique qu’il pourra revenir en Espagne. Aucun autre détail sur les conditions ou les implications de cette décision n’est fourni dans le texte.",
-   "points_cles": [
-    "Décision du Tribunal suprême espagnol",
-    "Puigdemont autorisé à revenir",
-    "Il ne rentrera pas avant le 29 novembre",
-    "Pas de date précise donnée",
-    "Pas d’autres détails fournis"
-   ],
-   "mots_cles": [
-    "Tribunal suprême",
-    "Carles Puigdemont",
-    "indépendantisme catalan",
-    "retour en Espagne",
-    "élections législatives"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c92eed340def253384653d260a192097",
-   "titre": "La Turquie affirme que le PKK a évacué 14 autres bases du nord de l’Irak, une nouvelle étape majeure vers la paix",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/23/la-turquie-affirme-que-le-pkk-a-evacue-14-autres-bases-du-nord-de-l-irak-une-nouvelle-etape-majeure-vers-la-paix_6814400_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-23T15:43",
-   "recap": "La Turquie déclare que le PKK a évacué 14 bases supplémentaires dans le nord de l’Irak, marquant une avancée significative vers la paix. Ce développement s’inscrit dans le cadre d’un processus de paix entamé en 2024 entre Ankara et le groupe armé, visant à mettre fin à une guérilla de plus de quarante ans qui a coûté environ 50 000 vies.",
-   "points_cles": [
-    "PKK évacue 14 bases au nord de l’Irak",
-    "Processus de paix lancé en 2024",
-    "Objectif : fin d’une guérilla de 40+ ans",
-    "Coût humain estimé à 50 000 morts"
-   ],
-   "mots_cles": [
-    "Turquie",
-    "PKK",
-    "nord de l’Irak",
-    "processus de paix",
-    "guérilla",
-    "50 000 morts"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5f87d44c20538ac8f9ce1aea4068fe72",
-   "titre": "A Paris, les conflits autour de l’espace public pourraient faire le bonheur du secteur privé",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/23/a-paris-les-conflits-autour-de-l-espace-public-pourraient-faire-le-bonheur-du-secteur-prive_6814387_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-23T15:42",
-   "recap": "Dans la capitale, la diminution de l'automobile a entraîné un important mouvement de mixité des usages sur la chaussée au cours de la dernière décennie. Cette évolution a créé des frictions et des conflits autour de l'espace public. La mairie ne dispose pas des moyens suffisants pour réguler seule ce nouvel afflux et les tensions qui en découlent.",
-   "points_cles": [
-    "Diminution de l'automobile à Paris",
-    "Mixité des usages sur la chaussée",
-    "Frictions et conflits publics",
-    "Mairie limitée dans la régulation"
-   ],
-   "mots_cles": [
-    "automobile",
-    "mixité des usages",
-    "espace public",
-    "frictions",
-    "régulation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9c936e4e6a2e30e16a8a8f41b097871a",
-   "titre": "Albin Michel : après le départ d’Amélie Nothomb, 165 salariés apportent leur soutien à la direction",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/23/albin-michel-apres-le-depart-d-amelie-nothomb-165-salaries-apportent-leur-soutien-a-la-direction_6814404_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-23T15:42",
-   "recap": "Albin Michel, maison d’édition, a récemment perdu son autrice vedette Amélie Nothomb, qui a quitté la maison après le licenciement de son attachée de presse, Florence Godfernaux, pour harcèlement. En réponse à ce départ, 165 salariés ont signé une lettre de soutien à la direction, affirmant leur fierté d’appartenir à une maison qui « protège ses collaborateurs ». Les signataires soulignent que la décision de la maison d’édition de mettre fin au contrat de Godfernaux est un acte de protection envers ses employés, même si cela implique de perdre une autrice de renom. La lettre de soutien met en avant la valeur de la sécurité et du respect au sein de l’entreprise, et exprime la confiance des salariés dans la direction. Elle ne détaille pas les raisons précises du licenciement, mais insiste sur la nécessité de défendre les collaborateurs contre le harcèlement. La situation illustre un conflit entre la protection des employés et la préservation de la réputation de la maison d’édition.",
-   "points_cles": [
-    "165 salariés soutiennent la direction",
-    "Amélie Nothomb quitte Albin Michel",
-    "Florence Godfernaux licenciée pour harcèlement",
-    "Maison d’édition protège ses collaborateurs"
-   ],
-   "mots_cles": [
-    "Albin Michel",
-    "Amélie Nothomb",
-    "harcèlement",
-    "soutien salariés"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "14bc7164194e5ffcf1bc8108cbcefd15",
-   "titre": "Grand Paris Express : Valérie Pécresse juge « très compromise » la mise en service de la ligne 18 avant la fin de l’année",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/23/grand-paris-express-valerie-pecresse-juge-tres-compromise-la-mise-en-service-de-la-ligne-18-avant-la-fin-de-l-annee_6814396_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-23T15:42",
-   "recap": "Le lancement du premier tronçon du Grand Paris Express a été reporté à plusieurs reprises. La présidente de la région Île-de-France, Valérie Pécresse, estime que la mise en service de la ligne 18 avant la fin de l’année est « très compromise ». Elle pointe du doigt Alstom et son logiciel d’automatisation comme cause du retard. De plus, les deux mois de marche à blanc, nécessaires avant le déploiement de la ligne 18, n’ont pas encore commencé.",
-   "points_cles": [
-    "Report répété du lancement du tronçon",
-    "Pécresse critique Alstom et son logiciel",
-    "Marche à blanc non commencée",
-    "Mise en service avant fin d’année compromise"
-   ],
-   "mots_cles": [
-    "Grand Paris Express",
-    "ligne 18",
-    "Alstom",
-    "marche à blanc",
-    "Valérie Pécresse"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "64fcf1c4f1b3920f8a81e58c29990461",
-   "titre": "Deux navires russes attaqués dans les eaux libyennes, une extension inédite de la guerre russo-ukrainienne",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/11/23/deux-navires-russes-attaques-dans-les-eaux-libyennes-une-extension-inedite-de-la-guerre-russo-ukrainienne_6814397_3212.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-23T15:41",
-   "recap": "Le 22 novembre 2023, deux navires russes ont été attaqués dans les eaux de Benghazi, en Libye, par sept drones navals revendiqués par le président ukrainien Volodymyr Zelensky. L’attaque a eu lieu dans le cadre de la guerre russo‑ukrainienne et vise à démontrer la capacité de l’Ukraine à cibler les intérêts russes hors de son territoire. Les navires transportaient de l’armement, ce qui souligne l’enjeu stratégique de l’opération. L’incident illustre une extension géographique de la confrontation, touchant un pays tiers, la Libye. Les conséquences attendues incluent une intensification des tensions internationales et une possible réaction de la Russie ou de la communauté internationale.",
-   "points_cles": [
-    "Deux navires russes attaqués à Benghazi",
-    "Sept drones navals utilisés",
-    "Objectif : démontrer la portée ukrainienne",
-    "Navires transportaient de l’armement",
-    "Incident montre l’extension de la guerre"
-   ],
-   "mots_cles": [
-    "Benghazi",
-    "drones navals",
-    "armement russe",
-    "guerre russo‑ukrainienne",
-    "Libye",
-    "Zelensky"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c5848ba48c6bb7990c4258201d69775c",
-   "titre": "Présidentielle 2027 : les élus locaux au cœur de la campagne",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/23/presidentielle-2027-les-elus-locaux-au-c-ur-de-la-campagne_6814386_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-23T15:41",
-   "recap": "Les maires élus en mars 2027 sont au centre de la campagne présidentielle, utilisés comme vitrines par les partis ou comme candidats potentiels. Chaque parrainage compte pour la visibilité et l’influence politique.",
-   "points_cles": [
-    "Maires élus en mars 2027 ciblés par les partis",
-    "Utilisation comme vitrines ou candidats",
-    "Chaque parrainage compte"
-   ],
-   "mots_cles": [
-    "présidentielle 2027",
-    "maires",
-    "parrainage",
-    "vitrine",
-    "candidats"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "95c4dbd3a7649d4685781f3a4a2c73cf",
-   "titre": "Présidentielle 2027 : à Tarascon, le maire RN veut faire de la ville « une vitrine » pour Marine Le Pen",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/23/presidentielle-2027-a-tarascon-le-maire-rn-veut-faire-de-la-ville-une-vitrine-pour-marine-le-pen_6814388_823448.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-23T15:41",
-   "recap": "Alexandre Ducouret, élu maire de Tarascon (15 000 habitants) en mars, souhaite soutenir Marine Le Pen en 2027 en présentant la ville comme une vitrine de son parti. Il met en avant sa gestion municipale pour gagner en visibilité. Cependant, huit mois après son entrée en fonction, les résultats de cette stratégie restent inexistants.",
-   "points_cles": [
-    "Ducouret élu en mars à Tarascon",
-    "Il veut promouvoir Marine Le Pen en 2027",
-    "Il utilise la gestion municipale comme vitrine",
-    "Résultats manquants après huit mois"
-   ],
-   "mots_cles": [
-    "Tarascon",
-    "Alexandre Ducouret",
-    "Marine Le Pen",
-    "présidentielle 2027",
-    "vitrine"
    ],
    "nature": "fait"
   }
