@@ -1,6 +1,644 @@
 {
- "maj": "2026-12-05T14:10",
+ "maj": "2026-12-06T14:21",
  "articles": [
+  {
+   "id": "58ba7538b9faf82cf04c7e533d273fa0",
+   "titre": "Témoignage – Passionné de sport auto, Luc en est à sa deuxième Tesla Model 3 et ne regrette pas le thermique",
+   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/355623-temoignage-passionne-de-sport-auto-luc-en-est-a-sa-deuxieme-tesla-model-3-et-ne-regrette-pas-le-thermique/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": true,
+   "date": "2026-12-06T14:21",
+   "recap": "Luc, passionné de sports automobiles, a d’abord opté pour une hybride rechargeable Hyundai Ioniq PHEV, mais les limites de cette berline l’ont conduit à acheter une Tesla Model 3. Il possède déjà son deuxième exemplaire et ne regrette pas de rester sur un moteur thermique plutôt que d’opter directement pour l’électrique.",
+   "points_cles": [
+    "Luc est passionné de sports automobiles",
+    "Il a commencé avec une hybride rechargeable Hyundai Ioniq PHEV",
+    "Les limites de l’Ioniq l’ont poussé vers une Tesla Model 3",
+    "Il possède déjà deux Tesla Model 3",
+    "Il ne regrette pas de rester sur un moteur thermique"
+   ],
+   "mots_cles": [
+    "Luc",
+    "Hyundai Ioniq PHEV",
+    "Tesla Model 3",
+    "hybride rechargeable",
+    "moteur thermique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ca70db9a823b384215fd4b37300b4ab8",
+   "titre": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
+   "lien": "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-06T14:20",
+   "recap": "Isar Aerospace a annoncé le lancement de la fusée Spectrum Super Heavy, un lanceur partiellement réutilisable de 101 mètres capable de placer jusqu’à 50 tonnes en orbite basse, avec un premier vol prévu pour 2031 et une production annuelle de 40 fusées. SpaceX prévoit de désorbiter environ 1 000 satellites Starlink, soit plus de 9 % de sa constellation, pour respecter les exigences de contact permanent avec le sol, en contrôlant leur rentrée au-dessus de l’océan. Le déploiement de ces satellites pourrait libérer environ 30 tonnes de nanoparticules d’oxyde d’aluminium, pouvant affecter la couche d’ozone. La sonde BepiColombo, après huit ans de voyage, a atteint Mercure mais un bug logiciel a interrompu prématurément son freinage, la laissant sur une orbite de 75 heures au lieu de 58 heures ; l’ESA et Airbus vont corriger le problème sans mettre à jour le logiciel, et le calendrier scientifique reste inchangé, avec la séparation des modules Mio et MPO prévue en décembre 2026 et les observations débutant en avril 2027.",
+   "points_cles": [
+    "Spectrum Super Heavy : 101 m, 50 t, 2031",
+    "SpaceX désorbite 1 000 satellites Starlink",
+    "Bug BepiColombo : orbite 75 h, pas de mise à jour logicielle",
+    "Bilan environnemental : 30 t de nanoparticules"
+   ],
+   "mots_cles": [
+    "Spectrum Super Heavy",
+    "Starlink",
+    "BepiColombo",
+    "nanoparticules",
+    "orbite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7515190425f1f2c4ad408f039d784ce8",
+   "titre": "BMW prépare une grosse mise à jour : voici ce qui va changer pour les propriétaires de voitures électriques",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354696-bmw-prepare-une-grosse-mise-a-jour-voici-ce-qui-va-changer-pour-les-proprietaires-de-voitures-electriques/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-06T14:20",
+   "recap": "À partir de décembre 2026, BMW déploiera une mise à jour logicielle majeure (11/2026.3) sur ses véhicules électriques, introduisant 24 nouveautés. Elle vise notamment à réduire les problèmes de stations de recharge saturées en estimant l’occupation des bornes via l’historique de fréquentation et en permettant le signalement de bornes défectueuses depuis l’écran central. Le système de navigation sera amélioré avec une représentation 3D des voies, l’intégration des données Google Maps Places et la possibilité de consulter horaires et avis de commerces. Une nouvelle fonction analysera le style de conduite des propriétaires du iX3, affichant les résultats dans l’application My BMW. D’autres ajouts incluent l’amélioration de l’assistant vocal IA, l’accès à Amazon Prime Video et la désactivation du déverrouillage automatique à domicile. La disponibilité dépendra du système embarqué : les modèles avec BMW Operating System X recevront la plupart des fonctionnalités, tandis que 9 d’entre elles seront disponibles sur les OS 8.5 et 9 selon les modèles. Le déploiement débutera en décembre, sans besoin de concession, et l’installation prendra quelques minutes.",
+   "points_cles": [
+    "Mise à jour 11/2026.3 lancée en décembre 2026",
+    "Fonctionnalité d’estimation de l’occupation des bornes de recharge",
+    "Signalement de bornes défectueuses depuis l’écran central",
+    "Navigation 3D et intégration Google Maps Places",
+    "Analyse du style de conduite disponible sur l’iX3"
+   ],
+   "mots_cles": [
+    "BMW",
+    "mise à jour logicielle",
+    "bornes de recharge",
+    "navigation 3D",
+    "style de conduite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b8ad6011149fa460d7f693e44d834881",
+   "titre": "Et si trois petites minutes suffisaient pour donner une seconde vie aux batteries de nos voitures électriques ?",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/batterie/354912-et-si-trois-petites-minutes-suffisaient-pour-donner-une-seconde-vie-aux-batteries-de-nos-voitures-electriques/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-06T14:20",
+   "recap": "Des chercheurs de l'Université de Nouvelle-Galles du Sud (UNSW) ont développé une méthode permettant d'évaluer l'état de santé d'une cellule de batterie électrique en moins de trois minutes, contre une dizaine d'heures avec les tests traditionnels. La technique consiste à envoyer de courtes impulsions électriques et à analyser la réponse via des modèles statistiques, offrant une précision supérieure à 90 %. Elle vise à faciliter le tri des batteries usagées pour leur seconde vie dans des installations stationnaires, réduisant ainsi les coûts de diagnostic de 120 $ australiens (≈70 €) à moins de 25 $ (≈14 €). Le projet, financé à 1,3 million de dollars australiens et en partenariat avec DY New Energy, prévoit de tester la méthode sur plus de 500 batteries dans des conditions réelles, sans calendrier de commercialisation annoncé. Si les résultats se confirment, cette technologie pourrait surmonter un obstacle majeur à la réutilisation des batteries automobiles, un enjeu croissant pour l'Europe.",
+   "points_cles": [
+    "Méthode d'évaluation en <3 min avec >90 % de précision",
+    "Réduction des coûts de diagnostic d’environ 80 %",
+    "Compatibilité avec plusieurs chimies (LFP, NMC, NCA)",
+    "Phase de test sur 500 batteries en conditions réelles",
+    "Pas encore de calendrier de commercialisation"
+   ],
+   "mots_cles": [
+    "batteries électriques",
+    "évaluation rapide",
+    "seconde vie",
+    "réemploi",
+    "coût",
+    "IA"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "74bcecd6f5772f027c8a20199654fb47",
+   "titre": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+   "lien": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-06T14:19",
+   "recap": "Le 1er décembre 2026, Amazon a présenté Ergo, un modèle de langage à 1 100 milliards de paramètres, dont seulement 55 milliards sont activés par token grâce à une architecture Mixture of Experts (MoE). Cette approche, reprise de 1991 et popularisée par Google Brain en 2017, découpe le modèle en sous‑réseaux (experts) et active seulement quelques-uns à chaque étape, réduisant le coût de calcul. Mistral AI a relancé l’intérêt en 2023 avec Mixtral 8x7B, qui compte 46,7 milliards de paramètres mais n’en utilise que 12,9 milliards par token, ce qui lui confère une vitesse et un coût similaires à un modèle dense de 12,9 milliards. Le routeur, composant clé, sélectionne les experts les plus pertinents pour chaque token. Bien que MoE diminue les calculs, ils nécessitent toujours la mémoire complète des experts, ce qui peut atteindre 94 Go GPU pour Mixtral. Les modèles MoE sont donc plus rapides mais pas moins gourmands en mémoire et plus délicats à ajuster.",
+   "points_cles": [
+    "Ergo utilise 55 milliards de paramètres sur 1 100 milliards grâce à MoE.",
+    "Mistral Mixtral 8x7B active 12,9 milliards de paramètres sur 46,7 milliards par token.",
+    "Le routeur choisit les experts les plus pertinents pour chaque token.",
+    "MoE réduit le coût de calcul mais nécessite la mémoire complète des experts.",
+    "Les modèles MoE sont plus rapides mais plus délicats à ajuster."
+   ],
+   "mots_cles": [
+    "Ergo",
+    "Mixture of Experts",
+    "Mistral",
+    "Mixtral",
+    "routeur",
+    "calcul"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0e703a084d2d06f2eac6d0c9e852f611",
+   "titre": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
+   "lien": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-06T14:19",
+   "recap": "Trichoplax adhaerens est un petit animal marin dépourvu de neurones et de muscles, mesurant 1 à 2 mm de diamètre et 25 à 50 µm d’épaisseur. Il se déplace activement sur des substrats solides grâce à des milliers de cils sur sa couche cellulaire inférieure, pouvant atteindre 1 mm/min. Sa mobilité et ses changements de forme rapides (<30 s) sont rendus possibles par la réorientation des corps basaux, structures protéiques ancrant les cils. Cette réorientation est déclenchée par un stimulus mécanique et dépend du calcium ; l’absence de Ca²⁺ ou l’inhibition par Verapamil l’empêche. Les mécanismes moléculaires restent inconnus, mais la coordination cellulaire sans système nerveux suggère une forme ancestrale ou simplifiée de système nerveux. L’étude de Trichoplax pourrait éclairer les stratégies des premiers animaux et les innovations évolutives, et montre l’importance d’étendre la recherche au-delà des modèles classiques.",
+   "points_cles": [
+    "Trichoplax se déplace sans neurones ni muscles grâce à des cils.",
+    "La réorientation des corps basaux permet des changements rapides de direction et de forme.",
+    "Le calcium est essentiel à cette réorientation ; son absence bloque la mobilité.",
+    "Les mécanismes moléculaires restent inconnus mais indiquent une coordination cellulaire avancée.",
+    "L’étude de cet organisme simple peut révéler des stratégies évolutives ancestrales."
+   ],
+   "mots_cles": [
+    "Trichoplax adhaerens",
+    "cils",
+    "corps basaux",
+    "calcium",
+    "mobilité sans neurones"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "35ff80149e26aea02fc8dbe733447404",
+   "titre": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
+   "lien": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-06T14:18",
+   "recap": "Le ministre français de la diplomatie, Jean‑Noël Barrot, a déclaré le 6 décembre 2026 en Lituanie que l’Europe n’a pas l’intention d’isoler l’exclave russe de Kaliningrad et qu’elle ne nourrit aucune ambition territoriale sur le continent. Il a rejeté les allégations de la presse russe selon lesquelles les Européens envisageraient un blocus de Kaliningrad, les qualifiant de propagande. Barrot a souligné que la Russie, sous Poutine, a menacé d’utiliser des armes, y compris nucléaires, contre Kaliningrad si l’OTAN attaquait, et a rappelé que l’Europe a construit une paix de 80 ans sans prétentions coloniales. Il a insisté sur la différence entre la stratégie « coloniale et impérialiste » de Poutine et la politique européenne de paix. Les tensions autour de Kaliningrad restent élevées, avec des exercices militaires de l’OTAN à la frontière et une seule voie ferroviaire reliant l’exclave à la Biélorussie.",
+   "points_cles": [
+    "Barrot dément les allégations de blocus de Kaliningrad",
+    "L’Europe ne cherche pas à étendre ses frontières",
+    "Poutine menace d’armes nucléaires contre Kaliningrad",
+    "Les tensions militaires restent élevées",
+    "Barrot affirme la volonté de paix européenne"
+   ],
+   "mots_cles": [
+    "Kaliningrad",
+    "Jean‑Noël Barrot",
+    "Poutine",
+    "OTAN",
+    "blocus",
+    "paix"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1f476b53675b31a875ac99ba3bfc1d65",
+   "titre": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-06T14:18",
+   "recap": "Le Forum de Doha a abordé la situation du détroit d'Ormuz, décrite comme « ni guerre ni paix ». Le Qatar et le Pakistan tentent de médiatiser entre l'Iran et les États-Unis, mais le levier économique reste un enjeu majeur. L'Iran est toujours sous blocus américain, et les exportations de pétrole et de gaz de la région n'ont pas retrouvé leurs niveaux pré‑guerre. Les monarchies pétrolières du Golfe expriment leur impatience de voir le trafic reprendre, tandis que le ministre iranien des Affaires étrangères, Abbas Araghchi, considère la crise économique comme un prix pour la souveraineté. Une source diplomatique du Golfe avertit que l'impasse n'est pas durable, soulignant les risques d'escalade ou de manifestations mondiales contre la hausse des prix.",
+   "points_cles": [
+    "Détroit d'Ormuz en état de « ni guerre ni paix »",
+    "Médiation Qatar‑Pakistan entre Iran et USA",
+    "Blocus américain sur l'Iran",
+    "Impact économique mondial et régional",
+    "Risques d'escalade ou de protestations"
+   ],
+   "mots_cles": [
+    "Détroit d'Ormuz",
+    "Blocus américain",
+    "Médiation",
+    "Crise économique",
+    "Escalade"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2c20525796db2dbfffb217bd1390c7f7",
+   "titre": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+   "lien": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-06T14:18",
+   "recap": "L’Organisation mondiale de la santé (OMS) a déclaré que la montée de la violence en République démocratique du Congo (RDC) rendrait presque impossible la lutte contre l’épidémie d’Ebola Bundibugyo. Depuis son signalement à la mi‑mai, l’épidémie a fait plus de 6 000 morts sur plus de 12 000 cas confirmés, mais le bilan réel pourrait être bien supérieur. Les combats armés, les violences contre les civils et les attaques ciblées contre les agents de santé aggravent la transmission et menacent de faire basculer la flambée hors de contrôle. La violence perturbe la réponse à Ebola dans les provinces d’Ituri, de Haut‑Uele et du Nord‑Kivu, où plus de 95 % des nouveaux cas sont signalés. Des attaques à Cantine en novembre ont fait 94 morts, forcé 34 000 personnes à fuir, y compris cinq patients Ebola confirmés, et provoqué la fuite de 74 000 personnes supplémentaires au Nord‑Kivu et 40 000 en Ituri. Le déplacement massif de populations empêche le traçage des contacts, la prise en charge des patients, la décontamination et les enterrements sûrs. Aucun vaccin ni traitement n’existe actuellement contre la souche Bundibugyo.",
+   "points_cles": [
+    "Violence rend la lutte contre Ebola presque impossible",
+    "Plus de 6 000 morts et 12 000 cas confirmés",
+    "Attaques ciblées contre agents de santé aggravent la transmission",
+    "Déplacements massifs interrompent le traçage et les soins",
+    "Pas de vaccin ni traitement contre la souche Bundibugyo"
+   ],
+   "mots_cles": [
+    "Ebola",
+    "RDC",
+    "violence",
+    "OMS",
+    "déplacement",
+    "souche Bundibugyo"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "926859a18440c224e64e47b807e01a29",
+   "titre": "Les secrets du loup d'Intermarché, de retour dans une publicité de Noël",
+   "lien": "https://www.franceinfo.fr/economie/les-secrets-du-loup-d-intermarche-de-retour-dans-une-publicite-de-noel_8317002.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-06T14:17",
+   "recap": "Intermarché a relancé son campagne publicitaire de Noël en présentant un louveteau, suite au succès mondial de son loup de l'année précédente. La première publicité avait généré un milliard de vues à l'échelle mondiale. L'enseigne prévoit de capitaliser sur ce phénomène en lançant des produits dérivés et en espérant des retombées commerciales positives. La nouvelle campagne vise à prolonger l'engouement et à renforcer la visibilité de la marque pendant la période festive.",
+   "points_cles": [
+    "Intermarché relance campagne publicitaire de Noël avec un louveteau",
+    "Succès précédent : 1 000 000 000 vues mondiales",
+    "Objectif : prolonger le phénomène et stimuler les ventes via produits dérivés",
+    "Attente de retombées commerciales positives"
+   ],
+   "mots_cles": [
+    "Intermarché",
+    "louveteau",
+    "publicité de Noël",
+    "milliard de vues",
+    "produits dérivés"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c133d2eb3d36408925acf2b0c058e9fa",
+   "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
+   "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-06T14:17",
+   "recap": "Une étude d’Ankorstore révèle que 40 % des Français prévoient d’acheter leurs cadeaux de Noël à la dernière minute, c’est‑à‑dire la semaine précédant le réveillon. Les 25‑34 ans sont les plus susceptibles de procrastiner (60 % le feront dans les jours qui précèdent le 25 décembre), tandis que les plus de 55 ans préfèrent acheter à l’avance. Les femmes anticipent davantage que les hommes. Pour les commerçants, ces achats de dernière minute représentent 25 % de leurs ventes de fêtes, sans que la crise du pouvoir d’achat ne les inquiète. En parallèle, une enquête de Cofidis indique que 60 % des Français sentent la pression du réveillon, mais maintiennent un budget moyen de 581 € pour Noël en 2026, contre 491 € en 2025.",
+   "points_cles": [
+    "40 % des Français achètent à la dernière minute",
+    "Les 25‑34 ans sont les plus procrastinateurs",
+    "Les femmes anticipent plus que les hommes",
+    "Les achats de dernière minute représentent 25 % des ventes des commerçants",
+    "Le budget moyen de Noël passe de 491 € à 581 € entre 2025 et 2026"
+   ],
+   "mots_cles": [
+    "procrastination",
+    "budget Noël",
+    "achats de dernière minute",
+    "générations",
+    "commerce"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "75e794126053ae8c3268cccd08826eb9",
+   "titre": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-06T14:16",
+   "recap": "Edouard Philippe, candidat d’Horizons, a admis dans l’émission \"Franc-Jeu\" que sa campagne présidentielle est difficile et que les sondages sont mauvais, mais il refuse de renoncer à ses idées et ne veut pas changer son ton. Il a précisé qu’il ne souhaite pas faire de clash. Marine Le Pen a rencontré Giorgia Meloni à Rome pour explorer des alliances européennes. François Bayrou a critiqué David Lisnard et Philippe pour leurs positions sur l’organisation de la France. Raphaël Glucksmann tient son premier grand meeting à Paris, tandis que Fabien Roussel organise un meeting à Avion, Pas‑de‑Calais. 187 parlementaires appellent à un débat collectif des quatre principaux candidats de droite et centre en janvier. Les meetings de Glucksmann et Roussel sont annoncés mais leurs horaires précis ne sont pas mentionnés dans le texte.",
+   "points_cles": [
+    "Philippe reconnaît la faiblesse des sondages mais ne veut pas abandonner",
+    "Le Pen et Meloni cherchent des alliances européennes",
+    "Bayrou critique Lisnard et Philippe sur l’organisation de la France",
+    "Glucksmann et Roussel organisent des meetings pour dynamiser leur campagne",
+    "187 parlementaires demandent un débat collectif en janvier"
+   ],
+   "mots_cles": [
+    "Edouard Philippe",
+    "Marine Le Pen",
+    "Giorgia Meloni",
+    "Raphaël Glucksmann",
+    "Fabien Roussel"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5439f4bbb230fde7c304ea3796389fb8",
+   "titre": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+   "lien": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-06T14:16",
+   "recap": "Trois cas de diphtérie ont été diagnostiqués dans une même famille à Lille, dans le Nord, le 4 décembre. L'enfant admis aux urgences pédiatriques a présenté des symptômes, et son diagnostic a été confirmé. Un adulte et un autre enfant de la famille ont également été testés positifs. L'Agence Régionale de Santé (ARS) a lancé une campagne de dépistage élargie à l'école de l'un des enfants et a informé la famille et le personnel scolaire pour un dépistage, un traitement antibiotique préventif et la vérification du statut vaccinal. La diphtérie est une maladie rare mais potentiellement mortelle, caractérisée par une angine volumineuse pouvant entraîner une asphyxie et un arrêt cardiaque, ainsi que des complications cardiaques ou neurologiques. Les autorités soulignent l'importance de la vaccination obligatoire, qui est efficace à plus de 95 %, et expriment leur inquiétude face à la montée du refus vaccinal. Au total, cinq patients ont été atteints de diphtérie dans le Nord durant l'hiver 2026.",
+   "points_cles": [
+    "Trois cas de diphtérie détectés dans une même famille à Lille",
+    "L'ARS a lancé une campagne de dépistage à l'école",
+    "La diphtérie est rare mais potentiellement mortelle",
+    "Vaccination obligatoire et efficace à 95 %",
+    "Inquiétude face au refus vaccinal"
+   ],
+   "mots_cles": [
+    "diphtérie",
+    "Lille",
+    "ARS",
+    "vaccination",
+    "dépistage"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6445cec905fdb8fe3c09c60f3e1f0245",
+   "titre": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-06T14:16",
+   "recap": "Les nageurs français Lysander Osman, Carl Aitkaci, Léon Marchand et Maxime Grousset ont remporté le bronze au relais 4×100 m 4 nages aux Mondiaux de natation de Pékin, le 6 décembre. La France a terminé troisièmes au tableau des médailles avec six titres, dont quatre or, un argent et un bronze. Le relais français a battu le record national en 3 min 18 s 37, après une remontée spectaculaire de Léon Marchand sur le 100 m papillon et un final de Maxime Grousset en crawl de 43 s 84. Les États‑Unis ont dominé l’épreuve avec un nouveau record du monde de 3 min 14 s 79, suivis de la Russie. La performance française s’inscrit dans une série de succès individuels et collectifs de la délégation en Chine.",
+   "points_cles": [
+    "Bronze au 4×100 m 4 nages pour la France",
+    "Record national battu en 3 min 18 s 37",
+    "Léon Marchand et Maxime Grousset ont mené la remontée",
+    "Les États‑Unis ont établi un nouveau record du monde",
+    "France termine troisièmes au tableau des médailles"
+   ],
+   "mots_cles": [
+    "France",
+    "Mondiaux de natation",
+    "Bronze",
+    "4×100 m 4 nages",
+    "Record national"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ed9fe72cd769380c4cfd50f71fec8c77",
+   "titre": "« Nous payons des décennies de récession de l’enseignement des maths » : crise de recrutement dans les écoles d’ingénieurs",
+   "lien": "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-06T14:15",
+   "recap": "Les écoles d’ingénieurs font face à une baisse du recrutement parmi les lycéens, qui montrent moins d’intérêt pour les sciences. Cette diminution crée une crise de recrutement dans ces institutions. Les écoles doivent donc chercher à attirer de nouveaux profils pour compenser la perte de candidats traditionnels.",
+   "points_cles": [
+    "Baisse du recrutement parmi les lycéens",
+    "Intérêt décroissant pour les sciences",
+    "Crise de recrutement dans les écoles d’ingénieurs",
+    "Besoin d’attirer de nouveaux profils"
+   ],
+   "mots_cles": [
+    "recrutement",
+    "lycéens",
+    "sciences",
+    "écoles d’ingénieurs",
+    "crise"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a938c6bc8b1c66a525b9f59566bf105a",
+   "titre": "Pierre Tallet, l’égyptologue qui affectionne les chemins de traverse",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-06T14:15",
+   "recap": "Pierre Tallet est un chercheur discret et amoureux des déserts. Il est l’auteur de la découverte de papyrus. Ces papyrus contiennent des enseignements sur la construction de la pyramide de Khéops. La découverte a été faite dans un contexte de recherche égyptologique. Les papyrus apportent de nouvelles informations sur les techniques de construction. La découverte est considérée comme un événement important dans le domaine de l’égyptologie.",
+   "points_cles": [
+    "Pierre Tallet est un chercheur discret.",
+    "Il a découvert des papyrus sur la pyramide de Khéops.",
+    "Les papyrus contiennent des enseignements sur la construction.",
+    "La découverte est importante pour l’égyptologie."
+   ],
+   "mots_cles": [
+    "Pierre Tallet",
+    "papyrus",
+    "pyramide de Khéops",
+    "construction",
+    "égyptologie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9d3a5d0f6486b661ce259457b11ac35f",
+   "titre": "Sur les réseaux sociaux, la multiplication des « médias indépendants » gérés par IA et pas tout à fait neutres",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/sur-les-reseaux-sociaux-la-multiplication-des-medias-independants-geres-par-ia-et-pas-tout-a-fait-neutres_6818565_823448.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-06T14:15",
+   "recap": "Des comptes de médias indépendants sur les réseaux sociaux, tels que Blik, Kaïros, Phyz, L’astérisque et Cervo, diffusent des vidéos générées par intelligence artificielle. Ces contenus sont parfois largement repris par des militants de divers horizons. La diffusion se fait sans grande transparence quant à la provenance ou à la neutralité des vidéos.",
+   "points_cles": [
+    "Médias indépendants utilisent l’IA pour créer du contenu",
+    "Les vidéos sont reprises par militants de tous bords",
+    "Transparence limitée sur la provenance des vidéos"
+   ],
+   "mots_cles": [
+    "IA",
+    "médias indépendants",
+    "réseaux sociaux",
+    "transparence",
+    "militants"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "747783a564deaa05bf0884fae7e6d07c",
+   "titre": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-06T14:14",
+   "recap": "Le 14 décembre 2025, Naveed Akram et son père Sajid ont ouvert le feu pendant une dizaine de minutes sur la plage de Bondi, à Sydney, ciblant une foule rassemblée pour célébrer Hanoukka. Sixteen personnes ont été tuées. Un an après l’attentat, des milliers de personnes se sont réunies pour rendre hommage aux victimes.",
+   "points_cles": [
+    "Attentat antisémite à Bondi le 14 décembre 2025",
+    "Naveed Akram et son père Sajid responsables",
+    "16 morts",
+    "Homage collectif un an après"
+   ],
+   "mots_cles": [
+    "Bondi",
+    "Sydney",
+    "Hanoukka",
+    "Naveed Akram",
+    "Sajid",
+    "attentat antisémite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ce5fb72de64b9c746d42b4540b2518cd",
+   "titre": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-06T14:13",
+   "recap": "L’initiative de l’ingénieur Jean‑Marc Jancovici, une assemblée citoyenne, est à mi‑parcours. En février, 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets environnementaux, sociétaux ou économiques.",
+   "points_cles": [
+    "Initiative de Jean‑Marc Jancovici",
+    "Assemblée citoyenne à mi‑parcours",
+    "150 citoyens tirés au sort",
+    "Décisions sur sujets environnementaux, sociétaux, économiques"
+   ],
+   "mots_cles": [
+    "Jean‑Marc Jancovici",
+    "assemblée citoyenne",
+    "citoyens",
+    "sujets environnementaux",
+    "sociétaux",
+    "économiques"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "95e2907bcd958d02f7e44d8da49f8de7",
+   "titre": "La biscuiterie La Mère Poulard se met aux sablés apéritifs",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-06T14:13",
+   "recap": "La biscuiterie La Mère Poulard, reprise il y a un an par l’ancien patron des bonbons Têtes Brulées, a annoncé une diversification de son activité en se lançant dans la production de sablés apéritifs.",
+   "points_cles": [
+    "La Mère Poulard reprend son activité après un an de reprise",
+    "Le nouveau dirigeant est l’ancien patron de Têtes Brulées",
+    "La biscuiterie diversifie son offre en sablés apéritifs"
+   ],
+   "mots_cles": [
+    "La Mère Poulard",
+    "Têtes Brulées",
+    "sablés apéritifs",
+    "diversification"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ac13a323901f205da4a7b52f8d663c5b",
+   "titre": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-06T14:13",
+   "recap": "Les héritiers disposent de six mois pour déclarer la succession et régler les droits. Le processus commence par l’ouverture du testament. Ensuite, le notaire évalue le patrimoine du défunt. Le notaire joue un rôle-clé tout au long de ces étapes. Les héritiers doivent respecter les délais pour éviter des pénalités.",
+   "points_cles": [
+    "Six mois pour déclarer la succession",
+    "Ouverture du testament",
+    "Évaluation du patrimoine",
+    "Rôle clé du notaire",
+    "Respect des délais"
+   ],
+   "mots_cles": [
+    "succession",
+    "héritiers",
+    "notaire",
+    "déclaration",
+    "patrimoine",
+    "délai"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bb181adc938fa126e4a8e8d95ccd3284",
+   "titre": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-06T14:12",
+   "recap": "En décembre 2024, Ulrich Siegmund, candidat très populaire de l’AfD, se présente au poste de ministre-président du Land Saxe-Anhalt, une région de l’ex‑Allemagne de l’Est. Le scrutin se tient le 8 décembre devant le parlement local, et le résultat reste incertain. Cette élection marque les débuts chaotiques de l’extrême droite dans la région, après la victoire récente de l’AfD. Les enjeux incluent la stabilité politique et la gestion des tensions sociales. La situation est suivie de près par les médias et les observateurs politiques.",
+   "points_cles": [
+    "Saxe-Anhalt, Land de l’ex‑Allemagne de l’Est",
+    "Ulrich Siegmund, candidat de l’AfD",
+    "Scrutin du 8 décembre, résultat incertain",
+    "Débuts chaotiques de l’extrême droite",
+    "Enjeux de stabilité politique"
+   ],
+   "mots_cles": [
+    "AfD",
+    "Saxe-Anhalt",
+    "Ulrich Siegmund",
+    "scrutin",
+    "extrême droite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d3608f77c6368c63887e948d14cc2154",
+   "titre": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-06T14:12",
+   "recap": "Mariana Mazzucato, économiste, déclare dans une tribune au « Monde » que la fiscalité sur les milliardaires ne suffit pas à corriger les inégalités extrêmes. Elle propose une « pré‑distribution » : l’État, les travailleurs et la société partageraient en amont la richesse qu’ils contribuent à créer. L’objectif est de modifier les règles qui permettent la constitution de fortunes colossales plutôt que de poursuivre les oligarques.",
+   "points_cles": [
+    "La fiscalité actuelle est insuffisante pour réduire les inégalités.",
+    "Mazzucato préconise une pré‑distribution de la richesse.",
+    "L’État, les travailleurs et la société doivent partager la valeur créée.",
+    "L’idée vise à changer les règles favorisant les fortunes colossales.",
+    "La tribune apparaît dans le journal « Monde ».",
+    "Il s’agit d’une proposition d’orientation politique, pas d’une mesure concrète."
+   ]
+  },
+  {
+   "id": "a4ae33a268eb1e6858bd47a2d0f7f0d9",
+   "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-06T14:12",
+   "recap": "Le porte-parole du gouvernement a appelé le député LFI Raphaël Arnault à démissionner après la mort de Quentin Deranque. L’avocate d’Arnault a précisé que le député n’est ni impliqué dans les faits ni partie à la procédure pénale. L’enquête du Figaro a indiqué qu’Arnault aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, ce qui contredit ses affirmations.",
+   "points_cles": [
+    "Porte-parole du gouvernement appelle Arnault à démissionner",
+    "Arnault n’est pas impliqué ni pénalement responsable",
+    "Enquête du Figaro indique qu’Arnault a été informé rapidement",
+    "Arnault conteste cette information"
+   ],
+   "mots_cles": [
+    "Quentin Deranque",
+    "Raphaël Arnault",
+    "LFI",
+    "Figaro",
+    "lynchage",
+    "démission"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "500374f7914b8b8a0316986f5ae6af6e",
+   "titre": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-06T14:11",
+   "recap": "Deux députés macronistes ont soutenu David Lisnard dimanche matin. François Bayrou a appelé les forces du centre à se rassembler pour la présidentielle de 2027. Marine Le Pen est attendue en Italie aux côtés de Giorgia Meloni.",
+   "points_cles": [
+    "Soutien de deux députés macronistes à David Lisnard",
+    "Bayrou appelle à l'unité du centre pour 2027",
+    "Le Pen attendue en Italie avec Meloni"
+   ],
+   "mots_cles": [
+    "David Lisnard",
+    "François Bayrou",
+    "Marine Le Pen",
+    "Giorgia Meloni",
+    "présidentielle 2027"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b0379fb0ffcd31ebf3e24f3065dd6636",
+   "titre": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-06T14:11",
+   "recap": "Sébastien Ledoux, historien, affirme que le déni des violences policières reste très fort, ce qui rend la mémoire de Malik Oussekine toujours d'actualité. Il rappelle que Malik Oussekine a été tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986. Les circonstances de sa mort ont un long héritage national. L'interview a eu lieu dans le magazine « Monde ».",
+   "points_cles": [
+    "Le déni des violences policières est fort",
+    "La mémoire de Malik Oussekine reste d'actualité",
+    "Il a été tué par deux policiers voltigeurs",
+    "Les circonstances ont un héritage national",
+    "Interview dans le Monde"
+   ],
+   "mots_cles": [
+    "Sébastien Ledoux",
+    "Malik Oussekine",
+    "violences policières",
+    "déni",
+    "mémoire",
+    "1986"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "ef70f6d1a570b1975ab3afbc0afafc3e",
    "titre": "Témoignage – Recalé par ses collègues pour un Porsche Macan thermique, Nicolas est aujourd'hui ravi de rouler en Audi A6 Avant e-tron",
@@ -3402,868 +4040,6 @@
     "financement libyen",
     "peine d’emprisonnement",
     "pourvoi en cassation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9efbcac9f9312c88467a4e009d121e2c",
-   "titre": "Témoignage – À 29 ans, Yoann a acheté sa première voiture électrique d’occasion pour moins de 13 000 €",
-   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/354260-temoignage-a-29-ans-yoann-a-achete-sa-premiere-voiture-electrique-doccasion-pour-moins-de-13-000-e/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": true,
-   "date": "2026-11-29T14:07",
-   "recap": "Yoann, 29 ans, a acheté sa première voiture électrique d’occasion, un Hyundai Kona coréen, après que sa Citroën C3 diesel soit devenue inutilisable à cause d’un accident. Il a choisi ce modèle pour sa fiabilité et son budget limité, optant pour la version à batterie de 39 kWh. Le prix d’achat était inférieur à 13 000 €.",
-   "points_cles": [
-    "Accident de la C3 diesel a précipité l’achat",
-    "Choix d’un Hyundai Kona coréen pour fiabilité",
-    "Batterie de 39 kWh",
-    "Prix d’achat < 13 000 €"
-   ],
-   "mots_cles": [
-    "Yoann",
-    "Hyundai Kona",
-    "voiture électrique",
-    "budget",
-    "accident"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "357cd30937af2d8965753785aa0f2aba",
-   "titre": "Le loup mal-aimé d’Intermarché est de retour : découvrez le teaser de la publicité de Noël 2026",
-   "lien": "https://www.numerama.com/politique/2387271-le-loup-mal-aime-dintermarche-est-de-retour-decouvrez-le-teaser-de-la-publicite-de-noel-2026.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-29T14:06",
-   "recap": "Le loup mal‑aimé d’Intermarché, qui a touché le cœur d’Internet en 2025 grâce à un film d’animation de 2 minutes, revient en 2026 avec un nouveau teaser annoncé le 28 novembre. Le teaser, diffusé sur YouTube, Instagram, TikTok et Facebook, montre le loup solitaire marchant dans la neige, rejoint par un louveteau. La publicité complète sera diffusée le 5 décembre. En parallèle, la peluche du loup, initialement prévue pour fin novembre, a été retardée à cause d’un défaut de qualité ; elle sera précommandée à partir du 5 décembre sur le site officiel, avec livraison « dans les prochains mois ». Les fans sont avertis de ne pas acheter de contrefaçons en ligne.",
-   "points_cles": [
-    "Le loup mal‑aimé revient avec un teaser le 28 novembre 2026",
-    "Publicité complète prévue le 5 décembre",
-    "Peluche retardée, précommande à partir du 5 décembre",
-    "Contrefaçons à surveiller"
-   ],
-   "mots_cles": [
-    "Intermarché",
-    "loup mal‑aimé",
-    "publicité",
-    "teaser",
-    "peluche"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "80250293b62c60ff22e62c1446cc00a5",
-   "titre": "La visualisation du Tesla FSD interdite en Europe, un prix de la recharge imbattable chez Auchan et le véhicule autonome n’aurait aucun avenir : le récap Vroom de la semaine",
-   "lien": "https://www.numerama.com/vroom/2386921-la-visualisation-du-tesla-fsd-interdite-en-europe-un-prix-de-la-recharge-imbattable-chez-auchan-et-le-vehicule-autonome-naurait-aucun-avenir-le-recap-vroom-de-la-semaine.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-29T14:06",
-   "recap": "La visualisation Reality View du FSD v15 de Tesla, déployée aux États-Unis le 21 novembre 2026, pourrait être interdite en Europe car les règles locales limitent les affichages susceptibles de distraire le conducteur. En Europe, le FSD reste limité à la branche v14 sous homologation provisoire, chaque nouvelle version devant être réévaluée. Le Plein, service de recharge, propose du 24 novembre 2026 au 13 janvier 2027 un tarif de 0,09 €/kWh sur les bornes lentes des magasins Auchan participants, financé par un crédit sur la carte de fidélité Waaoh!. Des essais de Tesla et Xpeng montrent que leurs systèmes autonomes peuvent circuler dans le trafic dense et les rues étroites de Paris grâce à une IA de bout en bout, mais la réglementation européenne exige toujours la vigilance du conducteur. Le texte mentionne également la promotion de Numerama+ mais ne fournit pas d’informations supplémentaires sur ce service.",
-   "points_cles": [
-    "Reality View du FSD v15 risque d’être interdit en Europe",
-    "Le Plein offre 0,09 €/kWh sur les bornes Auchan",
-    "Les véhicules autonomes de Tesla/Xpeng fonctionnent en centre-ville",
-    "La réglementation européenne exige la vigilance du conducteur"
-   ],
-   "mots_cles": [
-    "Tesla FSD",
-    "Reality View",
-    "Le Plein",
-    "Auchan",
-    "Paris",
-    "autonomie"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0cce36722e56bf7e4ddd3595db5fc37c",
-   "titre": "Plus de 3 000 points de recharge : l'Allemagne voit les choses en grand pour ses camions électriques",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/camions-electriques/353781-plus-de-3-000-points-de-recharge-lallemagne-voit-les-choses-en-grand-pour-ses-camions-electriques/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-29T14:06",
-   "recap": "L’Allemagne a lancé un appel d’offres européen pour équiper 227 aires d’autoroute de stations de recharge pour camions électriques, totalisant plus de 3 100 points de recharge. Parmi eux, 1 251 seront des points MCS (Megawatt Charging System) capables de délivrer une puissance d’environ un mégawatt, et 1 869 seront des points CCS. L’appel est divisé en cinq lots de 45 aires chacun, et les entreprises retenues devront planifier, construire et exploiter les infrastructures pendant 8 ans, avec une option de prolongation de 4 ans. L’objectif est de soutenir l’électrification du transport routier long‑distance en offrant des temps de recharge rapides pendant les pauses des conducteurs.",
-   "points_cles": [
-    "Plus de 3 100 points de recharge pour camions",
-    "1 251 points MCS à 1 MW",
-    "227 aires d’autoroute concernées",
-    "Contrats d’exploitation de 8 ans",
-    "Appel d’offres divisé en 5 lots"
-   ],
-   "mots_cles": [
-    "Allemagne",
-    "recharge camion",
-    "MCS",
-    "CCS",
-    "autoroute",
-    "appel d’offres"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b8a1dea39f9468c710e12bce80ba44ea",
-   "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-   "lien": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-29T14:05",
-   "recap": "Le corps de l'ancien ministre français du Travail Robert Boulin, décédé en 1979 dans des circonstances non élucidées, a été exhumé le 26 novembre 2026 pour une autopsie le 27 novembre. L'opération a été menée par le pôle « cold cases » du parquet de Nanterre, avec la présence de trois magistrats instructeurs, d'un représentant du parquet, d'enquêteurs de la brigade criminelle, de la partie civile et de ses avocats. Des expertises toxicologiques et anatomopathologiques sont en cours. L'enquête, initialement à Versailles, a été transférée au PCSNE le 28 avril 2026, et le parquet a demandé la désignation d'un juge d'instruction pour traiter l'affaire. Robert Boulin, 59 ans, était ministre du Travail sous le gouvernement de Raymond Barre et était considéré comme un potentiel Premier ministre. Sa famille, notamment sa fille Fabienne Boulin‑Burgeat, soutient la thèse d'un assassinat politique plutôt que d'un suicide, dans un contexte où trois ministres sont morts sous la présidence de Valéry Giscard d'Estaing.",
-   "points_cles": [
-    "Exhumation et autopsie de Robert Boulin en 2026",
-    "Enquête transférée au PCSNE après ordonnance de dessaisissement",
-    "Expertises toxicologiques et anatomopathologiques en cours",
-    "Famille prône théorie d'assassinat politique",
-    "Contexte historique de morts de ministres dans les années 1970"
-   ],
-   "mots_cles": [
-    "Robert Boulin",
-    "exhumation",
-    "autopsie",
-    "PCSNE",
-    "assassinat politique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0f45de846c7c11718f916c268e4106c4",
-   "titre": "Pour le Black Friday, Cdiscount retire 40 € au SSD de SanDisk qui s’aimante au dos de votre smartphone",
-   "lien": "https://www.numerama.com/tech/2386807-pour-le-black-friday-cdiscount-retire-40-e-au-ssd-de-sandisk-qui-saimante-au-dos-de-votre-smartphone.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-29T14:05",
-   "recap": "Le SSD externe SanDisk Creator Phone de 1 To, conçu pour se fixer au dos d’un smartphone via MagSafe, permet d’enregistrer directement des vidéos ProRes 4K à 60 fps sur un iPhone 15 Pro ou un modèle Pro plus récent, avec des débits de 1 000 Mo/s en lecture et 950 Mo/s en écriture. Il est compatible aussi avec les Android 14+, les PC et les Mac grâce à un anneau magnétique adhésif. Le produit est robuste (coque silicone, IP65, chute jusqu’à 3 m). Cdiscount propose une remise de 40 € (20 %) pour le Black Friday 2026, le prix passant de 199,99 € à 159,99 €. Cette offre est présentée comme une bonne affaire pour les vidéastes mobiles, bien que les SSD portables classiques restent moins chers pour un usage plus basique. Le Black Friday 2026 s’étend sur un mois, avec des dates clés : avant-premières début novembre, Black Week autour du 20 novembre, Black Friday le 27 novembre, Cyber Monday le 30 novembre.",
-   "points_cles": [
-    "SSD SanDisk Creator Phone fixé au dos du smartphone via MagSafe",
-    "Remise de 40 € sur Cdiscount pour le Black Friday 2026",
-    "Compatibilité iPhone 15 Pro, Android 14+, PC et Mac",
-    "Débits élevés : 1 000 Mo/s lecture, 950 Mo/s écriture",
-    "Robustesse IP65 et chute jusqu’à 3 m"
-   ],
-   "mots_cles": [
-    "SanDisk",
-    "Creator Phone",
-    "Black Friday",
-    "SSD externe",
-    "MagSafe"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b0176314168c2eb6d928191fd1290d8b",
-   "titre": "Après le retrait de Blablacar bus, deux nouveaux opérateurs français vont se lancer en janvier",
-   "lien": "https://www.franceinfo.fr/economie/transports/apres-le-retrait-de-blablacar-bus-deux-nouveaux-operateurs-francais-vont-se-lancer-en-janvier_8305776.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-29T14:04",
-   "recap": "Deux nouveaux opérateurs français, Paco et Kombo, ont annoncé leur lancement en janvier sur le marché des autocars longue distance après le retrait de Blablacar bus. Paco, créé par d'anciens salariés de Blablacar, desservira initialement une vingtaine de villes françaises, dont Marseille, Bordeaux, Toulouse, Rennes, Nantes et Le Havre, sans Paris faute de contrat, et utilisera la majorité de la flotte de Blablacar. Kombo, quant à lui, lancera une plateforme de réservation avec une quinzaine de lignes au départ de Paris, s’appuyant sur son expérience de dix ans dans la vente de billets de bus. Le retrait de Blablacar bus laisse FlixBus, qui détient environ 65 % du marché français, en situation de quasi‑monopole, tandis que les deux nouveaux acteurs cherchent à combler la demande restante. Le marché reste fragile, caractérisé par des prix bas et de faibles marges.",
-   "points_cles": [
-    "Paco et Kombo lancés en janvier après le retrait de Blablacar bus",
-    "Paco desservira ~20 villes sans Paris, Kombo 15 lignes depuis Paris",
-    "FlixBus détient 65 % du marché français",
-    "Les nouveaux opérateurs utilisent la flotte de Blablacar et des autocaristes indépendants",
-    "Le marché est fragile avec prix bas et faibles marges"
-   ],
-   "mots_cles": [
-    "Paco",
-    "Kombo",
-    "Blablacar bus",
-    "FlixBus",
-    "autocars longue distance",
-    "monopole"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "98a2acba13071c6993a5e6f820f03feb",
-   "titre": "Législatives en Espagne: Sanchez dos au mur, la droite et l'extrême droite aux portes du pouvoir",
-   "lien": "https://www.rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-29T14:04",
-   "recap": "Les législatives espagnoles, prévues ce dimanche, pourraient voir le Premier ministre Pedro Sánchez, socialiste, affaibli par des scandales de corruption et une crise du logement, tenter de rester au pouvoir. Les sondages favorisent le Parti populaire (PP) d'Alberto Núñez Feijóo, qui aurait besoin du soutien de l’extrême droite Vox pour former un gouvernement. Le scrutin est scruté comme un indicateur de la montée des forces conservatrices en Europe. La question migratoire, les accidents ferroviaires et la crise du pouvoir d’achat alimentent le mécontentement. Sanchez a appelé à la croissance économique et aux avancées sociales, tout en avertissant d’un « recul » si la droite gagne.",
-   "points_cles": [
-    "Sánchez affaibli par scandales et crise du logement",
-    "PP d’Alberto Núñez Feijóo favori, besoin de Vox",
-    "L’élection est un baromètre européen",
-    "Migration et accidents ferroviaires en débat",
-    "Sánchez promet croissance et avertit d’un recul"
-   ],
-   "mots_cles": [
-    "Pedro Sánchez",
-    "Alberto Núñez Feijóo",
-    "Vox",
-    "crise du logement",
-    "migration",
-    "élections anticipées"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ac1435a46b03ea6e9e83ee089245a8d3",
-   "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
-   "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-29T14:03",
-   "recap": "Marine Le Pen, candidate du Rassemblement national à la présidentielle 2027, a déclaré lors d’un déplacement à la foire des Hérolles que plusieurs enquêtes sur son parti avaient échoué, les qualifiant de « tombées dans les poubelles ». La campagne est entachée par des accusations contre Jordan Bardella, soupçonné d’avoir écrit des textes antisémites, et par des allégations de fuites d’informations au profit du RN. Le Pen a minimisé ces controverses en affirmant que l’enquête se poursuit et que certains sujets polémiques sont délibérément évités. Le député Sébastien Chenu a réaffirmé que le RN ne tolère pas l’antisémitisme, tandis que le président du Crif, Yonathan Arfi, critique le parti comme refuge pour les identitaires. Des incidents de violence ont également été signalés lors d’une convention du mouvement de jeunesse du RN à Paris, avec plusieurs interpellations et blessés. La situation reste tendue alors que la campagne présidentielle approche.",
-   "points_cles": [
-    "Marine Le Pen minimise les enquêtes sur le RN",
-    "Jordan Bardella accusé d’écrits antisémites",
-    "Le Crif critique le RN comme refuge identitaire",
-    "Incidents de violence lors d’une convention RN",
-    "La campagne présidentielle 2027 est marquée par ces controverses"
-   ],
-   "mots_cles": [
-    "Marine Le Pen",
-    "Jordan Bardella",
-    "Rassemblement national",
-    "Crif",
-    "antisémitisme"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "a0c1c210d4c05d60ac2d9520014d3407",
-   "titre": "La ministre de l'Apprentissage veut concentrer les allègements de cotisations patronales sur les secteurs qui recrutent",
-   "lien": "https://www.franceinfo.fr/economie/emploi/la-ministre-de-l-apprentissage-veut-concentrer-les-allegements-de-cotisations-patronales-sur-les-secteurs-qui-recrutent_8305803.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-29T14:03",
-   "recap": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, souhaite concentrer les allègements de cotisations patronales sur les secteurs en tension qui recrutent, notamment le grand âge, l'industrie, les services à la personne, la puériculture, le BTP, l'hôtellerie et la restauration. Elle souligne la nécessité de former les jeunes et cite un besoin de 600 000 emplois dans le grand âge d'ici 2030. Les allègements, qui couvrent les salaires jusqu’à trois SMIC, sont coûteux pour les finances publiques et critiqués par les syndicats pour favoriser les bas salaires. Un groupe d’experts propose de recentrer ces allègements sur deux SMIC. Le gouvernement a annoncé une réforme en novembre et le ministre du Travail a rassuré les entreprises sur le contrôle du coût du travail. La ministre insiste sur le fait que 62 % des jeunes sortant du lycée professionnel trouvent un emploi dans les six mois.",
-   "points_cles": [
-    "Concentrer les allègements sur les secteurs en tension",
-    "Besoin de 600 000 emplois dans le grand âge d’ici 2030",
-    "Allègements couvrant jusqu’à trois SMIC critiqués",
-    "Proposition de recentrer sur deux SMIC",
-    "Réforme annoncée en novembre"
-   ],
-   "mots_cles": [
-    "allègements de cotisations",
-    "secteurs en tension",
-    "grand âge",
-    "SMIC",
-    "réforme"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2e41048ce0046d3bf75eb2bbee247ac1",
-   "titre": "\"En dessous de 5 degrés, on a 40 % d'autonomie en moins\" : quand nos batteries prennent froid",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-29T14:03",
-   "recap": "Le reportage explique que les batteries électriques (vélos, trottinettes, voitures) perdent jusqu’à 40 % d’autonomie lorsqu’il fait en dessous de 5 °C, ce qui oblige les utilisateurs à recharger plus fréquemment. Le phénomène est dû au ralentissement des réactions chimiques dans la batterie. Des témoignages montrent que les conducteurs doivent ajuster leur vitesse et leurs habitudes de conduite en hiver. Des conseillers conseillent d’utiliser des applications pour préchauffer ou prérefroidir la batterie afin de limiter la perte d’autonomie. Les usagers sont donc incités à planifier leurs trajets et à anticiper les besoins de recharge tout au long de la saison froide.",
-   "points_cles": [
-    "Batteries perdent 40 % d’autonomie sous 5 °C",
-    "Réactions chimiques ralenties par le froid",
-    "Utilisateurs doivent recharger plus souvent",
-    "Prévention via applications de gestion de batterie",
-    "Adaptation des habitudes de conduite"
-   ],
-   "mots_cles": [
-    "batterie électrique",
-    "autonomie",
-    "froid",
-    "prévention",
-    "adaptation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0229330b18d729ad2a0a9ec0bae28eb8",
-   "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-11-29T14:02",
-   "recap": "Suite à l'affaire concernant Jensen Huang, le dirigeant de Nvidia, l'administration Trump a imposé des restrictions sur l'accès des entreprises chinoises aux puces américaines, notamment via l'Asie du Sud-Est. Cette mesure s'inscrit dans une stratégie plus large d'endiguement de la Chine, dont l'efficacité est débattue à Washington.",
-   "points_cles": [
-    "Restrictions américaines sur les puces chinoises",
-    "Impact sur l'Asie du Sud-Est",
-    "Stratégie d'endiguement de la Chine",
-    "Débat sur l'efficacité de la politique"
-   ],
-   "mots_cles": [
-    "Jensen Huang",
-    "Nvidia",
-    "Trump",
-    "puces",
-    "Chine",
-    "Asie du Sud-Est"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ff6e5aef3d60ddd9e50461fc68211116",
-   "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
-   "lien": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-29T14:02",
-   "recap": "Quarante-sept ans après la mort non élucidée de Robert Boulin, ancien ministre du Travail, son corps a été exhumé à Nanterre pour une nouvelle autopsie. Le parquet de Nanterre a annoncé que les résultats des expertises toxicologiques sont attendus. Le corps avait déjà été exhumé en 1983. Les investigations ont repris en juin 2024 au pôle « cold cases » du tribunal judiciaire de Nanterre. Les avocats de la fille de Boulin, Fabienne Boulin‑Burgeat, expriment l’espoir que l’exhumation apporte des éclaircissements sur les circonstances de son décès, qui avait été initialement classé suicide par noyade après ingestion de barbituriques en 1979.",
-   "points_cles": [
-    "Exhumation du corps de Robert Boulin en 2024",
-    "Nouvelle autopsie et attente des toxicologies",
-    "Investigation reprise en 2024 au pôle cold cases",
-    "Famille espère éclaircissements sur la mort",
-    "Décès initialement classé suicide par noyade"
-   ],
-   "mots_cles": [
-    "Robert Boulin",
-    "exhumation",
-    "autopsie",
-    "cold cases",
-    "Nanterre"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bd530e4c5546cef4d7ed013667c06ef0",
-   "titre": "Elections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-29T14:02",
-   "recap": "Les élections législatives espagnoles du 29 novembre 2023 sont attendues avec attention. Le Premier ministre Pedro Sánchez, socialiste, est menacé par une coalition possible entre la droite conservatrice et l’extrême droite, représentée par Santiago Abascal, président du parti Vox. Abascal, décrit comme un homme fort, a prononcé un discours anti‑migrants et anti‑gouvernement, galvanisant ses partisans. Les sondages placent la droite en tête, mais l’extrême droite reste légèrement derrière. La coalition pourrait renverser Sánchez, déjà affaibli par des scandales de corruption et une crise du logement. Certains Espagnols craignent un retour à la dictature franquiste. Les premiers résultats seront annoncés vers 21h.",
-   "points_cles": [
-    "Santiago Abascal est le leader du parti Vox, l’extrême droite en Espagne.",
-    "Les sondages montrent la droite conservatrice en tête, l’extrême droite juste derrière.",
-    "Une coalition droite‑extrême droite pourrait renverser le Premier ministre Pedro Sánchez.",
-    "Abascal prône un programme anti‑migrants et anti‑gouvernement.",
-    "Les citoyens craignent un retour à la dictature franquiste après 50 ans de démocratie."
-   ],
-   "mots_cles": [
-    "Santiago Abascal",
-    "Vox",
-    "Pedro Sánchez",
-    "élections législatives",
-    "coalition droite"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2f58f5e201e6f77731ba3c660b3276ff",
-   "titre": "Camille Racca, la jeune docteure qui transforme son immense douleur en savoir scientifique",
-   "lien": "https://www.lemonde.fr/sante/article/2026/11/28/camille-racca-la-jeune-docteure-qui-transforme-son-immense-douleur-en-savoir-scientifique_6816130_1651302.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-29T14:01",
-   "recap": "Camille Racca, 26 ans, a subi une opération pour une péritonite à 16 ans, ce qui lui a causé de grandes souffrances. Aujourd’hui docteure, elle transforme cette douleur en savoir scientifique. Elle milite pour sensibiliser aux handicaps invisibles et aux douleurs chroniques, et pour créer une filière dédiée aux symptômes douloureux rares.",
-   "points_cles": [
-    "Opération péritonite à 16 ans",
-    "Docteure de 26 ans",
-    "Sensibilisation aux handicaps invisibles",
-    "Militant pour douleurs chroniques",
-    "Création d’une filière pour symptômes douloureux rares"
-   ],
-   "mots_cles": [
-    "Camille Racca",
-    "péritonite",
-    "douleurs chroniques",
-    "handicaps invisibles",
-    "filière"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e46b8801e01faac97689b6053c4c6ebb",
-   "titre": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
-   "lien": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-11-29T14:01",
-   "recap": "Le texte évoque les arnaques bancaires, notamment la fraude au président et les faux investissements, et indique que la jurisprudence cherche à s’adapter aux nouveaux modes opératoires des escrocs. Il précise que le remboursement des victimes dépend du statut de l’opération concernée.",
-   "points_cles": [
-    "Arnaques bancaires : fraude au président et faux investissements",
-    "Jurisprudence en adaptation aux nouveaux modes opératoires",
-    "Remboursement dépend du statut de l’opération"
-   ],
-   "mots_cles": [
-    "arnaques bancaires",
-    "fraude au président",
-    "faux investissements",
-    "jurisprudence",
-    "remboursement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e89525fdeac4c069e13cc460d0207fbd",
-   "titre": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/29/democratiser-le-mecenat-c-est-permettre-a-un-commercant-a-un-cabinet-d-avocats-ou-a-une-pme-de-soutenir-un-projet-culturel-qu-aucun-ne-financerait-seul_6816330_3232.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-29T14:00",
-   "recap": "Jean‑Luc Mélenchon, chef de La France insoumise, propose de supprimer les avantages fiscaux liés au mécénat culturel. Selon Alexis Gibellini, consultant en politiques publiques, cette mesure pénaliserait les associations. Mélenchon suggère plutôt de mutualiser les dons via des fondations territoriales pour permettre aux commerçants, cabinets d’avocats ou PME de soutenir des projets culturels qu’aucun ne financerait seul.",
-   "points_cles": [
-    "Mélenchon veut supprimer les avantages fiscaux du mécénat.",
-    "Gibellini estime que cela nuirait aux associations.",
-    "Mélenchon propose la mutualisation des dons via fondations territoriales.",
-    "La mesure vise à démocratiser le mécénat.",
-    "Les acteurs ciblés sont commerçants, cabinets d’avocats, PME."
-   ],
-   "mots_cles": [
-    "mélenchon",
-    "mécénat",
-    "avantages fiscaux",
-    "fondations territoriales",
-    "associations"
-   ],
-   "nature": "analyse"
-  },
-  {
-   "id": "c2e900c605a78ad8d285df976e65dfa8",
-   "titre": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-29T14:00",
-   "recap": "Le texte indique que les Suisses soutiennent un assouplissement des règles encadrant les exportations d’armes. Selon les partisans de cette mesure, l’objectif est de préserver la compétitivité de l’industrie suisse de défense.",
-   "points_cles": [
-    "Soutien suisse à un assouplissement des règles d’exportation d’armes",
-    "Objectif de préserver la compétitivité de l’industrie de défense",
-    "Pas de détails supplémentaires fournis"
-   ],
-   "mots_cles": [
-    "Suisses",
-    "exportations d’armes",
-    "compétitivité",
-    "industrie de défense"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e434c79cfc75aaf56ae76519cc808840",
-   "titre": "En Belgique, l’hôtel de ville de Namur en grande partie détruit après un incendie",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-29T14:00",
-   "recap": "Un incendie s’est déclaré dans la nuit dans l’hôtel de ville de Namur, qui était en pleine rénovation. Le feu a détruit la plupart des bureaux de l’administration communale. La cause de l’incendie reste inconnue. Aucun détail supplémentaire sur les dégâts ou les suites prévues n’est fourni dans le texte.",
-   "points_cles": [
-    "Incendie dans l’hôtel de ville de Namur",
-    "Bureaux communaux majoritairement détruits",
-    "Rénovation en cours",
-    "Cause inconnue",
-    "Pas d’information sur les suites"
-   ],
-   "mots_cles": [
-    "Namur",
-    "hôtel de ville",
-    "incendie",
-    "rénovation",
-    "bureaux communaux"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9e269f2feaf9405f2d96c087b542803e",
-   "titre": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-29T13:59",
-   "recap": "Oksana Mitrofanova, politiste ukrainienne, a écrit une tribune au « Monde » dans laquelle elle souligne que les positions des candidats Marine Le Pen et Jean‑Luc Mélenchon ne sont pas rassurantes pour l’Ukraine. Elle rappelle que le dossier ukrainien constitue un défi existentiel pour la sécurité européenne et que l’élection présidentielle française est donc un enjeu majeur pour Kiev.",
-   "points_cles": [
-    "Les positions de Le Pen et Mélenchon inquiètent l’Ukraine",
-    "Le dossier ukrainien est un défi existentiel pour la sécurité européenne",
-    "L’élection présidentielle française est un enjeu majeur pour Kiev"
-   ],
-   "mots_cles": [
-    "Oksana Mitrofanova",
-    "Ukraine",
-    "Marine Le Pen",
-    "Jean‑Luc Mélenchon",
-    "sécurité européenne"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "89bae443a5b2a9d9247cec8f5f5336b4",
-   "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-   "lien": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-29T13:59",
-   "recap": "Dans le cadre du débat sur le budget de la Sécurité sociale pour 2027, près de 300 patrons ont appelé Emmanuel Macron à retirer une mesure du texte qui réduirait les allègements de cotisations patronales sur les bas salaires. Cette demande vise à préserver l’intéressement des salariés en évitant une diminution des avantages liés aux bas salaires.",
-   "points_cles": [
-    "300 patrons réclament l’abandon d’une mesure de réduction des allègements de cotisations patronales",
-    "La mesure cible les bas salaires",
-    "Objectif : préserver l’intéressement des salariés",
-    "Appel adressé à Emmanuel Macron",
-    "Contexte : débat sur le budget de la Sécurité sociale 2027"
-   ],
-   "mots_cles": [
-    "Sécurité sociale",
-    "budget 2027",
-    "allègements de cotisations",
-    "bas salaires",
-    "intéressement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5e6b68bfa75fdd4fbb8945481e017735",
-   "titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-29T13:59",
-   "recap": "Le secteur agricole s'apprête à négocier les prix des produits alimentaires avec les distributeurs et les industriels, craignant une année 2027 très compliquée pour ses revenus. Les syndicats d’agriculteurs sont partagés sur les actions à mener.",
-   "points_cles": [
-    "Négociations sur les prix des produits alimentaires en grande distribution",
-    "Peur d’une année 2027 très compliquée pour les revenus agricoles",
-    "Syndicats d’agriculteurs partagés sur les actions à mener"
-   ],
-   "mots_cles": [
-    "négociations",
-    "prix",
-    "agriculture",
-    "distributeurs",
-    "industriels",
-    "revenus"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "20b9c3629185799524be102658957bff",
-   "titre": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-29T13:58",
-   "recap": "Depuis 1979, le corps de l’ancien ministre Robert Boulin est exhumé pour de nouvelles analyses afin de vérifier la version de sa fille Fabienne Boulin-Burgeat, qui conteste le suicide et affirme un assassinat politique. Le pôle national des « cold cases » a pris en charge l’affaire depuis l’été et a procédé à l’exhumation le 26 novembre.",
-   "points_cles": [
-    "Robert Boulin mort en 1979",
-    "Fabienne Boulin-Burgeat conteste suicide",
-    "Exhumation le 26 novembre",
-    "Pôle national des cold cases en charge"
-   ],
-   "mots_cles": [
-    "Robert Boulin",
-    "Fabienne Boulin-Burgeat",
-    "exhumation",
-    "cold cases",
-    "assassinat politique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4f8dc4968afdc36658e0fa6a43a77084",
-   "titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-29T13:58",
-   "recap": "David Lisnard, fils d’un footballeur et d’une danseuse reconvertis dans le commerce, a grandi sous l’influence de son grand frère qui lui a fait découvrir le rock et la littérature. Maire de Cannes, ville connue pour son festival de cinéma, il a utilisé le domaine culturel comme plateforme pour se faire connaître politiquement.",
-   "points_cles": [
-    "Fils d’un footballeur et d’une danseuse",
-    "Grand frère a introduit le rock et la littérature",
-    "Maire de Cannes",
-    "Culture comme rampe de lancement politique"
-   ],
-   "mots_cles": [
-    "David Lisnard",
-    "Cannes",
-    "culture",
-    "politique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "1dc8ea9043e28909c2521f7d71f00fc8",
-   "titre": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-29T13:58",
-   "recap": "Un policier a été blessé à la mâchoire et hospitalisé après des heurts aux abords de la convention des jeunes du Rassemblement National (RN) à Paris. Deux membres du service de sécurité du RN et plusieurs autres personnes ont également subi de légères blessures. La préfecture de police a confirmé ces faits. Douze interpellations ont été effectuées suite aux incidents. Aucun détail supplémentaire sur les circonstances ou les identités des personnes interpellées n'a été fourni.",
-   "points_cles": [
-    "Policier blessé à la mâchoire",
-    "Deux membres du service de sécurité du RN blessés",
-    "Douze interpellations",
-    "Préfecture de police a confirmé les faits",
-    "Pas d'informations supplémentaires"
-   ],
-   "mots_cles": [
-    "policier",
-    "RN",
-    "convention des jeunes",
-    "heurts",
-    "interpellations"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9c561f378e093131604f28c8f5a49e1a",
-   "titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
-   "lien": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-29T13:57",
-   "recap": "Le ministère de l’intérieur espagnol a annoncé que, à 14 heures, le taux de participation aux élections en cours était de 45,7 %. En comparaison, lors des dernières élections générales en 2023, le taux à la même heure était de 40,84 %. À 18 heures, le taux de participation en 2023 avait atteint 53,1 %.",
-   "points_cles": [
-    "Participation actuelle à 45,7 % à 14h",
-    "Participation 2023 à 40,84 % à 14h",
-    "Participation 2023 à 53,1 % à 18h",
-    "Comparaison montre une hausse depuis 2023"
-   ],
-   "mots_cles": [
-    "participation",
-    "élections",
-    "Espagne",
-    "ministère de l’intérieur",
-    "2023",
-    "14h"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bd5a1c34096096bb7747b8416ee0321e",
-   "titre": "Recharge des camions électriques : Daimler veut transformer les dépôts privés en bornes partagées",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/camions-electriques/353618-recharge-des-camions-electriques-daimler-veut-transformer-les-depots-prives-en-bornes-partagees/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-28T14:02",
-   "recap": "Daimler Truck a étendu son réseau TruckCharge, désormais actif dans 21 pays européens, pour permettre aux transporteurs disposant de bornes privées de les partager avec d’autres flottes via un portail semi‑public. Le système, lancé en 2025, permet aux propriétaires de définir créneaux, bénéficiaires et tarifs, et intègre également les bornes de concessionnaires et de sites Daimler, comme l’usine Mercedes‑Benz de Wörth. Depuis août 2026, le réseau accepte également la recharge publique grâce à Milence, offrant aux clients environ 300 points de recharge rapide sans frais d’itinérance. Daimler ambitionne d’atteindre plus de 3 000 points de recharge en Europe d’ici 2030, complétant ainsi le réseau public encore fragmenté.",
-   "points_cles": [
-    "Extension du réseau TruckCharge à 21 pays",
-    "Modèle semi‑public de partage de bornes",
-    "Intégration de Milence pour la recharge publique",
-    "Objectif de 3 000 points d’ici 2030"
-   ],
-   "mots_cles": [
-    "Daimler Truck",
-    "TruckCharge",
-    "bornes semi‑publiques",
-    "Milence",
-    "recharge publique",
-    "Europe"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b4de460c0fa154d4bd9ad3853cfa8f9a",
-   "titre": "Hyundai abandonne son projet de coupé sportif électrique",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/353682-hyundai-abandonne-son-projet-de-coupe-sportif-electrique/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-28T14:02",
-   "recap": "Hyundai a annoncé que le projet de coupé sportif électrique N Vision 74, présenté en 2022 comme concept hydrogène, ne sera pas produit. Le concept, conçu par Giorgetto Giugiaro, visait à créer un modèle électrique à hautes performances pour la marque N, mais le groupe a décidé de le laisser rester un concept. La décision est motivée par un réorientement vers la marque premium Genesis, qui prendra le relais pour un coupé à haute performance, mais cette fois avec un moteur V8 essence plutôt qu’électrique. Le projet N Vision 74 ne sera donc pas commercialisé, mais l’idée d’un coupé performant reste présente au sein du groupe.",
-   "points_cles": [
-    "Hyundai abandonne la production du N Vision 74",
-    "Le concept restera un concept-car",
-    "Le groupe transfère le projet à Genesis",
-    "Genesis utilisera un V8 essence",
-    "Hyundai ne poursuit pas l’électrique"
-   ],
-   "mots_cles": [
-    "Hyundai",
-    "N Vision 74",
-    "Genesis",
-    "coupé sportif",
-    "électrique",
-    "V8 essence"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "96c8e26cc9a7d841298833e77ab38964",
-   "titre": "Témoignage – Citroën ë-C4 X : même le fils anti-VE de Philippe aime la conduire",
-   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/354064-temoignage-citroen-e-c4-x-meme-le-fils-anti-ve-de-philippe-aime-la-conduire/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": true,
-   "date": "2026-11-28T14:02",
-   "recap": "Philippe a commencé son expérience d’électromobilité en louant une Dacia Spring pendant quelques jours, ce qui l’a convaincu de passer à une voiture électrique. Il a ensuite acquis une Citroën ë-C4 X, qu’il partage avec tous les conducteurs de son foyer. Même le fils de Philippe, qui était initialement anti-VE, apprécie désormais la conduite de la ë-C4 X.",
-   "points_cles": [
-    "Philippe a testé une Dacia Spring avant d’acheter une ë-C4 X",
-    "La ë-C4 X est partagée par toute la famille",
-    "Le fils anti-VE aime maintenant la conduire"
-   ],
-   "mots_cles": [
-    "Citroën ë-C4 X",
-    "Dacia Spring",
-    "électromobilité",
-    "famille"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "eab98c38f10971c0e2293d96fd63fcab",
-   "titre": "GTA VI utilise son retour haptique dans tout le jeu, et la manette DualSense tombe à 48,99 € pour le Black Friday",
-   "lien": "https://www.numerama.com/tech/2386881-gta-vi-utilise-son-retour-haptique-dans-tout-le-jeu-et-la-manette-dualsense-tombe-a-4899-e-pour-le-black-friday.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-28T14:01",
-   "recap": "GTA VI est sorti le 19 novembre 2026 sur PS5 et Xbox Series. Rockstar a intégré le retour haptique de la DualSense dans l’ensemble du jeu, avec un réglage d’intensité dans les options d’accessibilité. Joybuy, boutique en ligne européenne, propose la DualSense officielle à 48,99 € (au lieu de 74,99 €) avec le code promo BFKOL10, soit une baisse d’environ 35 %. La DualSense offre retour haptique, gâchettes adaptatives, micro, haut-parleur, détecteur de mouvement et port USB‑C. Elle fonctionne sur PS5, PC, Mac et smartphone via Bluetooth, mais les fonctionnalités haptique et adaptatives ne marchent que dans certains jeux. Le Black Friday 2026 s’étend du 27 au 30 novembre, avec des offres débutant en début novembre et se prolongeant jusqu’au Cyber Monday. Le prix réduit de la manette est présenté comme une bonne affaire, surtout avec le lancement de GTA VI et les fêtes de fin d’année.",
-   "points_cles": [
-    "GTA VI intègre le retour haptique DualSense dans tout le jeu.",
-    "DualSense vendue à 48,99 € via Joybuy, code BFKOL10.",
-    "Le Black Friday 2026 couvre du 27 au 30 novembre.",
-    "DualSense offre retour haptique, gâchettes adaptatives, micro, haut-parleur.",
-    "Le prix réduit est une opportunité pour les joueurs PS5.",
-    ""
-   ],
-   "mots_cles": [
-    "GTA VI",
-    "DualSense",
-    "Black Friday",
-    "retour haptique",
-    "prix réduit"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "528881f4d60be2cce425c7f5223e72f1",
-   "titre": "On a (enfin) fini GTA 6 et, oui, il est extraordinaire",
-   "lien": "https://www.numerama.com/pop-culture/2386719-on-a-enfin-fini-gta-6-et-oui-il-est-extraordinaire.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-28T14:01",
-   "recap": "Le texte présente GTA 6 comme un jeu qui se distingue par son rythme lent, ses longues cut‑scenes et son dialogue abondant, rappelant GTA 4 et Red Dead Redemption 2. Le jeu met en avant un couple, Lucia et Jason, dont la relation est au cœur de l’intrigue, offrant une narration plus humaine et réaliste que les précédents titres. Le monde ouvert est décrit comme gigantesque, vivant et rempli d’activités secondaires variées, allant du braquage aux courses de rue, avec un nombre d’environ 100 missions principales. Les points forts soulignés sont la taille du monde, la charismatique du couple et la technologie avancée, tandis que les points faibles incluent un démarrage lent, la barrière linguistique et quelques problèmes d’IA. Le texte conclut que GTA 6 promet une expérience immersive et émotionnelle, mais qu’il faut compter environ soixante heures pour avancer dans l’histoire principale.",
-   "points_cles": [
-    "GTA 6 se distingue par un rythme lent et des dialogues abondants.",
-    "Le couple Lucia et Jason est le centre narratif, offrant une approche réaliste.",
-    "Le monde ouvert est gigantesque, rempli d’activités secondaires variées.",
-    "Le jeu présente 100 missions principales, mais le démarrage est lent.",
-    "Des problèmes d’IA et de maniabilité sont signalés.",
-    ""
-   ],
-   "mots_cles": [
-    "GTA 6",
-    "Lucia",
-    "Jason",
-    "monde ouvert",
-    "récit",
-    "technologie"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "192161114953b4d890520aa16cbeeaa8",
-   "titre": "Après la hausse de Samsung, le Galaxy S26 Ultra tombe à un prix inespéré pour le Black Friday",
-   "lien": "https://www.numerama.com/tech/2387125-apres-la-hausse-de-samsung-le-galaxy-s26-ultra-tombe-a-un-prix-inespere-pour-le-black-friday.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-28T14:01",
-   "recap": "Le Galaxy S26 Ultra, lancé à 1 469 € en mars, a vu son prix relevé de 100 € le 1 octobre, puis redescendu à 899 € pour le Black Friday après une remise de 200 €. L’appareil se distingue par son écran de 6,9 pouces avec Privacy Display, un capteur principal de 200 MP, deux téléobjectifs (3× et 5×) et un S Pen intégré. Il est équipé du Snapdragon 8 Elite Gen 5, d’une batterie de 5 000 mAh, d’une charge filaire de 60 W et d’une charge sans fil de 25 W, sans chargeur fourni. Le prix de 789 € (après remise) le place en dessous du Galaxy S26 classique, offrant un rapport qualité/prix attractif, avec sept ans de mises à jour logicielles garanties. Les acheteurs potentiels doivent acheter avant le 20 décembre chez un revendeur français et soumettre leur dossier avant le 3 janvier.",
-   "points_cles": [
-    "Prix du Galaxy S26 Ultra passe de 1 469 € à 899 € puis à 789 € après remise",
-    "Écran de 6,9 pouces avec Privacy Display et capteur principal de 200 MP",
-    "Snapdragon 8 Elite Gen 5, batterie 5 000 mAh, charge 60 W",
-    "Garantie de sept ans de mises à jour logicielles",
-    "Offre valable uniquement chez revendeurs français avant le 20 décembre"
-   ],
-   "mots_cles": [
-    "Galaxy S26 Ultra",
-    "Privacy Display",
-    "Snapdragon 8 Elite Gen 5",
-    "Black Friday",
-    "Remise 200 €"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "20164fa751506b3878d48b8bcb916dff",
-   "titre": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
-   "lien": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-28T14:00",
-   "recap": "Les élections locales de Taïwan, qui ont vu près de 11 000 sièges en jeu, ont confirmé la victoire du Kuomintang (KMT) à Taipei, le parti conservateur favorisant des liens plus étroits avec la Chine. Le maire sortant, Chiang Wan‑an, 47 ans, a battu le candidat du Parti démocrate progressiste (PDP), Puma Shen, 44 ans, critique virulent de la Chine. Shen a reconnu sa défaite en public, tandis que Chiang, considéré comme un futur candidat à la présidence, consolide son influence. Le PDP, dirigé par le président Lai Ching‑te, espérait gagner cinq sièges supplémentaires mais n’a pas réussi à renverser le KMT. Les autorités taïwanaises ont averti d’interférences potentielles de la Chine, évoquant une « guerre cognitive » et une « répression transnationale ». Bien que les résultats locaux ne soient pas un indicateur fiable des élections présidentielles de 2028, ils pourraient influencer la sélection des candidats des partis.",
-   "points_cles": [
-    "KMT conserve la mairie de Taipei",
-    "Puma Shen reconnait sa défaite",
-    "Interférences chinoises signalées",
-    "Résultats locaux influencent la sélection présidentielle"
-   ],
-   "mots_cles": [
-    "Taïwan",
-    "Kuomintang",
-    "Puma Shen",
-    "Interférences chinoises",
-    "Élections locales"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e41fcae10956fb52da1eb1348bf775e0",
-   "titre": "Projet pétrolier aux Malouines: le tribunal du droit de la mer rejette la demande de l'Argentine",
-   "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261128-projet-p%C3%A9trolier-aux-malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-de-l-argentine",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-28T14:00",
-   "recap": "Le Tribunal international du droit de la mer (TIDM) a rejeté la demande de l’Argentine de bloquer d’urgence le projet pétrolier Sea Lion au large des îles Malouines, archipel administré par le Royaume‑Uni et revendiqué par l’Argentine. Le TIDM a voté 18 contre 3, estimant que la demande touchait à la souveraineté des îles, hors compétence du tribunal arbitral prévu. L’Argentine avait demandé que l’on interdise tout forage ou installation jusqu’à l’arbitrage. Le président argentin Javier Milei a déclaré que l’Argentine poursuivrait ses démarches juridiques, affirmant que la décision n’est pas définitive. Le projet Sea Lion est mené par la société britannique Rockhopper et la société israélienne Navitas. Les Malouines sont au cœur d’un différend de souveraineté depuis 1833, rappelé par l’ONU, et ont été le théâtre d’une guerre en 1982.",
-   "points_cles": [
-    "TIDM rejette la demande d’urgence de l’Argentine",
-    "Vote 18 contre 3, juge que la question de souveraineté dépasse la compétence"
-   ],
-   "mots_cles": [
-    "Malouines",
-    "TIDM",
-    "Sea Lion",
-    "souveraineté",
-    "arbitrage"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4b8abcae1d2a9981031ad62072dd5518",
-   "titre": "DIRECT - France: journée de mobilisation pour un acte VII rallié par la lutte contre les violences faites aux femmes",
-   "lien": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-28T14:00",
-   "recap": "Le 25 novembre, la France a organisé une journée de mobilisation nationale contre les violences faites aux femmes, avec des manifestations prévues dans plus d’une trentaine de villes, dont Paris, Lille, Lyon et Marseille. À Paris, deux cortèges distincts étaient attendus à partir de 14h00, avec une prévision d’environ 40 000 participants, soit une augmentation par rapport à la journée précédente. Le premier cortège, initié par le collectif féministe #NousToutes, visait à dénoncer les violences de genre, sociales et d’État, tandis que le second, organisé par le collectif Grève féministe regroupant associations et syndicats, appelait à l’élimination des violences faites aux femmes. Ces manifestations se déroulent dans le contexte d’une mobilisation sociale soutenue en vue de la campagne présidentielle de 2027.",
-   "points_cles": [
-    "Mobilisation nationale contre les violences faites aux femmes",
-    "Plus de 30 villes, dont Paris, Lille, Lyon, Marseille",
-    "40 000 manifestants attendus à Paris",
-    "Deux cortèges distincts : #NousToutes et Grève féministe",
-    "Contexte de campagne présidentielle 2027"
-   ],
-   "mots_cles": [
-    "violences faites aux femmes",
-    "mobilisation nationale",
-    "#NousToutes",
-    "Grève féministe",
-    "élection présidentielle 2027"
    ],
    "nature": "fait"
   }
