@@ -1,6 +1,721 @@
 {
- "maj": "2026-12-06T14:21",
+ "maj": "2026-12-07T16:50",
  "articles": [
+  {
+   "id": "cef926140c8bd06b71dbce50f97464b6",
+   "titre": "Essai Volvo XC90 : une batterie deux fois plus grosse pour passer les 10 ans de carrière",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-hybrides-rechargeables/354499-essai-volvo-xc90-une-batterie-deux-fois-plus-grosse-pour-passer-les-10-ans-de-carriere/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-07T16:50",
+   "recap": "Le Volvo XC90, qui approche de ses dix ans, a reçu une mise à jour majeure de sa plateforme hybride rechargeable : la batterie haute tension passe de 18,8 kWh à 41,2 kWh, doublant ainsi l’autonomie électrique de 70 km à 161 km. La puissance de recharge augmente également, de 6,4 kW à 11 kW, tandis que le poids du véhicule augmente de 100 kg, le portant à près de 2,5 t. Le design reste globalement identique, avec une face avant modernisée et des phares à signature Thor ; les dimensions restent 4,95 m de long, 1,92 m de large et 1,77 m de haut. À l’intérieur, l’écran d’infodivertissement de 11,2 pouces utilise Google Automotive, les sièges sont en cuir, chauffants, ventilés et massants, et le toit panoramique est présent. Le coffre offre 314 L en configuration sept places, 640 L en cinq places, et jusqu’à 1 800 L en rabattant tous les sièges. En comparaison, l’Audi Q7 e‑hybride et le BMW X5 xDrive50e ont des autonomies de 84 km et 106 km respectivement. Volvo vise à rester compétitif en offrant une autonomie suffisante pour la plupart des trajets quotidiens tout en conservant un moteur essence quatre‑cylindres de 156 ch, combiné à un moteur électrique de 248 ch pour un total de 461 ch.",
+   "points_cles": [
+    "Batterie doublée, autonomie de 161 km",
+    "Puissance de recharge portée à 11 kW",
+    "Poids augmenté de 100 kg",
+    "Concurrence : Audi Q7 e‑hybride 84 km, BMW X5 106 km",
+    "Motorisation 461 ch combinée essence‑électrique"
+   ],
+   "mots_cles": [
+    "Volvo XC90",
+    "batterie hybride",
+    "autonomie électrique",
+    "concurrence",
+    "poids"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "47c7f71babcd5a9bf8092ed34e372695",
+   "titre": "Récupérer la chaleur des freins ? La drôle d'idée de General Motors pour ses véhicules électriques",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/innovation/355758-recuperer-la-chaleur-des-freins-la-drole-didee-de-general-motors-pour-ses-vehicules-electriques/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-07T16:50",
+   "recap": "General Motors a déposé un brevet visant à récupérer la chaleur générée par les freins d’une voiture électrique pour chauffer l’habitacle. Le système proposé serait passif, captant la chaleur des disques et plaquettes et la transférant à un échangeur thermique. L’idée serait de réduire la consommation d’électricité pour le chauffage, surtout en conditions froides où l’autonomie est compromise. Cependant, le brevet suggère de couper le freinage régénératif en temps froid, ce qui pourrait annuler les gains d’efficacité et ajouter du poids. À ce jour, GM n’envisage pas d’intégrer ce dispositif dans ses modèles Chevrolet, GMC, Buick ou Cadillac ; il s’agit simplement d’une protection de l’idée.",
+   "points_cles": [
+    "Brevet de GM pour récupérer la chaleur des freins",
+    "Système passif destiné à chauffer l’habitacle",
+    "Proposition de couper le freinage régénératif en temps froid",
+    "Impact potentiel négatif sur l’autonomie et le poids",
+    "Pas d’intention immédiate d’intégrer la technologie"
+   ],
+   "mots_cles": [
+    "General Motors",
+    "freins",
+    "chauffage",
+    "freinage régénératif",
+    "brevet"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "04de9cdcb3349e3e0825f246a60b043e",
+   "titre": "C'est officiel : Tesla et SpaceX renoncent à leur fusion, quel avenir pour les voitures électriques de la marque américaine ?",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/production/355735-cest-officiel-tesla-et-spacex-renoncent-a-leur-fusion-quel-avenir-pour-les-voitures-electriques-de-la-marque-americaine/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-07T16:50",
+   "recap": "Tesla et SpaceX ont annoncé le 7 décembre 2026 l’abandon de leur projet de fusion, faute d’accord financier, notamment sur la valorisation des deux sociétés. Elon Musk, qui souhaitait regrouper ses activités autour de l’intelligence artificielle, a dissous le comité de fusion. Tesla reste fortement dépendant de ses voitures électriques, qui ont généré 57,3 milliards de dollars de chiffre d’affaires (73 % du total) sur les neuf premiers mois de 2026, en hausse de 11 % par rapport à 2025, avec une marge brute automobile passée de 16,9 % à 18,7 %. Malgré une volonté de s’éloigner de l’automobile traditionnelle – notamment en envisageant la fin de la production du Cybertruck à mi‑2027 pour concentrer sur le Cybercab autonome – Tesla continue de financer ses ambitions robotique et IA grâce à ses revenus automobiles. La fusion n’est pas annulée pour les collaborations existantes, comme l’utilisation de propulseurs SpaceX sur le Roadster ou l’investissement de 2 milliards de dollars de Tesla dans SpaceX en mars 2026.",
+   "points_cles": [
+    "Fusion Tesla‑SpaceX abandonnée faute d’accord financier",
+    "Tesla reste dépendant de ses voitures électriques (73 % du chiffre d’affaires)",
+    "Croissance de 11 % du chiffre d’affaires automobile en 2026",
+    "Tesla envisage de réduire la production du Cybertruck pour se concentrer sur le Cybercab autonome",
+    "Les deux entreprises continuent de collaborer sur des projets communs"
+   ],
+   "mots_cles": [
+    "Tesla",
+    "SpaceX",
+    "fusion",
+    "voitures électriques",
+    "intelligence artificielle"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "721dd95bfacf05718af61f741b1db5dd",
+   "titre": "Avengers : Endgame Extended sera gratuit pour tout le monde sur TF1 pour comprendre Doomsday",
+   "lien": "https://www.numerama.com/pop-culture/2394897-avengers-endgame-extended-sera-gratuit-pour-tout-le-monde-sur-tf1-pour-comprendre-doomsday.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-07T16:49",
+   "recap": "TF1 diffusera gratuitement Avengers : Endgame Extended le 22 décembre 2026, moins d’une semaine après la sortie en salles d’Avengers : Doomsday (16 décembre). La version longue de 3 h 05, disponible en direct et en replay sur TF1+, comprend quatre scènes supplémentaires créées pendant la production de Doomsday pour relier la Saga de l’Infini au nouveau chapitre du MCU. Parmi ces ajouts : une scène finale prolongée entre Steve Rogers et Peggy Carter, un message vidéo de Bruce Banner, l’apparition de Mobius et Miss Minutes, et une scène post‑générique montrant la création du masque du Docteur DOOM. TF1 programmera également Avengers : Infinity War à 0h35 le même soir.",
+   "points_cles": [
+    "TF1 diffuse Avengers : Endgame Extended gratuitement le 22 décembre 2026.",
+    "La version longue dure 3 h 05 et inclut quatre scènes inédites.",
+    "Elle relie Avengers : Endgame à Avengers : Doomsday.",
+    "TF1+ propose le film en replay gratuit.",
+    "Le programme continue avec Infinity War à 0h35."
+   ],
+   "mots_cles": [
+    "TF1",
+    "Avengers : Endgame Extended",
+    "Doomsday",
+    "Version longue",
+    "Diffusion gratuite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4c1d09295f18346672b2969449937228",
+   "titre": "Final Fantasy VII Rebirth sur Switch 2 tombe à un prix inédit sur Amazon",
+   "lien": "https://www.numerama.com/tech/2394793-final-fantasy-vii-rebirth-sur-switch-2-tombe-a-un-prix-inedit-sur-amazon.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-07T16:49",
+   "recap": "Final Fantasy VII Rebirth est vendu sur Switch 2 à 26,06 € sur Amazon, bien en dessous du prix conseillé de 59,99 € et du prix le plus bas des 30 derniers jours (41 €). Le jeu, sorti initialement sur PS5 en 2024, est arrivé sur Switch 2 en juin 2026, après le Remake. Il propose une aventure plus large que Midgar, avec des quêtes secondaires, un jeu de cartes, et des combats mêlant action en temps réel et tactiques. La version Switch 2 tourne à 30 images par seconde, est optimisée pour la télévision, et pèse 91,5 Go. L’offre inclut une carte promotionnelle Magic : The Gathering et la livraison gratuite pour les abonnés Prime.",
+   "points_cles": [
+    "Prix de 26,06 € sur Amazon, moitié du prix conseillé",
+    "Version Switch 2 sortie juin 2026, après le Remake",
+    "Jeu tourne à 30 fps, optimisé pour TV",
+    "Pèse 91,5 Go",
+    "Livraison gratuite Prime"
+   ],
+   "mots_cles": [
+    "Final Fantasy VII Rebirth",
+    "Switch 2",
+    "Amazon",
+    "Prix",
+    "PS5",
+    "Télé"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4fc4fceec34719f1515e7f8d98c055c9",
+   "titre": "Après seulement 978 voitures vendues en Europe, Nio mise sur sa marque low-cost Onvo pour séduire",
+   "lien": "https://www.numerama.com/vroom/2394855-apres-seulement-978-voitures-vendues-en-europe-nio-mise-sur-sa-marque-low-cost-onvo-pour-seduire.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-07T16:49",
+   "recap": "Nio, arrivé en Europe en 2021, a vendu seulement 978 véhicules de janvier à octobre 2026, principalement le Firefly, malgré des stations d’échange de batteries. Les droits de douane européens (10 % + 20,7 %) ont rendu ses modèles premium trop chers, poussant le fondateur William Li à lancer une marque low‑cost, Onvo, destinée à pénétrer le marché européen à partir de 2028. Onvo propose des SUV moins chers que les modèles Nio, avec un SUV coupé L60 à 26 800 € ou 18 800 € en location de batterie. Le lancement européen d’Onvo a été reporté plusieurs fois, de 2027 à 2028/2029, sans date précise de mise en vente. En Chine, Nio reste plus performant, livrant 109 178 voitures au T3 2026, mais reste déficitaire avec une perte nette de 32,8 millions de yuans. La stratégie vise à concurrencer Xpeng G6 et Tesla Model Y en Europe.",
+   "points_cles": [
+    "Nio a vendu 978 voitures en Europe (2026)",
+    "Les droits de douane européens rendent les modèles premium trop chers",
+    "Onvo, marque low‑cost, lancée pour 2028 en Europe",
+    "Le lancement d’Onvo a été reporté plusieurs fois",
+    "Nio reste déficitaire malgré de bonnes ventes en Chine"
+   ],
+   "mots_cles": [
+    "Nio",
+    "Onvo",
+    "droits de douane",
+    "Europe",
+    "véhicules électriques"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "52ffd07c631b2e705e8f3624939a5b27",
+   "titre": "Procès Bolloré: qui est Michel Bosio, l'homme qui a giflé le milliardaire à son arrivée au tribunal de Paris?",
+   "lien": "https://www.rfi.fr/fr/france/20261207-proc%C3%A8s-bollor%C3%A9-qui-est-michel-bosio-l-homme-qui-a-gifl%C3%A9-le-milliardaire-%C3%A0-son-arriv%C3%A9e-au-tribunal-de-paris",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-07T16:48",
+   "recap": "Le procès de Vincent Bolloré, ouvert le 7 décembre à Paris, concerne des soupçons de corruption liés à des contrats portuaires au Togo entre 2009 et 2011. À son arrivée, Bolloré a été giflé par Michel Bosio, chef d’entreprise africain connu pour le projet Africarail. Bosio accuse Bolloré de l’avoir trahi et de lui avoir volé les droits du projet, qu’il a lancé avec l’ancien Premier ministre Michel Rocard. En février, Bosio avait déposé plainte contre Bolloré, mais celle‑ci a été classée sans suite en septembre. Le projet Africarail, visant à relier plusieurs capitales ouest‑africaines, a finalement échoué après l’inauguration de la gare de Niamey en 2014.",
+   "points_cles": [
+    "Bolloré soupçonné de corruption togolaise 2009‑2011",
+    "Bosio, chef d’entreprise, gifle Bolloré en salle d’audience",
+    "Bosio accuse Bolloré de trahison sur Africarail",
+    "Plainte déposée en février, classée sans suite en septembre",
+    "Projet Africarail abandonné après inauguration de Niamey"
+   ],
+   "mots_cles": [
+    "Vincent Bolloré",
+    "Michel Bosio",
+    "Africarail",
+    "corruption",
+    "Togo",
+    "procès"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f219a9b315af5ff98c804fb02e20144c",
+   "titre": "Israël: les délicates tractations de Gadi Eisenkot pour élargir son gouvernement minoritaire",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-07T16:48",
+   "recap": "Le gouvernement d’urgence de Gadi Eisenkot, qui doit être voté à la Knesset avant le 10 décembre, cherche à élargir son coalition minoritaire. Il négocie avec les ultra‑orthodoxes sur la loi de conscription et avec les partis arabes pour sécuriser un soutien. Les portefeuilles sont répartis entre Avigdor Lieberman (défense), Yaïr Golan (sécurité nationale), Yaïr Lapid (affaires étrangères) et Liran Avishar Ben Horin (finances). Le parti arabe Raam, avec huit députés, est sollicité pour soutenir le gouvernement, tandis que la Liste unifiée souhaite la présidence de la commission des affaires intérieures. Les ultra‑orthodoxes, notamment le Judaïsme unifié de la Torah, exigent une exemption de service militaire pour les étudiants religieux et pourraient demander la présidence de la commission des finances. Eisenkot a abandonné la demande de deux semaines supplémentaires pour élargir la coalition, mais continuera les négociations jusqu’au vote de confiance.",
+   "points_cles": [
+    "Eisenkot cherche à élargir son gouvernement minoritaire avant le 10 décembre.",
+    "Il négocie avec les ultra‑orthodoxes sur la conscription et avec les partis arabes pour le soutien.",
+    "Les portefeuilles clés sont répartis entre défense, sécurité, affaires étrangères et finances.",
+    "Raam et la Liste unifiée sont des acteurs clés du soutien, chacun avec des exigences ministérielles.",
+    "Les ultra‑orthodoxes exigent une exemption de service militaire pour les étudiants religieux."
+   ],
+   "mots_cles": [
+    "Gadi Eisenkot",
+    "Knesset",
+    "Raam",
+    "ultra‑orthodoxes",
+    "conscription"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c1d0247e9ecc711f89faec563c3f848c",
+   "titre": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
+   "lien": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-07T16:48",
+   "recap": "Le procès de Vincent Bolloré, 74 ans, et de deux cadres de son groupe a débuté le 7 décembre devant le tribunal correctionnel de Paris. Il est soupçonné d’avoir corrompu le président togolais Faure Gnassingbé entre 2009 et 2011 pour obtenir des contrats sur le port de Lomé. Les faits reposent sur des prestations de communication facturées à prix sous‑évalué (100 000 €) et sur un paiement de 300 000 € par une société du groupe, ainsi que sur l’embauche de Patrick Bolouvi, demi‑frère du président, à deux postes successifs. En échange, Gnassingbé aurait accordé au groupe Bolloré des prolongements de concession portuaire, des avantages fiscaux et la construction d’un troisième quai. Bolloré et Gilles Alix sont poursuivis pour corruption d’un agent public étranger (10 ans de prison) et pour abus de confiance ; Jean‑Philippe Dorent est poursuivi pour complicité d’abus de confiance. Un schéma similaire a été identifié au Togo et en Guinée, mais la corruption en Guinée est prescrite. Des ONG anticorruption ont été parties civiles, soulignant les pertes pour la population togolaise et la menace pour la démocratie.",
+   "points_cles": [
+    "Bolloré et deux cadres poursuivis pour corruption et abus de confiance",
+    "Corruption liée à des prestations de communication et à l’embauche de proches du président",
+    "Enquête révèle un pacte de corruption organisé par les dirigeants du groupe",
+    "Les faits ont entraîné des avantages fiscaux et portuaires au profit du groupe",
+    "Des ONG demandent réparation et soulignent l’impact sur la population"
+   ],
+   "mots_cles": [
+    "Vincent Bolloré",
+    "corruption",
+    "port de Lomé",
+    "Faure Gnassingbé",
+    "Euro RSCG"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a952c95a8f22199748900026bc1eb5b4",
+   "titre": "Dans le Loiret, une conserverie transforme les fruits et légumes invendus pour lutter contre le gaspillage alimentaire",
+   "lien": "https://www.franceinfo.fr/france/centre-val-de-loire/loiret/dans-le-loiret-une-conserverie-transforme-les-fruits-et-legumes-invendus-pour-lutter-contre-le-gaspillage-alimentaire_8318553.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-07T16:47",
+   "recap": "Dans le Loiret, une coopérative de conserverie, Les bocaux des champs, rachète des fruits et légumes invendus auprès d’une trentaine d’agriculteurs bio pour les transformer en bocaux, notamment en compote de pommes. Les produits, souvent trop petits, abîmés ou mal calibrés, sont refusés par les circuits classiques, entraînant une perte potentielle de 40 % de la production de pommes de la ferme des Perrières. La coopérative, fondée par Marie‑Pierre Hory, mobilise des bénévoles pour la préparation et vise la rentabilité d’ici quatre ans. La commune a investi 140 000 €, et le projet a reçu des subventions régionales et départementales. Jusqu’à présent, une soixantaine de tonnes de fruits et légumes ont été sauvées du gaspillage et les bocaux sont vendus une fois par mois sur place, à un prix légèrement supérieur mais apprécié par les clients qui soutiennent les agriculteurs locaux.",
+   "points_cles": [
+    "Coopérative rachète fruits/legumes invendus",
+    "Transformation en bocaux pour lutter contre gaspillage",
+    "Investissement local de 140 000 € et subventions",
+    "Objectif de rentabilité d’ici 4 ans",
+    "Soixantaine de tonnes déjà sauvées"
+   ],
+   "mots_cles": [
+    "Loiret",
+    "cooperative",
+    "gaspillage alimentaire",
+    "conserverie",
+    "subventions"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a8068a1d0adaf36b869c45bbcdde48ee",
+   "titre": "Interrogé sur un possible recours au 49.3 sur le budget 2027, Sébastien Lecornu affirme qu'il \"prendra\" sa responsabilité \"si personne au Parlement\" ne le fait",
+   "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-07T16:47",
+   "recap": "Le Premier ministre Sébastien Lecornu a été interrogé sur l’éventuel recours au 49.3 pour le budget 2027 lors d’une conférence de presse du 7 décembre. Il a déclaré qu’il prendrait la responsabilité si aucun parlementaire ne le ferait. Il précise qu’il poursuit des discussions politiques avec les groupes parlementaires, mais que le terme « négociation » est inadapté à la situation. Il rappelle l’importance de limiter le déficit à 5 % pour éviter une crise financière et souligne que l’absence de budget rendrait les programmes présidentiels inopérants. Il indique que la nouvelle majorité pourrait modifier le budget via un projet de loi de financement rectificatif.",
+   "points_cles": [
+    "Lecornu évoque le 49.3 pour le budget 2027",
+    "Il se positionne comme responsable si le Parlement ne le fait pas",
+    "Il insiste sur la nécessité de limiter le déficit à 5 %",
+    "Il souligne l’importance d’un budget pour les programmes présidentiels"
+   ],
+   "mots_cles": [
+    "Sébastien Lecornu",
+    "49.3",
+    "budget 2027",
+    "déficit",
+    "parlement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4bf2d4bef6c1cd8ca444c85e1149023d",
+   "titre": "À Lyon, vif débat autour des pistes cyclables reconverties en axes routiers par la nouvelle Métropole",
+   "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/a-lyon-vif-debat-autour-des-pistes-cyclables-reconverties-en-axes-routiers-par-la-nouvelle-metropole_8318511.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-07T16:47",
+   "recap": "À Lyon, la Métropole a décidé de rouvrir la rue Grenette, autrefois piste cyclable, aux automobilistes à partir du 9 décembre, après une fermeture d’un an et demi. La décision provoque un vif débat : certains conducteurs voient un soulagement, tandis que cyclistes et habitants critiquent un retour en arrière idéologique. La Métropole justifie la mesure par la nécessité de rendre accessible le centre-ville et de soutenir les commerces de la Presqu'île, citant notamment la baisse de fréquentation de certains commerçants. La mairie, écologiste, s’oppose, dénonçant l’absence de procédures officielles et l’absence de consultation du maire. Un bras de fer entre la Métropole et la mairie se poursuit, avec des plans de réouverture d’autres axes déjà fermés.",
+   "points_cles": [
+    "Rénovation de la rue Grenette aux voitures",
+    "Conflit entre Métropole et mairie",
+    "Impact sur commerces et cyclistes",
+    "Absence de procédure officielle",
+    "Plan d’ouverture d’autres axes"
+   ],
+   "mots_cles": [
+    "Lyon",
+    "Métropole",
+    "rue Grenette",
+    "cyclistes",
+    "commerces"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e4363af655081fc4d7cbc1d695d19372",
+   "titre": "\"Des annonces encourageantes\" mais \"insuffisantes\", juge l'Union étudiante après la conférence de presse de Sébastien Lecornu",
+   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-07T16:46",
+   "recap": "Le Premier ministre Sébastien Lecornu et le ministre de l’Éducation nationale Édouard Geffray ont présenté, lors d’une conférence de presse à Matignon, des mesures visant à soutenir les lycéens et étudiants. Parmi les annonces, l’indexation des bourses sur l’inflation, la création de 30 000 nouvelles places et l’ajout de 100 000 boursiers supplémentaires dès 2027, ainsi qu’un crédit de deux milliards d’euros pour les budgets de l’Éducation et de l’Enseignement supérieur. La porte‑parole de l’Union étudiante, Sabrine Kharbach, qualifie ces annonces d’encourageantes mais insuffisantes, appelant à poursuivre la mobilisation, notamment pour supprimer les frais étudiants imposés aux étudiants étrangers non européens. La Fédération des associations générales étudiantes (Fage) quant à elle, appelle à mettre fin à la mobilisation. La situation reste tendue après plus de deux mois de manifestations et de blocages d’établissements scolaires.",
+   "points_cles": [
+    "Indexation des bourses sur l’inflation",
+    "100 000 boursiers supplémentaires dès 2027",
+    "Deux milliards d’euros supplémentaires pour l’Éducation",
+    "Mobilisation des étudiants continue selon l’Union étudiante",
+    "Fage appelle à la fin des manifestations"
+   ],
+   "mots_cles": [
+    "bourses",
+    "mobilisation",
+    "indexation",
+    "frais étudiants",
+    "Fage"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e31f786fccfff183ab9b0d748c534eae",
+   "titre": "Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\"",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-07T16:46",
+   "recap": "Jean‑Luc Mélenchon, candidat de La France insoumise, a déclaré que la presse se déchaînera contre lui et a appelé à libérer les médias et à créer un vrai conseil de déontologie. Il a critiqué l’absence d’organe de recours et a voulu briser les monopoles culturalo‑journalistiques. Marine Le Pen a réagi en qualifiant les critiques de Mediapart de « drama queens » et a affirmé que les journalistes n’ont pas de totem d’immunité. Raphaël Glucksmann a dénoncé la position de Mélenchon sur l’Ukraine et a averti d’un second tour suicidaire entre RN et LFI. Edouard Philippe a déclaré que vendre ou privatiser l’audiovisuel public serait dangereux pour le débat public, tandis que Gabriel Attal a évoqué le risque d’une bascule de régime liée aux extrêmes. Divers autres acteurs, dont David Lisnard et Bruno Retailleau, ont également exprimé leurs positions sur la presse et la politique.",
+   "points_cles": [
+    "Mélenchon réclame un conseil de déontologie et critique les monopoles médiatiques.",
+    "Le Pen se défend contre les critiques de Mediapart et affirme l’absence d’immunité journalistique.",
+    "Glucksmann critique Mélenchon sur l’Ukraine et prévient d’un second tour dangereux.",
+    "Philippe oppose la privatisation de l’audiovisuel public au risque de l’érosion du débat public.",
+    "Attal alerte sur une possible bascule de régime liée aux extrêmes.",
+    "Les débats se déroulent devant l’Association de la presse présidentielle."
+   ],
+   "mots_cles": [
+    "Mélenchon",
+    "Le Pen",
+    "déontologie",
+    "audiovisuel public",
+    "bascule de régime"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "17aaa842fb0c897789e086f912ea7975",
+   "titre": "Le « New York Times » rachète le réseau social dédié au cinéma Letterboxd",
+   "lien": "https://www.lemonde.fr/cinema/article/2026/12/07/le-new-york-times-rachete-le-reseau-social-dedie-au-cinema-letterboxd_6819139_3476.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-07T16:45",
+   "recap": "Le New York Times a acquis Letterboxd, le réseau social dédié au cinéma, qui compte 35 millions d’utilisateurs dans le monde. L’acquisition vise à conserver le modèle actuel de la plateforme sans changement majeur.",
+   "points_cles": [
+    "Acquisition par le New York Times",
+    "Letterboxd compte 35 millions d’utilisateurs",
+    "Objectif de maintenir le modèle existant"
+   ],
+   "mots_cles": [
+    "New York Times",
+    "Letterboxd",
+    "cinéma",
+    "acquisition",
+    "utilisateurs"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "592e4a56cb1012467256e7dcc7553d33",
+   "titre": "Trois hommes soupçonnés de gérer Brixhub, un moteur de recherche de données volées, mis en examen",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/07/trois-hommes-soupconnes-de-gerer-brixhub-un-moteur-de-recherche-de-donnees-volees-mis-en-examen_6819110_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-07T16:45",
+   "recap": "Trois hommes sont soupçonnés de gérer Brixhub, un moteur de recherche de données volées. Brixhub est décrit comme un service de type «lookups» qui permet à quiconque de rechercher des données personnelles en ligne à partir de simples noms et prénoms. Les trois individus ont été mis en examen pour leur rôle présumé dans cette activité.",
+   "points_cles": [
+    "Trois hommes mis en examen",
+    "Brixhub est un moteur de recherche de données volées",
+    "Service de type lookups",
+    "Recherche à partir de noms et prénoms"
+   ],
+   "mots_cles": [
+    "Brixhub",
+    "lookups",
+    "données volées",
+    "mise en examen"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "55a665dff8e2b54ef5bde25166437a24",
+   "titre": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+   "lien": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-07T16:45",
+   "recap": "Le tueur en série Francis Heaulme, décédé le 7 décembre 2026 à 67 ans, ne sera jamais jugé pour le meurtre de Jean‑Joseph Clément, survenu en 1989 dans le Vaucluse. Son décès met fin aux poursuites, comme l’a confirmé la cour d’appel de Versailles. La fille de la victime, Christine Clément, dénonce que la justice n’a pas fait son travail et qu’elle n’a pas été entendue pour accélérer la procédure, craignant que l’affaire s’éteigne. Le meurtre de son père a été découvert le 9 août 1989, près de Bédarrides, après que le corps, ensanglanté et avec la tête fracturée, a été retrouvé sur les bords de l’Ouvèze. Heaulme, alors âgé de 30 ans, avait été contrôlé à proximité du crime mais libéré faute de preuves. Il a été reconnu coupable de 11 homicides entre 1984 et 1992 et incarcéré depuis 2006. La procédure judiciaire a connu plusieurs rebondissements, dont un non‑lieu en 2002, avant d’être réactivée en 2024.",
+   "points_cles": [
+    "Heaulme décédé, fin des poursuites",
+    "Fille de la victime mécontente de la justice",
+    "Affaire du meurtre de 1989 toujours sans jugement",
+    "Heaulme reconnu coupable de 11 homicides",
+    "Procédure judiciaire marquée par non‑lieu et retards"
+   ],
+   "mots_cles": [
+    "Francis Heaulme",
+    "Jean‑Joseph Clément",
+    "justice",
+    "procédure",
+    "non‑lieu"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4a483e106eead961feb4a0e47d1f1e5c",
+   "titre": "Dans « Mes mains, pleines de sang », Claude Askolovitch raconte son déchirement intime face aux exactions d’Israël en Palestine",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/07/dans-mes-mains-pleines-de-sang-claude-askolovitch-raconte-son-dechirement-intime-face-aux-exactions-d-israel-en-palestine_6819128_3232.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-07T16:44",
+   "recap": "Claude Askolovitch, journaliste et écrivain, publie un essai intitulé « Mes mains, pleines de sang » dans lequel il expose son conflit intérieur face aux exactions d’Israël en Palestine. Il décrit son identité juive post‑guerre à Gaza, oscillant entre honte des crimes commis par Israël et attachement à ce pays. L’ouvrage se présente comme un récit intime et courageux, mêlant émotion et réflexion critique.",
+   "points_cles": [
+    "Essai de Claude Askolovitch",
+    "Conflit intérieur juif face aux exactions israéliennes",
+    "Narration intime et émotionnelle",
+    "Attachement et honte mêlés",
+    "Critique de la guerre à Gaza"
+   ],
+   "mots_cles": [
+    "Claude Askolovitch",
+    "Israël",
+    "Palestine",
+    "Gaza",
+    "identité juive",
+    "exactions"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5b7a9e815c6ff59d86d83b7ec864021b",
+   "titre": "L’IA et la résolution de problèmes mathématiques : la course effrénée des humains pour tenter de reprendre la main",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/07/face-a-l-ia-en-maths-comment-les-humains-ont-tente-de-reprendre-la-main_6819073_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-07T16:44",
+   "recap": "Après la résolution par l’intelligence artificielle de l’hypothèse de Riemann, qui permet de caractériser les nombres premiers, les mathématiciens se sont engagés dans une course à la certification des éléments de preuves fournis par Anthropic.",
+   "points_cles": [
+    "IA a résolu l’hypothèse de Riemann",
+    "Les preuves sont fournies par Anthropic",
+    "Les mathématiciens doivent certifier ces preuves",
+    "Il y a une course pour reprendre le contrôle"
+   ],
+   "mots_cles": [
+    "intelligence artificielle",
+    "hypothèse de Riemann",
+    "Anthropic",
+    "certification",
+    "mathématiciens"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "78490182241fae2a31c517ac179a63ed",
+   "titre": "Le festin débridé des libellules en migration",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/06/le-festin-debride-des-libellules-en-migration_6818824_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-07T16:44",
+   "recap": "Le texte rapporte que l’étude du bol alimentaire des libellules migratrices, lors de leur passage à travers un col pyrénéen, a montré qu’elles ont un appétit sans limites.",
+   "points_cles": [
+    "Libellules migratrices étudiées",
+    "Passage à travers un col pyrénéen",
+    "Bol alimentaire analysé",
+    "Appétit sans limites"
+   ],
+   "mots_cles": [
+    "libellules",
+    "migration",
+    "bol alimentaire",
+    "appétit",
+    "col pyrénéen"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e30a00056eabb107f6b68cabc6025cd7",
+   "titre": "Procès de Dylan Thiry : ce que dit l’enquête préliminaire visant l’influenceur, jugé pour « abus de confiance »",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/07/proces-de-dylan-thiry-ce-que-dit-l-enquete-preliminaire-visant-l-influenceur-juge-pour-abus-de-confiance_6819100_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-07T16:43",
+   "recap": "En 2023, l’ex-candidat de téléréalité Dylan Thiry a fait l’objet de soupçons de détournement de cagnottes destinées à Madagascar, entraînant plusieurs dépôts de plainte et l’ouverture d’une enquête préliminaire. Le 12ᵉ chambre du tribunal correctionnel de Paris a jugé l’influenceur pour abus de confiance. Le procès a eu lieu lundi, avec l’influenceur comparant devant le tribunal.",
+   "points_cles": [
+    "Soupçons de détournement de cagnottes vers Madagascar",
+    "Enquête préliminaire ouverte en 2023",
+    "Dylan Thiry jugé pour abus de confiance",
+    "Comparution devant la 12ᵉ chambre du tribunal correctionnel de Paris",
+    "Procès tenu lundi"
+   ],
+   "mots_cles": [
+    "Dylan Thiry",
+    "abus de confiance",
+    "cagnottes",
+    "Madagascar",
+    "enquête préliminaire",
+    "tribunal correctionnel"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2ff30ec9ed0119056514911bd2e3fa83",
+   "titre": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-07T16:43",
+   "recap": "Après plus de deux mois de reprise de la guerre en Éthiopie, les forces gouvernementales, bénéficiant d’une supériorité militaire, ont reconquis plusieurs positions stratégiques, dont la capitale de la région du Tigré, Makalé, face à une coalition rebelle. Cette avancée renforce le pouvoir du Premier ministre Abiy Ahmed en consolidant son contrôle sur la région. Les rebelles, composés de plusieurs groupes, ont subi un échec notable dans leur offensive. L’opération a mis en évidence la capacité logistique et tactique du gouvernement éthiopien. Les conséquences politiques incluent un renforcement de l’autorité d’Abiy Ahmed et une pression accrue sur les négociations de paix. La situation reste tendue, avec des perspectives incertaines pour une résolution durable.",
+   "points_cles": [
+    "Gouvernement éthiopien reconquiert Makalé",
+    "Coalition rebelle subit un échec",
+    "Supériorité militaire du gouvernement",
+    "Renforcement du pouvoir d’Abiy Ahmed",
+    "Situation politique toujours tendue"
+   ],
+   "mots_cles": [
+    "Éthiopie",
+    "Tigré",
+    "Makalé",
+    "Abiy Ahmed",
+    "offensive rebelle",
+    "supériorité militaire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "34f150206a5aff2c0151222d5959e42e",
+   "titre": "EN DIRECT, guerre en Ukraine : quinze morts et 122 blessés dans l’oblast de Kharkiv en une semaine",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-quinze-morts-et-122-blesses-dans-l-oblast-de-kharkiv-en-une-semaine_6818765_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-07T16:43",
+   "recap": "Le gouverneur de l’oblast de Kharkiv rapporte que, sur une semaine, 15 personnes ont perdu la vie et 122 ont été blessées dans la région. Les dégâts se sont concentrés sur les infrastructures civiles, notamment 24 immeubles résidentiels et 18 maisons individuelles endommagées, ainsi que des commerces, des établissements médicaux et sportifs, et des infrastructures de transport.",
+   "points_cles": [
+    "15 morts et 122 blessés en une semaine",
+    "24 immeubles résidentiels et 18 maisons endommagées",
+    "infrastructures civiles touchées : commerces, hôpitaux, sports, transport"
+   ],
+   "mots_cles": [
+    "Kharkiv",
+    "gouverneur",
+    "dégâts civils",
+    "15 morts",
+    "122 blessés"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "727628d7ae2a930c8ad6e4ea1a818ffb",
+   "titre": "Chez Mercedes-Benz, le syndicat IG Metall accepte un allongement du temps de travail pour garantir le maintien des usines",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/07/chez-mercedes-benz-le-syndicat-ig-metall-accepte-un-allongement-du-temps-de-travail-pour-garantir-le-maintien-des-usines_6819116_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-07T16:42",
+   "recap": "Mercedes‑Benz a conclu un accord avec le syndicat IG Metall pour éviter la fermeture de ses sites de production avant 2032. En contrepartie, les salariés accepteront d’ajouter 2,5 heures de travail hebdomadaire sans augmentation salariale. L’accord a été négocié sous forte pression de la concurrence chinoise. Le constructeur haut de gamme s’engage ainsi à maintenir l’ensemble de ses usines pendant au moins dix ans.",
+   "points_cles": [
+    "Accord IG Metall pour éviter fermetures avant 2032",
+    "Augmentation de 2,5 h de travail hebdomadaire sans hausse salariale",
+    "Pression concurrentielle chinoise comme facteur clé",
+    "Engagement de Mercedes‑Benz à maintenir toutes ses usines"
+   ],
+   "mots_cles": [
+    "Mercedes‑Benz",
+    "IG Metall",
+    "temps de travail",
+    "concurrence chinoise",
+    "engagement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9ae5d0376e494620774c5470cfa86f08",
+   "titre": "Dommages corporels : comment les victimes sont-elles indemnisées ?",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/07/dommages-corporels-comment-les-victimes-sont-elles-indemnisees_6819105_1657007.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-07T16:42",
+   "recap": "La nomenclature Dintilhac, créée en 2005, recense les préjudices indemnisables des victimes de dommages corporels. Une proposition de révision est en cours, limitée et intégrant deux décennies de jurisprudence. Cette mise à jour vise à adapter les critères d’indemnisation aux évolutions juridiques récentes.",
+   "points_cles": [
+    "Nomenclature Dintilhac créée en 2005",
+    "Proposition de révision limitée",
+    "Intégration de 20 ans de jurisprudence",
+    "Objectif d’adapter les critères d’indemnisation"
+   ],
+   "mots_cles": [
+    "Dintilhac",
+    "dommages corporels",
+    "indemnisation",
+    "jurisprudence",
+    "révision"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "30b7382e491f8f9dad5e232056530f28",
+   "titre": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-07T16:41",
+   "recap": "Depuis près d’un an, une partie de la guerre contre la Russie se déroule dans un immense réseau de pipelines hérité de l’époque soviétique. Cette zone se situe dans la région de Kharkiv, en Ukraine. Les militaires ukrainiens y opèrent dans des conditions très difficiles, parfois en permanence. Certains soldats peuvent y rester plus d’un mois. Le réseau de pipelines constitue un champ de bataille souterrain où la visibilité est limitée et les combats sont très dangereux.",
+   "points_cles": [
+    "Guerre dans un réseau de pipelines soviétique",
+    "Zone de Kharkiv, Ukraine",
+    "Soldats ukrainiens y restent plus d’un mois"
+   ],
+   "mots_cles": [
+    "Ukraine",
+    "Russie",
+    "pipelines",
+    "Kharkiv",
+    "combat souterrain"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "98ff040342b4afa88e426f582d32b1ef",
+   "titre": "Ecrits antisémites de Jordan Bardella : à Troyes, les révélations ont un faible impact sur les sympathisants RN mais suscitent le malaise à droite",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/07/ecrits-antisemites-de-jordan-bardella-a-troyes-les-revelations-ont-un-faible-impact-sur-les-sympathisants-rn-mais-suscitent-le-malaise-a-droite_6819137_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-07T16:41",
+   "recap": "Dans le fief Les Républicains à Troyes, l’édile François Baroin a été réélu pour un cinquième mandat en mars, tandis que le Rassemblement National (RN) gagne en popularité lors des scrutins nationaux. Les révélations d’« Monde » et de « Mediapart » concernant des écrits antisémites de Jordan Bardella ont provoqué des réactions contrastées. Ces révélations semblent avoir un faible impact sur les sympathisants du RN, mais elles suscitent un malaise au sein de la droite.",
+   "points_cles": [
+    "Réélection de François Baroin à Troyes",
+    "RN en hausse lors des élections nationales",
+    "Révélations antisémites de Jordan Bardella",
+    "Impact limité sur les sympathisants du RN",
+    "Malaise au sein de la droite"
+   ],
+   "mots_cles": [
+    "François Baroin",
+    "Jordan Bardella",
+    "RN",
+    "Troyes",
+    "Révélations antisémites"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2604600a5062c81f1a657116151227e8",
+   "titre": "Mayotte : la variole B, ou mpox, gagne du terrain, alertent les autorités sanitaires",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/07/mayotte-la-variole-b-ou-mpox-gagne-du-terrain-alertent-les-autorites-sanitaires_6819135_3224.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-07T16:41",
+   "recap": "L'agence régionale de santé de Mayotte a signalé une circulation locale du virus mpox (variole B) depuis le début de l'année 2026. Au total, 16 cas ont été enregistrés sur l'île, dont 20 hospitalisations.",
+   "points_cles": [
+    "Circulation locale du virus mpox détectée en 2026",
+    "16 cas confirmés à Mayotte",
+    "20 hospitalisations parmi les cas"
+   ],
+   "mots_cles": [
+    "Mayotte",
+    "mpox",
+    "variole B",
+    "circulation locale",
+    "hospitalisations"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "59a1b17bb27cd3f483288186edf0abe5",
+   "titre": "EN DIRECT, discours de Sébastien Lecornu : 800 infirmiers, assistants sociaux et psychologues supplémentaires dans les lycées à la rentrée, annonce Edouard Geffray",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-suivez-les-annonces-du-premier-ministre-sur-la-jeunesse_6819113_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-07T16:40",
+   "recap": "Sébastien Lecornu a annoncé la création de 60 000 places supplémentaires à l’université, dont 30 000 l’an prochain, et 100 000 nouveaux boursiers à la rentrée 2027. Cette décision intervient après plusieurs semaines de mobilisations dans les lycées.",
+   "points_cles": [
+    "60 000 places universitaires supplémentaires",
+    "30 000 places l’an prochain",
+    "100 000 nouveaux boursiers 2027",
+    "Annonce faite par Sébastien Lecornu"
+   ],
+   "mots_cles": [
+    "Sébastien Lecornu",
+    "université",
+    "bourses",
+    "lycées",
+    "mobilisations"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "58ba7538b9faf82cf04c7e533d273fa0",
    "titre": "Témoignage – Passionné de sport auto, Luc en est à sa deuxième Tesla Model 3 et ne regrette pas le thermique",
@@ -3603,443 +4318,6 @@
     "sous‑système de chauffage",
     "prix du gaz",
     "soutien public"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "678f7adc7e6db5c13b2ebb7fd099df54",
-   "titre": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
-   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-30T16:40",
-   "recap": "Nicolas Sarkozy, ancien président français, a été condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l’affaire du financement libyen de sa campagne présidentielle de 2007. La décision inclut également une interdiction d’exercer toute fonction publique et une peine d’inéligibilité de cinq ans, avec exécution provisoire. Ainsi, il ne pourra pas voter ni se présenter aux élections françaises, notamment à la présidentielle de 2027, malgré un pourvoi en cassation. Il a également été condamné à une amende de 100 000 €.",
-   "points_cles": [
-    "Condamnation à 5 ans de prison ferme",
-    "Interdiction d’exercer fonction publique 5 ans",
-    "Inéligibilité 5 ans",
-    "Amende de 100 000 €"
-   ],
-   "mots_cles": [
-    "Nicolas Sarkozy",
-    "financement libyen",
-    "inéligibilité",
-    "prison ferme",
-    "amende"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5d4ee8fd6c372f7b40157267fcf3658f",
-   "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
-   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-30T16:40",
-   "recap": "Le 1er décembre, syndicats de la fonction publique et du privé appellent à une journée de grève pour réclamer de meilleurs salaires. La CGT et la CFDT mobilisent environ 150 villes, notamment Paris où le parcours reliera la place d'Italie à la place de la République. Les revendications portent sur l'augmentation du point d'indice pour les agents publics et sur une hausse de 10 % des salaires du privé et du public. Les étudiants et les enseignants se joignent à la mobilisation, avec des perturbations attendues dans les cantines et services périscolaires. Les transporteurs SNCF et RATP déclarent que la grève n'affectera pas le trafic. La mobilisation suit l'annonce d'une hausse du SMIC de 1,6 % le 1er décembre, mais les agents publics ne bénéficient pas de cette augmentation.",
-   "points_cles": [
-    "Grève du 1er décembre par syndicats publics et privés",
-    "150 villes mobilisées, parcours parisien défini",
-    "Revendications : point d'indice + 10 % de salaires",
-    "Participation étudiante et enseignante, perturbations scolaires",
-    "Transporteurs déclarent pas d'impact"
-   ],
-   "mots_cles": [
-    "grève",
-    "salaires",
-    "point d'indice",
-    "étudiants",
-    "transport"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "cb835ca1bdef12c0abd9fcf2776372d1",
-   "titre": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
-   "lien": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-11-30T16:40",
-   "recap": "Le consultant en affaires publiques Cédric Viot, chargé de récolter les parrainages pour la candidature de Teddy Riner à la présidentielle, a quitté la campagne le 30 novembre, confirmant une information de TF1/LCI. Viot, ancien assistant parlementaire du député socialiste Jean-Marie Le Guen, était responsable des parrainages après le départ de François Braun, l’ancien ministre de la Santé, en novembre. Le retrait intervient alors que Riner, quintuple médaillé d’or olympique, a suscité la polémique par ses déclarations sur l’Ukraine, déclarant qu’il ne comprenait pas l’envoi de troupes. Ce départ s’ajoute à celui d’Aline Poulain‑Guerza, ex‑conseillère de plusieurs ministres, qui a quitté l’équipe après avoir mené le lancement de la candidature. La campagne de Riner est donc en pleine mutation avec plusieurs membres clés qui partent, ce qui pourrait impacter son organisation et sa visibilité politique.",
-   "points_cles": [
-    "Cédric Viot quitte la campagne de Teddy Riner",
-    "François Braun a déjà quitté l’équipe",
-    "Riner a fait polémique sur l’Ukraine",
-    "Aline Poulain‑Guerza a quitté l’équipe après le lancement",
-    "La campagne subit plusieurs départs clés"
-   ],
-   "mots_cles": [
-    "Teddy Riner",
-    "Cédric Viot",
-    "François Braun",
-    "Aline Poulain‑Guerza",
-    "Ukraine"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "32bac6d334aa97a86dbdd982ed194ec8",
-   "titre": "Une colle à chromosomes pour lutter contre l’infertilité",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/11/29/une-colle-a-chromosomes-pour-lutter-contre-l-infertilite_6816366_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-30T16:39",
-   "recap": "Une équipe allemande a développé une formule qui, chez les souris, réduit les anomalies chromosomiques qui augmentent avec l’âge des ovocytes, dans le but d’améliorer le succès des fécondations in vitro.",
-   "points_cles": [
-    "Formule développée par une équipe allemande",
-    "Réduit les anomalies chromosomiques liées à l’âge",
-    "Testée sur des souris",
-    "Objectif : améliorer les fécondations in vitro"
-   ],
-   "mots_cles": [
-    "chromosomes",
-    "infertilité",
-    "fécondation in vitro",
-    "souris",
-    "formule",
-    "allemande"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "75de6ba0e29adadcf6afcfbe462efff3",
-   "titre": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-11-30T16:39",
-   "recap": "L’Institut Paris Région, financé par le conseil régional, met en garde contre les défis liés aux centres de données pour l’intelligence artificielle en Île-de-France. Il estime que la puissance électrique de ces centres pourrait presque être multipliée par six d’ici à 2035 sur le territoire francilien. Cette croissance exponentielle pose des enjeux énergétiques et environnementaux majeurs pour la région.",
-   "points_cles": [
-    "Multiplication de la puissance électrique par six d’ici 2035",
-    "Enjeux énergétiques et environnementaux majeurs",
-    "Institut Paris Région alerte sur ces défis"
-   ],
-   "mots_cles": [
-    "IA",
-    "centres de données",
-    "Île-de-France",
-    "puissance électrique",
-    "environnement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "66a5f7910314d56d5794166024a298bb",
-   "titre": "En Pologne, le président de la République, Karol Nawrocki, met son veto à un assouplissement de la législation sur l’avortement",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-pologne-le-president-de-la-republique-karol-nawrocki-met-son-veto-a-un-assouplissement-de-la-legislation-sur-l-avortement_6816650_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-30T16:38",
-   "recap": "Le 20 octobre, la majorité de centre droit a voté des lois visant à dépénaliser partiellement l’aide à l’avortement et à rétablir l’autorisation de l’IVG en cas d’anomalie fœtale. Le président polonais Karol Nawrocki, proche du parti nationaliste Droit et Justice, a opposé son veto à ces mesures, les annulant ainsi. Les lois concernées auraient modifié la législation sur l’avortement en la rendant moins restrictive. Le veto du président a donc suspendu ces changements législatifs, laissant la situation actuelle inchangée. La décision soulève des enjeux politiques et sociaux autour de la réglementation de l’avortement en Pologne.",
-   "points_cles": [
-    "Veto du président Karol Nawrocki",
-    "Lois votées le 20 octobre",
-    "Dépénalisation partielle de l’aide à l’avortement",
-    "Réintroduction de l’IVG pour anomalies fœtales",
-    "Situation légale inchangée après veto"
-   ],
-   "mots_cles": [
-    "Karol Nawrocki",
-    "Droit et Justice",
-    "avortement",
-    "IVG",
-    "veto"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "20d865a0c481e39297ed988e72442d55",
-   "titre": "En images : ce que contient le disque d’or à l’attention des « extraterrestres » arrimé à Voyager 1",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/11/30/en-images-ce-que-contient-le-disque-d-or-a-l-attention-des-extraterrestres-arrime-a-voyager-1_6816633_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-30T16:38",
-   "recap": "En 1977, la sonde Voyager 1 a été lancée avec un disque d’or contenant des sons de la Terre, des salutations dans 55 langues, de la musique et 116 illustrations et photographies. Ces images ont été sélectionnées pour présenter la planète à un éventuel extraterrestre, reflétant ainsi l’esthétique et les valeurs de l’époque.",
-   "points_cles": [
-    "Lancement de Voyager 1 en 1977",
-    "Disque d’or avec sons, salutations et musique",
-    "116 illustrations et photos",
-    "Objectif de présenter la Terre aux extraterrestres"
-   ],
-   "mots_cles": [
-    "Voyager 1",
-    "disque d’or",
-    "illustrations",
-    "salutations",
-    "musique",
-    "extraterrestres"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b347dbd76f504c65311153ed2ce0af64",
-   "titre": "Assistance médicale à la procréation : « Empêcher le recours au diagnostic préimplantatoire crée une médecine à deux vitesses »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/29/assistance-medicale-a-la-procreation-empecher-le-recours-au-diagnostic-preimplantatoire-cree-une-medecine-a-deux-vitesses_6816370_3232.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-11-30T16:38",
-   "recap": "Un collectif de patientes, de médecins, de biologistes de la reproduction et de généticiens a publié une tribune au « Monde » appelant le Parlement à adopter une proposition de loi transpartisane. La loi viserait à autoriser le diagnostic préimplantatoire (DPI), un test déjà pratiqué en Espagne, en Belgique ou en Italie, pour les personnes en parcours de fécondation in vitro. Le collectif soutient que l’interdiction actuelle crée une médecine à deux vitesses. La tribune souligne l’importance de l’accès équitable à ce test pour les couples infertiles.",
-   "points_cles": [
-    "Collectif multidisciplinaire réclame l’autorisation du DPI",
-    "DPI pratiqué dans plusieurs pays européens",
-    "Interdiction actuelle crée inégalités médicales",
-    "L’appel est adressé au Parlement via une tribune au Monde"
-   ],
-   "mots_cles": [
-    "diagnostic préimplantatoire",
-    "fécondation in vitro",
-    "médecine à deux vitesses",
-    "proposition de loi",
-    "collectif multidisciplinaire"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ec8b6531ec70d7d6dd397ce62a918319",
-   "titre": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-30T16:37",
-   "recap": "Julien Sprecher, Français, cède 75 % de sa holding Artessence à Puig, un géant espagnol de la beauté haut de gamme. Cette transaction intervient dans un secteur de parfums de niche en pleine croissance. Aux États‑Unis, principal marché mondial, les parfums de niche représentent désormais 20 % des ventes de parfumerie.",
-   "points_cles": [
-    "Sprecher cède 75 % d’Artessence à Puig",
-    "Puig est un géant espagnol de la beauté haut de gamme",
-    "Le marché des parfums de niche est en croissance",
-    "Aux États‑Unis, les parfums de niche représentent 20 % des ventes"
-   ],
-   "mots_cles": [
-    "Julien Sprecher",
-    "Artessence",
-    "Puig",
-    "parfums de niche",
-    "croissance"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2010a243449bee8800bf0fc5cfa01d2e",
-   "titre": "En Suède, après avoir perdu les élections législatives, Ulf Kristersson reste à la tête du gouvernement",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-suede-apres-avoir-perdu-les-elections-legislatives-ulf-kristersson-reste-a-la-tete-du-gouvernement_6816656_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-30T16:37",
-   "recap": "En Suède, après la défaite de son parti lors des élections législatives du 13 septembre, le premier ministre Ulf Kristersson conserve son poste. L’opposition de centre‑gauche, bien qu’ayant remporté la majorité, n’a pas réussi à former une coalition. Kristersson dirige donc un gouvernement minoritaire de droite. Sa capacité à gouverner dépendra du soutien éventuel de l’extrême droite.",
-   "points_cles": [
-    "Kristersson reste premier ministre malgré la défaite",
-    "L’opposition centre‑gauche ne forme pas de coalition",
-    "Gouvernement minoritaire de droite",
-    "Dépendance au soutien de l’extrême droite"
-   ],
-   "mots_cles": [
-    "Suède",
-    "Ulf Kristersson",
-    "élections",
-    "gouvernement minoritaire",
-    "coalition"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "be0c4051c6ad02ef3400b327660a9f97",
-   "titre": "EN DIRECT, guerre en Ukraine : une vague de froid attendue cette semaine dans le pays",
-   "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-une-vague-de-froid-attendue-cette-semaine-dans-le-pays_6816226_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-11-30T16:37",
-   "recap": "Une vague de froid est attendue en Ukraine, avec des températures entre -5°C et -12°C prévues pour les trois prochaines nuits, due à une situation anticyclonique. Parallèlement, l’armée russe continue de bombarder quotidiennement les installations de production et de distribution d’énergie.",
-   "points_cles": [
-    "Vague de froid prévue -5°C à -12°C",
-    "Situation anticyclonique responsable",
-    "Bombardements russes ciblent énergie"
-   ],
-   "mots_cles": [
-    "Ukraine",
-    "vague de froid",
-    "anticyclonique",
-    "bombardements",
-    "énergie"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c957622293502086760e81ff09427769",
-   "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-30T16:36",
-   "recap": "Bruno Retailleau, candidat des Républicains à la présidentielle 2027, est actuellement dépassé par David Lisnard, maire de Cannes, dans les intentions de vote. Retailleau se donne jusqu’en février pour améliorer sa position. Le 1er lundi soir, Gérard Larcher a organisé une réunion avec les trois autres candidats de la droite et du centre. Lors de cette réunion, Retailleau a défendu l’idée d’une primaire, et, à défaut, de débats publics.",
-   "points_cles": [
-    "Retailleau dépasse par Lisnard dans les sondages",
-    "Il se donne jusqu’en février pour remonter",
-    "Larcher organise une réunion de la droite",
-    "Retailleau propose une primaire ou des débats"
-   ],
-   "mots_cles": [
-    "Bruno Retailleau",
-    "David Lisnard",
-    "Gérard Larcher",
-    "primaires",
-    "débats"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bca1cbca2df378b65c018852bd95b292",
-   "titre": "Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel",
-   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-30T16:36",
-   "recap": "Le texte indique que la proportion d’entreprises françaises qui intègrent les risques psychosociaux dans leur évaluation des risques a augmenté. Cependant, la proportion d’entreprises qui ont mis en place des mesures concrètes pour réduire ces risques n’a pas évolué. Il s’agit d’une observation sur la situation actuelle des entreprises françaises en matière de prévention des troubles psychologiques et du stress au travail.",
-   "points_cles": [
-    "Augmentation de l’évaluation des risques psychosociaux",
-    "Pas d’évolution des mesures concrètes",
-    "Focus sur le travail réel pour la prévention"
-   ],
-   "mots_cles": [
-    "risques psychosociaux",
-    "évaluation des risques",
-    "mesures concrètes",
-    "stress au travail"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "559a17d508f12fe8d7a2ba67c61a058f",
-   "titre": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-11-30T16:36",
-   "recap": "Le groupe français Atlantic a inauguré une nouvelle usine de production de pompes à chaleur air‑eau en Saône‑et‑Loire afin de répondre à la demande croissante de ces équipements. Cette décision s’inscrit dans la stratégie de l’entreprise visant à soutenir la transition énergétique et l’électrification des systèmes de chauffage. L’usine permettra de renforcer la capacité de production nationale et de réduire la dépendance aux importations. Atlantic met ainsi en avant la « tendance de fond » de l’électrification, en anticipant une croissance continue du marché des pompes à chaleur en France.",
-   "points_cles": [
-    "Inauguration d’une nouvelle usine en Saône‑et‑Loire",
-    "Production de pompes à chaleur air‑eau",
-    "Réponse à la demande croissante",
-    "Soutien à la transition énergétique",
-    "Renforcement de la capacité nationale"
-   ],
-   "mots_cles": [
-    "Atlantic",
-    "pompes à chaleur",
-    "Saône‑et‑Loire",
-    "électrification",
-    "transition énergétique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "1bb073561b33acd40378d3d8d796d9b5",
-   "titre": "Après la défaite de Pedro Sanchez en Espagne, les partis de gauche français dénoncent l’alliance entre la droite et l’extrême droite espagnoles",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/30/apres-la-defaite-de-pedro-sanchez-en-espagne-les-partis-de-gauche-francais-denoncent-l-alliance-entre-la-droite-et-l-extreme-droite-espagnoles_6816644_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-30T16:35",
-   "recap": "Les partis de gauche français ont exprimé leur tristesse après les élections législatives en Espagne, qui ont vu la victoire du Parti populaire et la percée historique de Vox, allié du Rassemblement national au Parlement européen. Les formations de gauche françaises ont dénoncé l’alliance entre la droite et l’extrême droite espagnoles.",
-   "points_cles": [
-    "Victoire du Parti populaire en Espagne",
-    "Percée historique de Vox",
-    "Alliances droite‑extrême droite dénoncées par la gauche française",
-    "Réaction unanime de tristesse de la gauche française"
-   ],
-   "mots_cles": [
-    "Pedro Sanchez",
-    "Parti populaire",
-    "Vox",
-    "Rassemblement national",
-    "Élections espagnoles",
-    "Alliances politiques"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "cd282f8a401fc5e59250ce0f3c7b9ce9",
-   "titre": "« Le plus grand match disputé à Twickenham au cours de ce siècle » : la finale entre le XV de France et l’Afrique du Sud encensée par la presse internationale",
-   "lien": "https://www.lemonde.fr/sport/article/2026/11/30/le-plus-grand-match-dispute-a-twickenham-au-cours-de-ce-siecle-la-presse-etrangere-extatique-apres-la-finale-france-afrique-du-sud_6816623_3242.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-30T16:35",
-   "recap": "La finale du Championnat des nations a eu lieu à Twickenham, opposant le XV de France à l’Afrique du Sud. Le match s’est terminé par une victoire de la France, décisive sur le fil. La presse internationale a qualifié cet affrontement de \"plus grand match disputé à Twickenham au cours de ce siècle\". Il est décrit comme un nouvel épisode épique de la rivalité phare du rugby mondial. La victoire française a été saluée comme un moment historique pour le pays. Le match a été largement couvert par les médias internationaux.",
-   "points_cles": [
-    "Victoire de la France sur le fil",
-    "Match qualifié de plus grand à Twickenham ce siècle",
-    "Épisode épique de la rivalité rugby mondial",
-    "Couverture internationale importante"
-   ],
-   "mots_cles": [
-    "Championnat des nations",
-    "Twickenham",
-    "France",
-    "Afrique du Sud",
-    "rivalité rugby",
-    "victoire"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2984bb444f48995849bcabd4c9577ec0",
-   "titre": "Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères : « Les candidats à la présidentielle doivent s’engager à convoquer un référendum proposant d’instaurer un scrutin proportionnel et le vote à 16 ans »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/30/jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-les-candidats-a-la-presidentielle-doivent-s-engager-a-convoquer-un-referendum-proposant-d-instaurer-un-scrutin-proportionnel-et-le-vote-a-16-ans_6816652_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-11-30T16:35",
-   "recap": "Jean‑Noël Barrot, ministre de l’Europe et des affaires étrangères, a publié une tribune dans le journal Le Monde. Il invite les candidats à la présidentielle à s’engager à convoquer un référendum visant à instaurer un scrutin proportionnel et à abaisser l’âge du vote à 16 ans. Cette proposition est présentée comme un « choc démocratique » destiné à répondre à la polarisation et au mal‑être du pays.",
-   "points_cles": [
-    "Barrot appelle à un référendum sur le scrutin proportionnel et le vote à 16 ans",
-    "Il s’adresse aux candidats à la présidentielle",
-    "L’objectif est de réduire la polarisation et le mal‑être",
-    "La proposition est présentée comme un choc démocratique"
-   ],
-   "mots_cles": [
-    "Jean‑Noël Barrot",
-    "référendum",
-    "scrutin proportionnel",
-    "vote à 16 ans",
-    "polarisation",
-    "mal‑être"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "860e1b44dad8c7c8938f23b293870816",
-   "titre": "EN DIRECT, Nicolas Sarkozy condamné à cinq ans d’emprisonnement ferme dans l’affaire du financement libyen : « Prononcée sans exécution provisoire, la peine d’emprisonnement sera suspendue si l’ancien président fait un pourvoi »",
-   "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-11-30T16:34",
-   "recap": "Nicolas Sarkozy a été condamné à cinq ans d’emprisonnement ferme pour association de malfaiteurs dans l’affaire du financement libyen. La peine est prononcée sans exécution provisoire et sera suspendue s’il fait un pourvoi en cassation. Claude Guéant, ancien secrétaire général de l’Élysée, et Brice Hortefeux, ancien ministre, ont également été condamnés à des peines d’emprisonnement. Les avocats de Sarkozy ont annoncé leur intention de se pourvoir en cassation.",
-   "points_cles": [
-    "Sarkozy condamné à 5 ans d’emprisonnement ferme",
-    "Peine suspendue en cas de pourvoi",
-    "Guéant et Hortefeux également condamnés",
-    "Avocats prévoient cassation"
-   ],
-   "mots_cles": [
-    "Nicolas Sarkozy",
-    "association de malfaiteurs",
-    "financement libyen",
-    "peine d’emprisonnement",
-    "pourvoi en cassation"
    ],
    "nature": "fait"
   }
