@@ -1,6 +1,660 @@
 {
- "maj": "2026-12-07T16:50",
+ "maj": "2026-12-08T16:23",
  "articles": [
+  {
+   "id": "c1cd12e052936ed3e80c7da4a1783539",
+   "titre": "Changer de voiture : les automobilistes français les plus fidèles roulent en Tesla",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/355945-changer-de-voiture-les-automobilistes-francais-les-plus-fideles-roulent-en-tesla/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-08T16:23",
+   "recap": "Depuis 2020, le taux de fidélité des automobilistes français a chuté de 44 % à 39 % en 2026, indiquant que moins de quatre Français sur dix restent chez la même marque lors du renouvellement. Tesla se démarque en passant de 50 % à 93 % de fidélité, une hausse de 43 points, grâce à son modèle limité (Model 3 et Model Y), sa politique tarifaire, son réseau de Superchargeurs et son écosystème logiciel. Dacia et Renault suivent avec des augmentations de 9 points et 11 points respectivement, tandis que d’autres marques comme Toyota, Peugeot, Mercedes, Lexus et Mazda enregistrent des baisses importantes. Les nouveaux constructeurs chinois restent trop récents pour être pleinement évalués, à l’exception de MG qui affiche 41 % en 2026. La tendance générale montre une fragmentation du marché et une difficulté accrue pour les constructeurs traditionnels à retenir leurs clients.",
+   "points_cles": [
+    "Tesla passe de 50 % à 93 % de fidélité entre 2020 et 2026",
+    "Le taux national de fidélité chute de 44 % à 39 %",
+    "Dacia et Renault augmentent leur fidélité de 9 points et 11 points",
+    "Toyota, Peugeot et Mazda voient leurs taux chuter de 7 % à 39 %",
+    "Les nouveaux constructeurs chinois restent trop récents pour mesurer leur impact"
+   ],
+   "mots_cles": [
+    "Tesla",
+    "fidélité",
+    "marché automobile",
+    "Tesla Model 3",
+    "Dacia",
+    "Renault"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3d5b452f8923bb4f80a6ae2dff3bff7f",
+   "titre": "Une cyberattaque a suffi à paralyser ce géant des batteries de voitures électriques",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/batterie/355851-une-cyberattaque-a-suffi-a-paralyser-ce-geant-des-batteries-de-voitures-electriques/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-08T16:23",
+   "recap": "LG Energy Solution, un grand fabricant sud-coréen de batteries pour voitures électriques, a subi une cyberattaque entre le 5 et le 6 décembre 2024. L’intrusion a forcé l’entreprise à déconnecter ses systèmes informatiques à l’échelle mondiale, entraînant l’arrêt immédiat de la production dans ses 15 usines réparties en Corée du Sud, Chine, Indonésie, Pologne, Canada et États-Unis. La nature précise de l’attaque n’est pas encore confirmée, bien que la presse coréenne évoque un rançongiciel. Les équipes de l’entreprise ont rétabli la production dans 13 sites d’ici le 8 décembre, laissant seulement deux usines en Chine et Indonésie à l’arrêt, susceptibles de redémarrer le mercredi suivant. Cet incident met en lumière la vulnérabilité de la chaîne d’approvisionnement automobile, mais les stocks de batteries devraient limiter les impacts sur les constructeurs tels que Tesla, Renault, GM, Hyundai et Honda. Une enquête est en cours avec les autorités sud-coréennes pour évaluer l’étendue des dégâts et la possible compromission de données sensibles.",
+   "points_cles": [
+    "Cyberattaque a paralysé la production mondiale de LG Energy Solution.",
+    "Déconnexion globale des systèmes informatiques a arrêté 15 usines.",
+    "Récupération rapide : 13 sites opérationnels d’ici le 8 décembre.",
+    "Nature de l’attaque suspectée comme rançongiciel, non confirmée.",
+    "Enquête en cours pour mesurer les dégâts informatiques et la fuite de données."
+   ],
+   "mots_cles": [
+    "LG Energy Solution",
+    "cyberattaque",
+    "rançongiciel",
+    "production mondiale",
+    "enquête"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "df7a9ab0b2ad82ad6ade5d2462dec2d0",
+   "titre": "Pas de fusée européenne pour faire le job : le réseau satellitaire OneWeb doit encore se reposer sur SpaceX",
+   "lien": "https://www.numerama.com/tech/2395695-pas-de-fusee-europeenne-pour-faire-le-job-le-reseau-satellitaire-oneweb-doit-encore-se-reposer-sur-spacex.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-08T16:22",
+   "recap": "Le 7 décembre, une Falcon 9 de SpaceX a lancé 32 satellites OneWeb depuis Vandenberg, Californie, après un retard d’un jour. Les satellites, fabriqués à Toulouse et commandés par Eutelsat, rejoignent une constellation d’environ 600 satellites, bien plus petite que les 11 000 de Starlink. OneWeb, racheté par Eutelsat en septembre 2023, doit renouveler sa flotte car ses premiers satellites de 2019 arrivent en fin de vie. Le lancement a été salué par les ministres français, mais il souligne que OneWeb ne dispose pas encore d’une fusée européenne, dépendant de SpaceX depuis mars 2022 après la rupture de la coopération avec les fusées Soyouz russes suite à l’invasion de l’Ukraine. Sur les 21 lancements pour OneWeb, 13 étaient avec Arianespace/Soyouz et la majorité depuis SpaceX. L’opérateur français doit donc compter sur SpaceX pour agrandir sa constellation avant l’arrivée d’une fusée européenne en 2027.",
+   "points_cles": [
+    "OneWeb lance 32 satellites via Falcon 9 le 7 décembre",
+    "Les satellites sont fabriqués à Toulouse et rejoignent une constellation de 600",
+    "OneWeb dépend de SpaceX après la rupture avec les fusées Soyouz",
+    "Eutelsat a racheté OneWeb en septembre 2023",
+    "Le réseau OneWeb reste bien plus modeste que Starlink"
+   ],
+   "mots_cles": [
+    "OneWeb",
+    "Falcon 9",
+    "SpaceX",
+    "Eutelsat",
+    "Soyouz",
+    "Starlink"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "87280be1ab970bf044c48599dd1eb52f",
+   "titre": "Jusqu’à 20 réacteurs EPR2 : Emmanuel Macron actionne déjà une 3e phase de nucléarisation de la France",
+   "lien": "https://www.numerama.com/sciences/2395725-jusqua-20-reacteurs-epr2-emmanuel-macron-actionne-deja-une-3e-phase-de-nuclearisation-de-la-france.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-08T16:22",
+   "recap": "Le Conseil de politique nucléaire du 8 décembre 2026 a ouvert une troisième phase de nucléarisation en France, sans préciser nombre, coût ni calendrier. Le président Emmanuel Macron a mandaté EDF pour décider, d’ici 2030, de produire des réacteurs supplémentaires, citant Belleville‑sur‑Loire, Tricastin et Golfech comme sites potentiels. Jusqu’à présent, la relance se décomposait en deux phases : six EPR2 prévus à Penly, Gravelines et Bugey, et huit à l’étude. Les nouveaux sites évoqués (Chinon, Nogent‑sur‑Seine, Blayais, Creys‑Mépieu) accueilleront chacun une paire de réacteurs, portant le total à 20 EPR2, soit environ 33 400 MW. Le Tricastin et Golfech, auparavant écartés, reçoivent désormais une promesse d’avenir malgré leur classement « thermosensible ». EDF estime les six premiers réacteurs à 72,8 milliards €, hausse de 40 % par rapport à 2021, mais aucun devis n’est publié pour les huit suivants ou la troisième phase. La décision finale d’investissement sur les six premiers reste attendue d’ici fin 2026, tandis que la troisième phase dépendra du successeur de Macron après les élections de 2027.",
+   "points_cles": [
+    "Macron ouvre une troisième phase de nucléarisation sans détails précis",
+    "Six EPR2 prévus, huit à l’étude, nouveaux sites envisagés",
+    "Total potentiel de 20 EPR2, soit 33 400 MW",
+    "Coût des six premiers réacteurs à 72,8 milliards €",
+    "Décision finale d’investissement attendue d’ici fin 2026"
+   ],
+   "mots_cles": [
+    "Macron",
+    "EPR2",
+    "Tricastin",
+    "Golfech",
+    "EDF",
+    "Nucléarisation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3fe956020b98e6f67b952c16a5579d25",
+   "titre": "MAN relance son utilitaire électrique, avec 480 km d'autonomie et une version 4x4",
+   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/utilitaires/355674-man-relance-son-utilitaire-electrique-avec-480-km-dautonomie-et-une-version-4x4/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-08T16:22",
+   "recap": "MAN revient sur le segment des utilitaires électriques avec un nouveau TGE électrifié développé en partenariat avec la société suisse Flux Mobility. Le véhicule, baptisé « TGE electrified by Flux », sera disponible en trois capacités (4,0 t, 5,0 t, 5,5 t) et pourra être proposé en propulsion ou 4x4, une option rare pour ce type de fourgon. Sa batterie de 119 kWh permet une autonomie WLTP de 480 km, avec une charge rapide de 10 % à 80 % en moins de 30 minutes grâce à une puissance de 140 kW. Le modèle cible principalement les services municipaux, les ambulances et les pompiers, plutôt que le marché de la livraison de colis. Les commandes ouvriront en mars 2027 dans plusieurs pays européens (Allemagne, Autriche, Suisse, Pays-Bas) mais pas en France, et les véhicules seront assemblés en Pologne avant d’être équipés de leurs composants électriques.",
+   "points_cles": [
+    "MAN relance son utilitaire électrique avec Flux Mobility",
+    "TGE disponible en 4,0 t, 5,0 t, 5,5 t et 4x4",
+    "Batterie 119 kWh, autonomie 480 km WLTP",
+    "Cible services municipaux, ambulances, pompiers",
+    "Commandes à partir de mars 2027, pas en France"
+   ],
+   "mots_cles": [
+    "MAN",
+    "TGE",
+    "Flux Mobility",
+    "utilitaire électrique",
+    "4x4",
+    "autonomie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9210ce316ebef29287d701d3565288be",
+   "titre": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-08T16:21",
+   "recap": "Gadi Eisenkot, potentiel prochain Premier ministre d'Israël, doit obtenir la confiance du Parlement d'ici le 14 décembre. Il tente de former un gouvernement d'urgence minoritaire en élargissant sa coalition, notamment avec les ultra-orthodoxes et le parti Judaïsme unifié de la Torah (JUT). Des députés de son bloc Yashar contestent les concessions aux ultra-orthodoxes, notamment l'exemption de service militaire, et refusent également de compter sur le soutien des partis arabes Raam et la Liste unifiée. Deux députés, Hili Tropper et Elyasaf Peretz, envisagent respectivement de démissionner ou de voter contre la confiance, ce qui pourrait compromettre le vote. Eisenkot demande à ces députés de démissionner pour que leurs suppléants soient enregistrés dans les 48 heures. Les négociations avec les ultra-orthodoxes avancent, mais les divisions internes et les pressions de Netanyahu pourraient influencer le résultat.",
+   "points_cles": [
+    "Eisenkot doit obtenir la confiance d'ici le 14 décembre",
+    "Il cherche à élargir sa coalition avec les ultra-orthodoxes et le JUT",
+    "Des députés de Yashar refusent les concessions aux ultra-orthodoxes",
+    "Il y a un risque de démission ou de vote contre la confiance",
+    "Netanyahu profite des divisions pour pousser des défections"
+   ],
+   "mots_cles": [
+    "Gadi Eisenkot",
+    "vote de confiance",
+    "ultra-orthodoxes",
+    "JUT",
+    "Yashar",
+    "Netanyahu"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9247c940a5332f244a0078837fee809c",
+   "titre": "Harry Potter : l’ultime trailer de la série HBO est là avec le teasing de Voldemort",
+   "lien": "https://www.numerama.com/pop-culture/2394971-harry-potter-lultime-trailer-de-la-serie-hbo-est-la.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-08T16:21",
+   "recap": "HBO a publié la dernière bande‑annonce de la saison 1 de sa série Harry Potter, qui débutera le 25 décembre 2026 sur HBO Max. Le casting comprend Dominic McLaughlin (Harry), Arabella Stanton (Hermione) et Alastair Stout (Ron), ainsi que John Lithgow (Dumbledore), Janet McTeer (McGonagall), Paapa Essiedu (Rogue) et Nick Frost (Hagrid). La série, plus fidèle aux romans que les films, couvrira l’intégralité du premier tome en huit épisodes. Francesca Gardiner est showrunner et Mark Mylod réalisateur. Les deux premiers épisodes seront diffusés simultanément dans 110 pays, puis les six suivants chaque lundi jusqu’au 8 février 2027.",
+   "points_cles": [
+    "Bande‑annonce finale publiée par HBO",
+    "Casting des rôles principaux et secondaires",
+    "Saison 1 couvre le premier tome en 8 épisodes",
+    "Diffusion le 25 décembre 2026 sur HBO Max",
+    "Épisodes suivants diffusés chaque lundi jusqu’au 8 février 2027"
+   ],
+   "mots_cles": [
+    "HBO",
+    "Harry Potter",
+    "Bande‑annonce",
+    "Casting",
+    "Saison 1",
+    "Diffusion"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a0f456cfdf7d408d1c4ffed2715b9a73",
+   "titre": "Budget : le Premier ministre déclenche l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale",
+   "lien": "https://www.franceinfo.fr/economie/budget/budget-le-premier-ministre-declenche-l-article-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale_8320365.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-08T16:20",
+   "recap": "Le Premier ministre a déclenché l'article 49.3 pour faire adopter la première partie du projet de loi de financement de la Sécurité sociale, dans un contexte de tensions politiques à moins de cinq mois de l’élection présidentielle. Il a admis qu’il était difficile de trouver un compromis sur le budget de la Sécurité sociale, comme l’année précédente. Le PS et LFI ont déposé deux motions de censure. Le projet prévoit que toutes les pensions de retraite seront indexées sur l’inflation à 100 %, avec un abattement plafonné à 1 000 € selon le ministre du Travail. Le gouvernement s’engage également à préserver la prise en charge actuelle des cures thermales.",
+   "points_cles": [
+    "Déclenchement de l’article 49.3 pour la Sécurité sociale",
+    "Tensions politiques avant l’élection présidentielle",
+    "PS et LFI déposent deux motions de censure",
+    "Indexation des retraites à 100 % de l’inflation",
+    "Abattement plafonné à 1 000 €"
+   ],
+   "mots_cles": [
+    "49.3",
+    "Sécurité sociale",
+    "indexation retraite",
+    "motions de censure",
+    "inflation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "851c33e02eb35e1efbf3b15509558ab9",
+   "titre": "Pour dépanner ou pour la pause du midi, la revanche des supérettes dans les centres-villes",
+   "lien": "https://www.franceinfo.fr/economie/commerce/pour-depanner-ou-pour-la-pause-du-midi-la-revanche-des-superettes-dans-les-centres-villes_8320293.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-08T16:20",
+   "recap": "Le reportage décrit le retour des supérettes en centre-ville, illustré à Chartres où une supérette attire des clients réguliers pour des achats rapides et des dépannages, malgré des prix plus élevés que les grandes surfaces. Les clients viennent pour des produits de base comme fruits, légumes, œufs et café, et aussi pour la pause déjeuner, notamment grâce à une offre snacking ciblée. Le responsable, Pierre Le Bagousse, indique que cette offre représente environ 15 % du chiffre d’affaires et a entraîné une hausse de fréquentation de 10 %. Chartres compte déjà cinq supérettes, un nouveau magasin ouvrira en janvier, et la France compte plus de 8 000 supérettes, soit 6 % de plus qu’en 2022.",
+   "points_cles": [
+    "Retour des supérettes en centre-ville",
+    "Prix plus élevés mais fréquentation stable",
+    "Offre snacking augmente le chiffre d’affaires",
+    "Chartres compte cinq supérettes",
+    "France compte 8 000 supérettes (+6 %)"
+   ],
+   "mots_cles": [
+    "supérettes",
+    "Chartres",
+    "prix",
+    "snacking",
+    "fréquentation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2ca39c67a2bcd7fa08d192c18968aad2",
+   "titre": "Allemagne: l'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945",
+   "lien": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-08T16:20",
+   "recap": "Le candidat de l’AfD, Ulrich Siegmund, a obtenu la majorité absolue au second tour de l’élection au Parlement de Saxe‑Anhalt, devenant ainsi ministre‑président du land. Il a reçu 44 voix sur 83, deux de plus que la majorité requise, grâce à l’appui de cinq députés d’autres partis, alors que le parti AfD ne détient que 42 sièges. Le premier tour a échoué de justesse, avec 41 voix. Des manifestations ont eu lieu à Magdebourg pour protester contre l’arrivée de l’extrême droite au pouvoir. Le résultat marque la première gouvernance d’une région allemande par l’extrême droite depuis 1945. Des allégations de vote caché et de ralliement clandestin de la CDU ont été évoquées, mais restent difficiles à prouver. Le chancelier Friedrich Merz est concerné par les implications politiques de cette victoire.",
+   "points_cles": [
+    "Siegmund élu avec 44 voix grâce à 5 votes d’autres partis",
+    "Premier tour manqué de 1 voix",
+    "Manifestations à Magdebourg contre l’extrême droite",
+    "Première gouvernance d’une région allemande par l’extrême droite depuis 1945",
+    "Allégations de vote caché de la CDU"
+   ],
+   "mots_cles": [
+    "AfD",
+    "Saxe‑Anhalt",
+    "Ulrich Siegmund",
+    "vote secret",
+    "extrême droite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7913459874dd9266522e9062bf2bca29",
+   "titre": "Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-08T16:19",
+   "recap": "Marine Le Pen, candidate du RN, a annoncé dans une vidéo sur ses réseaux sociaux qu’elle souhaite interdire les frais bancaires abusifs et rémunérer les comptes courants si elle est élue en 2027. Elle critique l’« avidité » des banques et leur position dominante face à des gouvernements faibles face aux lobbies. Le texte mentionne également la campagne d’Edouard Philippe (Horizons) qui affirme rester fidèle à lui-même et que le choix final des candidats se fera à la fin février. Un sondage Odoxa indique que David Lisnard pourrait battre Marine Le Pen au second tour, mais que le maire de Cannes doit se qualifier pour que cela se réalise. BFMTV a annoncé qu’il ne recevrait plus les membres de LFI sur ses plateaux jusqu’à nouvel ordre après des critiques de Jean‑Luc Mélenchon.",
+   "points_cles": [
+    "Marine Le Pen propose d’interdire les frais bancaires abusifs et de rémunérer les comptes courants.",
+    "Edouard Philippe reste fidèle à son identité et attend la fin février pour la décision finale.",
+    "Un sondage Odoxa place David Lisnard devant Marine Le Pen au second tour.",
+    "BFMTV suspend les invités de LFI après des critiques de Mélenchon.",
+    "Le texte ne précise pas les chiffres exacts des intentions de vote.",
+    ""
+   ],
+   "mots_cles": [
+    "Marine Le Pen",
+    "frais bancaires",
+    "David Lisnard",
+    "BFMTV",
+    "Edouard Philippe"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "17106fc37e3bf2a786b1cb3966ad0983",
+   "titre": "Des maisons gratuites dans le sud de l'Italie",
+   "lien": "https://www.franceinfo.fr/monde/italie/des-maisons-gratuites-dans-le-sud-de-l-italie_8320389.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-08T16:19",
+   "recap": "Une initiative de la région de Calabre, dans le sud de l'Italie, a été lancée sous le nom de programme \"Repeupler la Calabre\". Le projet propose 50 maisons gratuites à de nouveaux habitants, à condition de les occuper pendant 10 ans. L'objectif est de redynamiser des villages en attirant de nouvelles populations. Les logements sont offerts sans loyer, mais les bénéficiaires doivent respecter certaines conditions pour conserver la gratuité. Le texte ne précise pas les détails exacts des conditions ni les critères de sélection des nouveaux habitants. La mesure vise à contrer le déclin démographique de la région.",
+   "points_cles": [
+    "Programme \"Repeupler la Calabre\" offre 50 maisons gratuites",
+    "Conditions de 10 ans d'occupation imposées",
+    "Objectif de redynamiser les villages du sud",
+    "Pas de précisions sur critères de sélection",
+    "Pas de détails sur conditions spécifiques"
+   ],
+   "mots_cles": [
+    "Calabre",
+    "logements gratuits",
+    "redynamisation",
+    "villages",
+    "10 ans"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7d77d18ac6e8f3e525442e2dd7ae90aa",
+   "titre": "Le PS et LFI vont chacun déposer une motion de censure après le déclenchement du 49.3 sur le budget de la Sécurité sociale",
+   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-08T16:18",
+   "recap": "Le Premier ministre Sébastien Lecornu a déclenché l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale (PLFSS), faisant passer le texte en force. Le PS, dirigé par Mathilde Panot, et La France insoumise, avec les écologistes et les communistes, ont annoncé déposer chacun une motion de censure. Le RN a déclaré qu’il n’avait pas encore décidé de soutenir ou non la motion, évoquant des blocages sur l’abattement fiscal des retraités. Le PLFSS prévoit d’indexer à 100 % toutes les pensions et de plafonner l’abattement fiscal à 1 000 €, réduisant le déficit de la Sécurité sociale à 12,7 milliards d’euros en 2027. Les socialistes ont exprimé leur inflexibilité après une rencontre à Matignon, tandis que le gouvernement justifie le recours au 49.3 par la nécessité d’un texte solide dans les temps. La situation reste tendue, avec des négociations en cours et la possibilité d’un vote de censure.",
+   "points_cles": [
+    "49.3 déclenché sur le PLFSS",
+    "PS et LFI déposent motion de censure",
+    "RN hésite à soutenir la motion",
+    "Indexation à 100 % des pensions",
+    "Déficit réduit à 12,7 milliards en 2027"
+   ],
+   "mots_cles": [
+    "49.3",
+    "motion de censure",
+    "PLFSS",
+    "indexation pensions",
+    "déficit Sécurité sociale"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6434eea57e79f35d6ea5eb617a3e8fee",
+   "titre": "Ce que l'on sait de la mort de Valentin, 22 ans, après avoir reçu deux coups de couteau à Nîmes",
+   "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-valentin-22-ans-apres-avoir-recu-deux-coups-de-couteau-a-nimes_8320077.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-08T16:18",
+   "recap": "Valentin, 22 ans, employé municipal à Nîmes, est mort le 5‑6 décembre après avoir reçu deux coups de couteau lors d’une rixe dans le centre-ville. Un jeune homme de 18 ans, alcoolisé, et une jeune femme de 18 ans ont été interpellés, placés en garde à vue puis mis en examen pour meurtre et complicité de meurtre, avec aggravation par consommation de stupéfiants. Les images de la scène montrent le petit‑ami de la femme tenant un couteau au moment des coups. Le maire Vincent Bouget a organisé une minute de silence et appelé à ne pas céder à la haine. Le père de la victime a témoigné sur ICI Gard Lozère, décrivant Valentin comme apprécié et plein de vie. Des personnalités politiques ont réagi, dénonçant la violence et appelant à rétablir l’ordre. La police et la justice sont en cours d’enquête, les suspects sont en détention provisoire.",
+   "points_cles": [
+    "Valentin, 22 ans, employé municipal, mort après deux coups de couteau.",
+    "Un couple de 18 ans mis en examen pour meurtre et complicité de meurtre.",
+    "La scène filmée montre le petit‑ami tenant un couteau.",
+    "Le maire a organisé une minute de silence et appelé à la retenue.",
+    "Des personnalités politiques ont réagi, dénonçant la violence.",
+    "Les suspects sont en détention provisoire, l’enquête est en cours."
+   ],
+   "mots_cles": [
+    "Valentin",
+    "Nîmes",
+    "meurtre",
+    "couteau",
+    "garde à vue",
+    "justice"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3a7f887f9a0cc3e1d76565f7624b90de",
+   "titre": "« L’IA empêchera de prédire les métiers de demain, et c’est une bonne nouvelle »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/08/l-ia-empechera-de-predire-les-metiers-de-demain-et-c-est-une-bonne-nouvelle_6819516_3232.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-08T16:17",
+   "recap": "L’universitaire Hugo Gaillard, dans une tribune au « Monde », affirme que l’IA rend impossible de prédire les métiers de demain, ce qui, selon lui, est une bonne nouvelle. Il critique la logique de financement des universités basée sur l’insertion professionnelle à court terme, qu’il associe au macronisme, et appelle à abandonner cette approche.",
+   "points_cles": [
+    "L’IA rend imprévisible les métiers futurs",
+    "Financement universitaire basé sur insertion à court terme est obsolète",
+    "Gaillard critique le macronisme",
+    "Il propose de se défaire de cette logique"
+   ],
+   "mots_cles": [
+    "IA",
+    "métiers de demain",
+    "financement universitaire",
+    "macronisme",
+    "insertion professionnelle"
+   ],
+   "nature": "analyse"
+  },
+  {
+   "id": "8d74070e81e7773fd0bba15dcee2229b",
+   "titre": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-08T16:17",
+   "recap": "La clinique Bizet, située dans le XVIᵉ arrondissement de Paris et faisant partie du groupe Hexagone Santé, a subi une cyberattaque qui a rendu inaccessibles ses logiciels et serveurs, paralysant ainsi l’établissement. L’incident a affecté la capacité de la clinique à traiter ses dizaines de patients quotidiens.",
+   "points_cles": [
+    "Cyberattaque paralysée la clinique Bizet",
+    "Logiciels et serveurs rendus inaccessibles",
+    "Clinique privée du groupe Hexagone Santé",
+    "Située dans le XVIᵉ arrondissement de Paris",
+    "Impact sur la prise en charge quotidienne des patients"
+   ],
+   "mots_cles": [
+    "clinique Bizet",
+    "cyberattaque",
+    "Hexagone Santé",
+    "Paris XVIᵉ",
+    "serveurs"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4804234934ea551cd4069b500372d5c4",
+   "titre": "« La xénotransplantation pour pallier la pénurie de greffons est un enjeu de santé publique et de souveraineté scientifique »",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/08/la-xenotransplantation-pour-pallier-la-penurie-de-greffons-est-un-enjeu-de-sante-publique-et-de-souverainete-scientifique_6819468_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-08T16:16",
+   "recap": "Le Comité consultatif national d’éthique a publié son avis sur la xénotransplantation dans le cadre de la révision de la loi de bioéthique. Quatre membres de l’Académie de médecine ont rédigé une tribune au « Monde » soulignant que la France et l’Europe doivent agir rapidement pour adopter cette technologie, qui pourrait répondre à la pénurie de greffons et sauver des milliers de malades.",
+   "points_cles": [
+    "Avis du Comité consultatif national d’éthique publié",
+    "Xénotransplantation comme solution à la pénurie de greffons",
+    "Académie de médecine appelle à une action rapide en France et en Europe",
+    "Technologie porteuse d’espoir pour des milliers de malades"
+   ],
+   "mots_cles": [
+    "xénotransplantation",
+    "pénurie de greffons",
+    "bioéthique",
+    "souveraineté scientifique",
+    "maladies",
+    "France"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7fe771666abe2562f2500f550320e42e",
+   "titre": "La NASA dévoile les premières images impressionnantes du télescope spatial Roman",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/08/la-nasa-devoile-les-premieres-images-impressionnantes-du-telescope-spatial-roman_6819465_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-08T16:16",
+   "recap": "La NASA a publié sept images du télescope spatial Roman lors de la réunion annuelle de l’Union américaine de géophysique. Ces images illustrent le potentiel unique du télescope.",
+   "points_cles": [
+    "Sept images publiées",
+    "Réunion annuelle de l’Union américaine de géophysique",
+    "Télescope spatial Roman",
+    "Potentiel unique du télescope"
+   ],
+   "mots_cles": [
+    "NASA",
+    "Roman",
+    "télescope spatial",
+    "Union américaine de géophysique",
+    "images"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bd346c179096fe4611e895e9f330bd0f",
+   "titre": "Le lobby du transport aérien alerte sur la « grande compression des marges » en cours dans le secteur",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-08T16:15",
+   "recap": "L’Association internationale du transport aérien (IATA) avertit que les bénéfices mondiaux des compagnies aériennes devraient diminuer de 36 % en 2027, atteignant un niveau historiquement bas, malgré une augmentation du trafic passagers et du chiffre d’affaires. La principale cause identifiée est le choc énergétique, qui exerce une pression importante sur les coûts d’exploitation.",
+   "points_cles": [
+    "Bénéfices mondiaux en baisse de 36 % en 2027",
+    "Trafic passagers et chiffre d’affaires en hausse",
+    "Choc énergétique comme facteur principal",
+    "IATA alerte sur compression des marges"
+   ],
+   "mots_cles": [
+    "IATA",
+    "bénéfices",
+    "choc énergétique",
+    "marge",
+    "compagnies aériennes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1d43fe246a32c58ab96077e8b6428e30",
+   "titre": "Face à l’Algérie, Marine Le Pen modère son ton et appelle à la « normalisation »",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-08T16:15",
+   "recap": "Marine Le Pen, candidate du Rassemblement national à la présidentielle, modère son ton face à l’Algérie et appelle à la normalisation des relations avec Alger. Elle souhaite rétablir le contact avec les autorités algériennes tout en réaffirmant la priorité du dossier migratoire et son orientation pro-Maroc.",
+   "points_cles": [
+    "Marine Le Pen modère son ton face à l’Algérie",
+    "Appel à la normalisation des relations avec Alger",
+    "Priorité du dossier migratoire",
+    "Orientation pro-Maroc"
+   ],
+   "mots_cles": [
+    "Marine Le Pen",
+    "Rassemblement national",
+    "Algérie",
+    "migration",
+    "Maroc"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "85fbac99b3535c0c1f15f8da6308155f",
+   "titre": "Liban : face aux protestations du Hezbollah, le président Joseph Aoun déclare « irrévocable » le renvoi de l’affaire des explosifs devant une juridiction d’exception",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/08/liban-face-aux-protestations-du-hezbollah-le-president-joseph-aoun-declare-irrevocable-le-renvoi-de-l-affaire-des-explosifs-devant-une-juridiction-d-exception_6819509_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-08T16:15",
+   "recap": "Le président libanais Joseph Aoun a déclaré l’« irrévocable » renvoi de l’affaire des explosifs devant une juridiction d’exception, après que le Hezbollah a protesté contre la décision de porter les personnes arrêtées suite à la saisie d’une demi‑tonne d’explosifs devant le Conseil de justice. Les partisans du groupe pro‑iranien protestent depuis une semaine contre cette décision. L’affaire concerne la saisie d’explosifs appartenant au Hezbollah en octobre, et les personnes arrêtées sont désormais soumises à une juridiction d’exception selon la déclaration du président.",
+   "points_cles": [
+    "Président Aoun déclare l’irrévocable renvoi de l’affaire",
+    "Hezbollah proteste contre la décision",
+    "Saisie d’une demi‑tonne d’explosifs en octobre",
+    "Personnes arrêtées soumises à une juridiction d’exception",
+    "Partisans du Hezbollah protestent depuis une semaine"
+   ],
+   "mots_cles": [
+    "Liban",
+    "Hezbollah",
+    "explosifs",
+    "juridiction d’exception",
+    "protestations"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a035c28129d713a3bbaf63370c26f17e",
+   "titre": "Prévention des risques chimiques : la CGT s’oppose à la réforme du ministère du travail",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/08/prevention-des-risques-chimiques-la-cgt-s-oppose-a-la-reforme-du-ministere-du-travail_6819515_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-08T16:14",
+   "recap": "Un projet de décret, présenté par le ministère du travail, vise à assouplir les modalités de contrôle des entreprises afin d’améliorer l’application de la réglementation sur l’exposition des salariés aux substances dangereuses. Le syndicat CGT s’y oppose, affirmant que ces mesures constituent un recul de la prévention et de la protection des travailleurs. Le texte a été consulté par Le Monde.",
+   "points_cles": [
+    "Projet de décret pour assouplir les contrôles",
+    "Objectif d’améliorer l’application de la réglementation",
+    "CGT dénonce un recul de la prévention",
+    "Réforme contestée par le syndicat"
+   ],
+   "mots_cles": [
+    "décret",
+    "contrôle",
+    "exposition",
+    "substances dangereuses",
+    "CGT",
+    "prévention"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a2dac3854c9433ce888f92fc7fb5e043",
+   "titre": "La grève des marins remorqueurs français en défense du pavillon français suspendue",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/08/la-greve-des-marins-remorqueurs-francais-en-defense-du-pavillon-francais-suspendue_6819503_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-08T16:14",
+   "recap": "Les marins remorqueurs français ont organisé une grève pour protester contre la procédure d’infraction de la Commission européenne qui exige que la France, l’Italie et l’Espagne cessent d’imposer le pavillon national aux navires de remorquage. Cette action vise à défendre le pavillon français suspendue. La grève met en lumière les contestations des marins face à la décision européenne.",
+   "points_cles": [
+    "Grève des marins remorqueurs français",
+    "Procédure d’infraction de la Commission européenne",
+    "Exigence de mettre fin à l’obligation de pavillon national",
+    "France, Italie et Espagne concernés",
+    "Défense du pavillon français suspendue"
+   ],
+   "mots_cles": [
+    "grève",
+    "marins remorqueurs",
+    "Commission européenne",
+    "pavillon national",
+    "France"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5f1d2f02d4f1ce8e7501c2bb1d42e78c",
+   "titre": "EN DIRECT, budget de la Sécurité sociale : Sébastien Lecornu engage la responsabilité de son gouvernement sur la première partie du texte au moyen d’un premier 49.3",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-avant-un-probable-49-3-le-gouvernement-suspendu-au-soutien-du-rn-pour-eviter-la-censure_6819389_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-08T16:13",
+   "recap": "Le ministre de la Sécurité sociale, Sébastien Lecornu, a présenté un texte de budget dont la première partie a été adoptée par un vote de 49,3% en faveur, engageant ainsi la responsabilité de son gouvernement. Les socialistes ont réagi en annonçant le dépôt d’une motion de censure. La cheffe des députés de la Ligue des forces indépendantes, Mathilde Panot, a déjà indiqué que son groupe envisagerait de déposer une motion de censure à chaque 49,3%.",
+   "points_cles": [
+    "Lecornu présente un budget de la Sécurité sociale",
+    "Première partie adoptée à 49,3%",
+    "Socialistes annoncent une motion de censure",
+    "Panot prévoit une motion à chaque 49,3%"
+   ],
+   "mots_cles": [
+    "Sébastien Lecornu",
+    "budget Sécurité sociale",
+    "motion de censure",
+    "49,3%",
+    "Mathilde Panot",
+    "LFI"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0a539f274e8ce877dcb1519423b77554",
+   "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-08T16:13",
+   "recap": "Le président Emmanuel Macron a ordonné à EDF de démarrer la construction de huit nouveaux réacteurs EPR2, en plus des six déjà prévus. Les sites sélectionnés sont Chinon (Indre‑et‑Loire), Nogent‑sur‑Seine (Aube), Le Blayais (Gironde) et Creys‑Malville (Isère). Cette décision vise à accélérer la relance du secteur nucléaire français.",
+   "points_cles": [
+    "Macron ordonne 8 nouveaux EPR2",
+    "6 réacteurs déjà prévus",
+    "4 sites retenus : Chinon, Nogent‑sur‑Seine, Le Blayais, Creys‑Malville",
+    "Objectif : relancer le nucléaire français"
+   ],
+   "mots_cles": [
+    "EPR2",
+    "EDF",
+    "Macron",
+    "Nucléaire",
+    "Chinon",
+    "Creys‑Malville"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9357bd51d64451be3634beb57144143d",
+   "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-08T16:13",
+   "recap": "Au deuxième tour de vote à Saxe-Anhalt, Ulrich Siegmund, candidat du parti d’extrême droite AfD, a été élu à la tête du Land après avoir obtenu 44 votes, suivant une première tentative infructueuse au premier tour. Cette victoire représente la première fois qu’un candidat de l’AfD occupe une telle fonction en Allemagne depuis 1945.",
+   "points_cles": [
+    "Ulrich Siegmund élu à la tête du Land de Saxe-Anhalt",
+    "Candidat de l’AfD, parti d’extrême droite",
+    "Victoire obtenue au second tour avec 44 votes",
+    "Première occurrence depuis 1945 en Allemagne"
+   ],
+   "mots_cles": [
+    "Saxe-Anhalt",
+    "Ulrich Siegmund",
+    "AfD",
+    "vote",
+    "second tour"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "cef926140c8bd06b71dbce50f97464b6",
    "titre": "Essai Volvo XC90 : une batterie deux fois plus grosse pour passer les 10 ans de carrière",
@@ -4041,283 +4695,6 @@
     "salariés du privé",
     "participation",
     "baisse"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d5135f1cc1d281c0479aaa3fdd4cfd2f",
-   "titre": "Faut-il acheter la Renault 4 électrique la moins chère ? Notre essai sur 2 000 km",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/354329-faut-il-acheter-la-renault-4-electrique-la-moins-chere-notre-essai-sur-2-000-km/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-30T16:44",
-   "recap": "La Renault 4 E‑Tech électrique, version EV40 Évolution, 120 ch, 40 kWh, 29 990 € (prime possible jusqu’à 7 070 €), a été testée sur près de 2 000 km en Alsace et à Paris. Le design, inspiré de la 4L, est apprécié, tout comme le coffre de 420 L et l’habitacle lumineux. La consommation moyenne se situe entre 15,2 et 18 kWh/100 km, avec une autonomie WLTP annoncée de 308 km mais réelle de 240‑250 km à 10 °C. La recharge rapide atteint 80 % en 30 min, mais la batterie se décharge rapidement sur autoroute, rendant l’autonomie moins fiable que la MG4 Urban. Le prix est attractif pour une petite famille, mais les performances de batterie et la gestion de la charge restent des points faibles.",
-   "points_cles": [
-    "Design inspiré de la 4L, coffre de 420 L",
-    "Consommation moyenne 15‑18 kWh/100 km, autonomie réelle 240‑250 km",
-    "Recharge rapide 80 % en 30 min",
-    "Prix de 29 990 € (prime possible)",
-    "Performances de batterie moins fiables que la MG4 Urban"
-   ],
-   "mots_cles": [
-    "Renault 4 E‑Tech",
-    "Batterie 40 kWh",
-    "Consommation",
-    "Recharge rapide",
-    "Coffre 420 L"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "aa6731cc621566fc22df248381543525",
-   "titre": "Dans le Tarn, ce tracteur électrique débarque à une borne de recharge rapide ! À quelle puissance charge-t-il ?",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/utilitaires/354143-dans-le-tarn-ce-tracteur-electrique-debarque-a-une-borne-de-recharge-rapide-a-quelle-puissance-charge-t-il/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-30T16:44",
-   "recap": "Un tracteur agricole Fendt e100 Vario a été photographié en train de se recharger à une borne publique du réseau Le Plein Tarnais dans le Tarn. Le véhicule possède une batterie de 100 kWh, comparable à celle de certains SUV électriques. Selon l’auteur de la photo, le tracteur a mis 58 minutes pour passer de 37 % à 100 % de charge, avec une puissance maximale théorique de 80 kW et un pic de 79 kW mesuré sur place. Fendt indique que 20 % à 80 % de charge peut être réalisé en 45 minutes, et que le tracteur peut également se brancher sur une borne AC jusqu’à 22 kW via une prise CCS. La scène soulève la question de l’adaptabilité des bornes publiques aux besoins agricoles, notamment en termes d’espace de stationnement et de durée de charge. Le constructeur annonce une autonomie pouvant atteindre cinq heures, mais celle-ci varie selon les tâches.",
-   "points_cles": [
-    "Tracteur Fendt e100 Vario rechargé à une borne publique",
-    "Batterie de 100 kWh, puissance de charge jusqu’à 80 kW",
-    "Charge de 20 % à 80 % en 45 minutes",
-    "Infrastructures publiques compatibles via CCS",
-    "Défis logistiques pour les tracteurs sur les bornes"
-   ],
-   "mots_cles": [
-    "Fendt e100 Vario",
-    "batterie 100 kWh",
-    "recharge rapide",
-    "Le Plein Tarnais",
-    "CCS"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "8b12aaf24b39af1dda5df196210036c3",
-   "titre": "Le BYD Whale n'est pas encore le monospace électrique dont les Européens rêvent",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354238-le-byd-whale-nest-pas-encore-le-monospace-electrique-dont-les-europeens-revent/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-11-30T16:44",
-   "recap": "Le BYD Whale est le troisième monospace électrique de BYD, présenté au salon de Guangzhou. Il mesure 5,27 m de long, 2 m de large et 1,92 m de haut, et est conçu principalement pour le marché chinois. Sa batterie offre 900 km d’autonomie (CLTC) ou environ 750 km (WLTP) et peut être rechargée de 10 % à 97 % en 9 minutes grâce à la technologie Flash Charge. Une version hybride rechargeable est également disponible, avec 400 km d’autonomie électrique. Le véhicule est plus grand et plus lourd que les modèles européens, ce qui limite son attractivité en Europe.",
-   "points_cles": [
-    "Monospace électrique de BYD présenté à Guangzhou",
-    "Dimensions 5,27 m × 2 m × 1,92 m, poids >2,5 t",
-    "Autonomie 900 km (CLTC) / 750 km (WLTP) et recharge Flash Charge 10–97 % en 9 min",
-    "Version hybride rechargeable avec 400 km d’autonomie électrique",
-    "Conçu principalement pour le marché chinois, moins adapté aux routes européennes"
-   ],
-   "mots_cles": [
-    "BYD Whale",
-    "monospace électrique",
-    "Flash Charge",
-    "autonomie 900 km",
-    "hybride rechargeable"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "463a7f54485e2e1431ba12fe4c9b82ef",
-   "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
-   "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-30T16:43",
-   "recap": "Dario Amodei, dirigeant d’Anthropic, publie un plaidoyer appelant à encadrer légalement le développement des IA les plus puissantes. Il expose cinq principes : évaluation obligatoire des risques, tests publics, évaluateurs internes, délai de 60‑90 jours avant d’utiliser un nouveau modèle pour améliorer ses successeurs, et seuils de capacités au-delà desquels un modèle serait bloqué. Le texte souligne que l’autorégulation ne suffit pas, car une seule entreprise défectueuse pourrait mettre le public en danger. Amodei propose également des lois américaines (MATCH Act, AI OVERWATCH Act, Chip Security Act) pour renforcer les contrôles, notamment sur l’export de puces vers la Chine. Le document reste vague sur les agences, le financement et la définition des seuils de capacité, et il reste à voir quels acteurs de l’IA soutiendront ces mesures.",
-   "points_cles": [
-    "Amodei appelle à une législation stricte pour réguler les IA puissantes",
-    "Cinq principes clés : risques, tests, évaluateurs, délai d’amélioration, seuils de capacité",
-    "L’autorégulation est jugée insuffisante, un seul échec peut être catastrophique",
-    "Les propositions incluent des lois américaines ciblant l’export de puces",
-    "Les détails pratiques (agences, financement, seuils) restent flous"
-   ],
-   "mots_cles": [
-    "Dario Amodei",
-    "Anthropic",
-    "IA puissantes",
-    "législation",
-    "seuils de capacité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0e46750398157a9a69595e781ff17366",
-   "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
-   "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-11-30T16:43",
-   "recap": "Le LG G6 55\" OLED evo 2026 est proposé à 1 299 € sur Darty, soit une baisse de 489 € (≈27 %) par rapport à son prix de référence de 1 788 €. Le téléviseur, doté d’une dalle 4K UHD, d’une fréquence native de 120 Hz, de quatre ports HDMI 2.1, et du processeur α11 AI 4K Gen3, offre un contraste élevé, une luminosité améliorée grâce au Brightness Booster Ultra, et un traitement antireflet Premium. Il supporte Dolby Vision, HDR10, HLG, Dolby Atmos, AMD FreeSync, Nvidia G‑Sync, ALLM, et est compatible avec WebOS 26, Wi‑Fi 6E, Bluetooth 5.3, AirPlay et Google Cast. La promotion intervient juste avant les fêtes, période où les consommateurs cherchent à profiter de nouveaux écrans pour le cinéma et les jeux vidéo. Le texte suggère que cette remise constitue une bonne affaire pour les acheteurs potentiels.",
-   "points_cles": [
-    "LG G6 55\" OLED evo 2026 à 1 299 € (27 % de remise)",
-    "Dalle 4K UHD 120 Hz, HDMI 2.1, processeur α11 AI",
-    "Compatibilité Dolby Vision, HDR10, Dolby Atmos, FreeSync, G‑Sync",
-    "Promotion alignée avec les fêtes et le Cyber Monday",
-    "Bonne valeur pour cinéma et jeux vidéo"
-   ],
-   "mots_cles": [
-    "LG G6",
-    "OLED evo",
-    "Black Friday",
-    "Cyber Monday",
-    "HDMI 2.1",
-    "Dolby Vision"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "45fc13db6e3c71384938e5746aa9f750",
-   "titre": "DIRECT - Procès du financement libyen: Nicolas Sarkozy condamné à 5 ans de prison ferme",
-   "lien": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-30T16:42",
-   "recap": "Le tribunal d'appel a confirmé la condamnation de Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs, sans mandat de dépôt immédiat, ainsi qu’une amende de 100 000 € et une inéligibilité de cinq ans. Claude Guéant, également condamné à cinq ans de prison ferme, a vu son appartement confisqué et a reçu une interdiction de vote. Alexandre Djouhri, intermédiaire, a été condamné à cinq ans d’emprisonnement (deux ans ferme) et à 3 millions € d’amende, avec interdiction de gérer une entreprise. Les condamnés doivent verser 7 000 € à chaque famille de victimes de l’attentat du DC‑10, 24 000 € à chaque association de partie civile, et 5 millions € à l’État libyen. Les avocats de Sarkozy et Guéant ont annoncé un pourvoi en cassation, et la peine de prison est suspendue jusqu’à l’examen du recours, à l’exception de la privation de droits civiques. La cour a souligné que le comportement de Sarkozy a «fragilisé triplement les institutions françaises».",
-   "points_cles": [
-    "Sarkozy condamné à 5 ans de prison ferme, amende 100 000 € et inéligibilité 5 ans.",
-    "Guéant condamné à 5 ans de prison ferme, confiscation d’appartement et inéligibilité 5 ans.",
-    "Djouhri condamné à 5 ans d’emprisonnement (2 ans ferme), 3 millions € d’amende et interdiction de gérer entreprise 15 ans.",
-    "Condamnés doivent verser 7 000 € aux familles victimes, 24 000 € aux associations, 5 millions € à l’État libyen.",
-    "Pourvoi en cassation annoncé par les avocats de Sarkozy et Guéant.",
-    ""
-   ],
-   "mots_cles": [
-    "Sarkozy",
-    "Guéant",
-    "Djouhri",
-    "prison ferme",
-    "partie civile"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7f8e71d27720bd704128beccabf0b36d",
-   "titre": "Espagne: après sa percée aux législatives, Vox pose les conditions de son appui à la droite",
-   "lien": "https://www.rfi.fr/fr/europe/20261130-espagne-apr%C3%A8s-sa-perc%C3%A9e-aux-l%C3%A9gislatives-vox-pose-les-conditions-de-son-appui-%C3%A0-la-droite",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-30T16:42",
-   "recap": "Après les élections législatives espagnoles, le Parti populaire (PP) a remporté 134 sièges et Vox 52, faisant de Vox le partenaire indispensable pour une majorité absolue. Le leader de Vox, Santiago Abascal, a fixé deux conditions majeures pour soutenir le PP : la préférence nationale et la remigration des immigrés. Il exige également la dérégulation économique, des baisses fiscales, l'exclusion des sans-papiers du système de santé et la taxation des transferts d'argent à l'étranger. Le PP, dirigé par Alberto Núñez Feijóo, n’a pas encore entamé de négociations mais reste ouvert à toute formule d’alliance, tout en restant prudent face aux exigences d’extrême droite. Certaines de ces propositions ont déjà été intégrées dans des accords régionaux entre le PP et Vox.",
-   "points_cles": [
-    "PP gagne 134 sièges, Vox 52",
-    "Vox exige préférence nationale et remigration",
-    "PP reste ouvert mais prudent",
-    "Accords régionaux intègrent déjà la priorité nationale",
-    "Vox veut dérégulation et baisses fiscales"
-   ],
-   "mots_cles": [
-    "Vox",
-    "Parti populaire",
-    "préférence nationale",
-    "remigration",
-    "coalition"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "afcb9c12a445befbea096f9cc952f3d5",
-   "titre": "France: l'eurodéputée Rima Hassan condamnée à six de mois de prison avec sursis pour apologie du terrorisme",
-   "lien": "https://www.rfi.fr/fr/france/20261130-france-l-eurod%C3%A9put%C3%A9e-rima-hassan-condamn%C3%A9e-%C3%A0-six-de-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-11-30T16:42",
-   "recap": "L'eurodéputée LFI franco‑palestinienne Rima Hassan a été condamnée le 30 novembre à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme. La décision fait suite à un tweet publié en mars, citant un survivant d’un attentat meurtrier de 1972 à l’aéroport de Tel‑Aviv, et valorisant un « tueur ». Le tribunal correctionnel de Paris a jugé que la publication banalisait l’attentat et valorisait le meurtrier. Le parquet avait demandé dix mois de prison avec sursis et deux ans d’inéligibilité. Hassan, âgée de 34 ans, a déclaré qu’elle était la « élue la plus poursuivie de la Ve République » et a dénoncé une tentative d’intimidation politique. Son avocat a souligné que la justice ne devait pas devenir un instrument d’intimidation.",
-   "points_cles": [
-    "Condamnation à six mois de prison avec sursis pour apologie du terrorisme",
-    "Tweet citant survivant d’un attentat de 1972 à Tel‑Aviv",
-    "Parquet avait demandé dix mois et deux ans d’inéligibilité",
-    "Hassan déclare être victime d’une intimidation politique",
-    "Avocat affirme que la justice ne doit pas être instrument d’intimidation"
-   ],
-   "mots_cles": [
-    "Rima Hassan",
-    "apologie du terrorisme",
-    "prison avec sursis",
-    "intimidation politique",
-    "LFI"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5b22a490933f6b897527604efabc529e",
-   "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
-   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-30T16:41",
-   "recap": "Le mardi 1er décembre, les syndicats de la fonction publique et du privé appellent à une journée de grève pour réclamer de meilleurs salaires. La CGT et la CFDT mobilisent environ 150 villes, dont Paris où le parcours reliera la place d'Italie à la place de la République. Les revendications portent sur une hausse du point d'indice, un plan pluriannuel de revalorisation et une augmentation de 10 % des salaires. Les étudiants et les enseignants se joignent à la mobilisation, avec des perturbations attendues dans les cantines et services périscolaires. Les transports publics (SNCF, RATP) déclarent ne pas être impactés. La grève suit l'annonce d'une hausse du SMIC de 1,6 % le 1er décembre, mais les agents publics ne bénéficient pas de cette augmentation.",
-   "points_cles": [
-    "Mobilisation de 150 villes, y compris Paris",
-    "Revendication d'une hausse du point d'indice et de 10 % de salaires",
-    "Participation d'étudiants et d'enseignants",
-    "Perturbations attendues dans cantines",
-    "Transports publics déclarés non impactés"
-   ],
-   "mots_cles": [
-    "grève",
-    "point d'indice",
-    "salaires",
-    "étudiants",
-    "cantines"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c39b1d9fc79bf67be02ca7f582f813ae",
-   "titre": "La broderie d’or : un savoir-faire précieux",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-broderie-d-or-un-savoir-faire-precieux-rochefort_8307099.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-30T16:41",
-   "recap": "La broderie d’or est un métier d’art millénaire présent sur les vêtements royaux, les ornements religieux et les uniformes militaires, notamment ceux de la Marine royale sous Louis XIV. À Rochefort-sur-Mer, l’atelier Le Bégonia d’Or, dirigé par Sylvie Deschamps, perpétue cette tradition depuis 32 ans. Deschamps utilise un fil en coton glacé et des aiguilles fines pour poser l’or point par point, en employant des fils métalliques fabriqués en France, allant du plaqué or aux métaux purs (12 carats, 24 carats, voire or massif). Elle forme également des stagiaires, comme Thierry Tarrade, qui enseigne l’usage du fil plaqué or. Récemment, l’atelier a restauré un drapeau militaire abîmé, ainsi qu’une broderie d’argent sur un tombeau à la Maison Pierre Loti, démontrant la valeur historique et la précision de ce savoir‑faire. Le travail de Deschamps conserve un lien direct avec l’histoire militaire et culturelle de Rochefort, où la broderie d’or a longtemps été pratiquée par les militaires.",
-   "points_cles": [
-    "Métier d’art millénaire présent sur vêtements royaux et uniformes militaires",
-    "Sylvie Deschamps perpétue la tradition à Rochefort depuis 32 ans",
-    "Utilisation de fil en coton glacé et fils métalliques français, allant du plaqué or à l’or massif",
-    "Restauration d’un drapeau militaire et d’une broderie d’argent à la Maison Pierre Loti",
-    "Formation de stagiaires par Thierry Tarrade au Bégonia d’Or"
-   ],
-   "mots_cles": [
-    "broderie d’or",
-    "Rochefort",
-    "atelier Le Bégonia d’Or",
-    "Sylvie Deschamps",
-    "restauration"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2f49901dddde6a00fe5b3d1e32960fdd",
-   "titre": "Les pompes à chaleur plébiscitées par les Français",
-   "lien": "https://www.franceinfo.fr/economie/les-pompes-a-chaleur-plebiscitees-par-les-francais_8307129.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-11-30T16:41",
-   "recap": "Un sondage révèle que plus de 8 Français sur 10 considèrent la pompe à chaleur comme un chauffage d'avenir et souhaitent abandonner le gaz, le voyant comme moins coûteux et moins polluant, surtout face à la hausse continue des prix du gaz. Le texte mentionne également des vidéos et audios sur l'essor de la pompe à chaleur, les sanctions possibles pour les pays à fortes émissions de gaz à effet de serre, les propositions de scientifiques pour une alimentation saine et durable, ainsi que la réorganisation de la production de brut par les pays exportateurs de pétrole. L'article souligne que les Français sont de plus en plus favorables aux pompes à chaleur, mais ne fournit pas de données précises sur les chiffres ou les acteurs impliqués.",
-   "points_cles": [
-    "Sondage : 80% des Français favorisent la pompe à chaleur",
-    "Perception : moins coûteuse et moins polluante que le gaz",
-    "Contexte : hausse des prix du gaz",
-    "Réactions : vidéos et audios sur le sujet",
-    "Absence de données chiffrées précises"
-   ],
-   "mots_cles": [
-    "pompe à chaleur",
-    "gaz",
-    "sous‑système de chauffage",
-    "prix du gaz",
-    "soutien public"
    ],
    "nature": "fait"
   }
