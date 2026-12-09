@@ -1,6 +1,699 @@
 {
- "maj": "2026-12-08T16:23",
+ "maj": "2026-12-09T18:52",
  "articles": [
+  {
+   "id": "8b50a1c08b90fb9a951be98b1a5ac747",
+   "titre": "Comment assurer un véhicule de collection ?",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/equipements-et-services/356112-comment-assurer-un-vehicule-de-collection/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-09T18:52",
+   "recap": "Un véhicule de collection (≥30 ans, hors production, non modifié) doit être assuré au minimum en responsabilité civile, même s’il est rarement utilisé ou stocké. Deux types de contrats existent : un contrat auto classique, adapté aux usages réguliers, et un contrat dédié aux véhicules anciens, généralement limité aux sorties de loisir et offrant une cotisation plus basse. La carte grise « véhicule de collection » (rubrique Z) n’est pas obligatoire mais facilite le contrôle technique quinquennal. L’assurance obligatoire découle de l’article L211‑1 du Code des assurances, avec une amende de 3 750 € en cas de défaut. Les contrats dédiés imposent souvent un âge minimum du conducteur (21 ans), l’absence d’accident responsable récent, un usage non quotidien, un kilométrage limité, et un stationnement sécurisé. Les garanties complémentaires (vol, incendie, bris de glace, dommages tous accidents, assistance) sont choisies selon la valeur du véhicule, sa rareté et son usage, avec possibilité de fixer une valeur agréée à la souscription et de la réviser en cas de restauration ou de changement d’usage.",
+   "points_cles": [
+    "Assurance responsabilité civile obligatoire pour tout véhicule en état de rouler, même collection.",
+    "Deux options d’assurance : contrat classique ou dédié aux véhicules anciens, ce dernier limité aux usages de loisir.",
+    "La carte grise « collection » (rubrique Z) n’est pas obligatoire mais entraîne un contrôle technique tous les 5 ans.",
+    "Les contrats dédiés imposent âge minimum, absence d’accident récent, usage non quotidien, kilométrage et stationnement contrôlés.",
+    "Les garanties complémentaires (vol, incendie, bris de glace, tous accidents, assistance) sont ajustées à la valeur et à la rareté du véhicule."
+   ],
+   "mots_cles": [
+    "véhicule de collection",
+    "responsabilité civile",
+    "contrat dédié",
+    "rubrique Z",
+    "valeur agréée"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "17d3d2db5b341d2bfeb2de3ffca71792",
+   "titre": "Essai borne de recharge Circutor eHome 5s : matériel solide, logiciel fébrile",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-bornes-et-solutions-de-recharge/355572-essai-borne-de-recharge-circutor-ehome-5s-materiel-solide-logiciel-febrile/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-09T18:52",
+   "recap": "La Circutor eHome 5s, borne de recharge monophasée 7,4 kW vendue autour de 700 €, est fabriquée en Espagne avec des composants majoritairement chinois. Elle se distingue par une bonne robustesse matérielle (détecteur de fuite DC, plage de température -30 °C à +50 °C, boîtier ABS‑PC, IP55) et un ensemble complet d’accessoires (câble Type 2, support mural, cartes RFID, tore de mesure, RS485). L’application smartphone, pourtant indispensable pour le contrôle d’accès et la gestion de la charge, est jugée peu aboutie et parfois handicapante. La borne offre de multiples interfaces (Wi‑Fi, Ethernet, RS485, OCPP 1.6J) et des fonctions avancées comme le délestage dynamique et l’optimisation solaire. L’installation nécessite un professionnel qualifié IRVE, un interrupteur différentiel de type F et un disjoncteur de 40 A dédié. Malgré un prix moyen du marché, la eHome 5s se positionne comme une option solide mais freinée par son logiciel.",
+   "points_cles": [
+    "Matériel robuste et conforme aux normes européennes.",
+    "Application smartphone jugée peu fiable et limitante.",
+    "Prix d’environ 700 € avec de nombreux accessoires fournis.",
+    "Fonctions avancées de délestage et communication (Modbus, OCPP).",
+    "Installation réservée à un professionnel IRVE avec protection adéquate."
+   ],
+   "mots_cles": [
+    "Circutor eHome 5s",
+    "borne de recharge",
+    "7,4 kW",
+    "application smartphone",
+    "délestage dynamique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ec91dbc8b21b9e5d9c42141d820e5475",
+   "titre": "Davantage d'autonomie et des prix plus bas : l'Europe croit au potentiel de cette version améliorée de la batterie LFP",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/batterie/356075-davantage-dautonomie-et-des-prix-plus-bas-leurope-croit-au-potentiel-de-cette-version-amelioree-de-la-batterie-lfp/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-09T18:52",
+   "recap": "L'Union européenne investit près de 8 M€ dans le projet SUCCESSOR, lancé le 7 décembre 2026 par l'Austrian Institute of Technology, pour développer des batteries lithium‑manganèse‑fer‑phosphate (LMFP) améliorées. Le consortium réunit 14 partenaires de recherche et d'industrie, dont le centre de recherche de Fiat. L'ajout de manganèse vise à porter la densité énergétique à 220 Wh/kg (550 Wh/l) et à dépasser 4 000 cycles de recharge, tout en conservant la robustesse du LFP. Un objectif tarifaire est fixé à 57 €/kWh au niveau du pack, soit 3 420 € pour une batterie de 60 kWh. Les industriels chinois, comme Gotion, ont déjà présenté des LMFP à 240 Wh/kg, soulignant la concurrence. Le projet doit se terminer en septembre 2030, avant toute commercialisation éventuelle.",
+   "points_cles": [
+    "L'UE finance 8 M€ le projet SUCCESSOR pour des batteries LMFP.",
+    "Le consortium compte 14 acteurs, dont le centre de recherche de Fiat.",
+    "Objectifs : 220 Wh/kg, 4 000 cycles et coût de 57 €/kWh.",
+    "Les chinois ont déjà atteint 240 Wh/kg avec Gotion.",
+    "Le projet se clôturera en septembre 2030."
+   ],
+   "mots_cles": [
+    "batteries",
+    "LMFP",
+    "densité énergétique",
+    "coût",
+    "Union européenne",
+    "SUCCESSOR"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "913b490827f1b280ef3f60fece81e74e",
+   "titre": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
+   "lien": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-09T18:51",
+   "recap": "En 2026, plus de 900 000 prépublications sont prévues, soit 25 % de plus qu’en 2025 et deux fois plus qu’en 2022, représentant plus de 10 % de la production scientifique. Les physiciens utilisent massivement arXiv (65 % publient en prépublication), tandis que les médecins et chercheurs en sciences de la vie en utilisent moins (20 % et <10 %). La pandémie a boosté bioRxiv et medRxiv, mais l’élan s’est recentré sur la physique et l’informatique. Des études comparant prépublications biomédicales à leurs versions publiées montrent que le résultat principal change substantiellement que dans 10 % des cas, la plupart des modifications étant mineures. Cependant, 20 % des prépublications ne sont jamais publiées, et la fiabilité reste contestée, notamment en médecine où les erreurs peuvent avoir des conséquences immédiates. L’IA accélère les soumissions, saturant les plateformes et les relecteurs, poussant arXiv à limiter certains types de manuscrits. Les NIH envisagent de généraliser les prépublications, tandis que les éditeurs restent prudents.",
+   "points_cles": [
+    "Plus de 900 000 prépublications en 2026, 10 % de la production scientifique",
+    "Physiciens utilisent arXiv à 65 %, médecins à <10 %",
+    "Résultats principaux changent substantiellement que dans 10 % des cas",
+    "20 % des prépublications ne sont jamais publiées",
+    "IA augmente le volume, saturant plateformes et relecteurs"
+   ],
+   "mots_cles": [
+    "prépublications",
+    "IA",
+    "peer review",
+    "physique",
+    "médecine"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e903fa018a5627467b069ee20900a591",
+   "titre": "En attendant Avengers: Doomsday, on vous résume Spider-Man No Way Home",
+   "lien": "https://www.numerama.com/pop-culture/2395959-en-attendant-avengers-doomsday-on-vous-resume-spider-man-no-way-home.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-09T18:51",
+   "recap": "Le texte présente un calendrier de l’Avent de Disney+ du 1er au 15 décembre, listant 15 œuvres à revoir avant la sortie d’Avengers: Doomsday le 16 décembre. Parmi ces titres, Spider‑Man: No Way Home est détaillé : après avoir été démasqué par Mystério, Peter Parker (Tom Holland) tente d’effacer son identité avec l’aide de Docteur Strange, mais le sort dérape, ouvrant un multivers qui attire les vilains des films précédents. Peter essaie de les neutraliser, mais le Bouffon Vert le trahit et tue Tante May. Il reçoit alors l’aide de deux autres Spider‑Man (Tobey Maguire et Andrew Garfield) pour guérir les ennemis et refermer la faille, avant de demander à Strange d’effacer son souvenir de tout le monde, le laissant seul dans un appartement.",
+   "points_cles": [
+    "Peter Parker tente d’effacer son identité avec Strange",
+    "Le sort dérape, ouvrant un multivers qui attire les vilains",
+    "Le Bouffon Vert trahit Peter et tue Tante May",
+    "Deux autres Spider‑Man l’aident à guérir les vilains",
+    "Peter se fait effacer de la mémoire collective"
+   ],
+   "mots_cles": [
+    "Spider‑Man: No Way Home",
+    "multivers",
+    "Bouffon Vert",
+    "Docteur Strange",
+    "effacement de mémoire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f4ac1dbbf60f26b4d4890f92ac9ad79d",
+   "titre": "Tesla Holiday Update 2026 : FSD v15, Grok sur les vieilles Model 3 et Model Y et l’écran arrière enfin éteignable",
+   "lien": "https://www.numerama.com/vroom/2396747-tesla-holiday-update-2026-fsd-v15-grok-sur-les-vieilles-model-3-et-model-y-et-lecran-arriere-enfin-eteignable.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-09T18:51",
+   "recap": "Tesla a annoncé le 8 décembre 2026 une mise à jour de Noël qui sera diffusée par OTA. Elle introduit le Full Self‑Driving v15, lancé initialement le 21 novembre, avec des améliorations de sécurité, de perception, de navigation et de nouveaux modes comme le Bike Rack Mode, mais il reste limité à l’Amérique du Nord et n’est pas encore homologué en France. L’assistant IA Grok, déjà présent sur les modèles français depuis février, s’étend aux Model 3 et Model Y équipés d’un processeur Intel, offrant des bots, l’envoi de SMS et d’autres fonctions. D’autres nouveautés incluent la possibilité d’utiliser le smartphone comme manette de jeu, un Santa Mode enrichi, une police XL, la vue caméra arrière sur les Model 3/Y, le nouveau jeu Roadster Stunt Arena, un éditeur de stickers, le réglage des sièges et rétroviseurs depuis l’écran tactile, et la possibilité d’éteindre complètement l’écran arrière. Des ajouts de divertissement comme HBO Max, Disney+, un light show Elf Carnival et le Spotify AI DJ complètent la mise à jour. La disponibilité de certaines fonctions en France dépendra du vote du 15 décembre sur l’homologation du FSD v15.",
+   "points_cles": [
+    "FSD v15 déployé en Amérique du Nord, pas encore disponible en France.",
+    "Grok devient compatible avec les Model 3 et Model Y à processeur Intel.",
+    "Nouvelle vue caméra arrière et police XL introduites sur Model 3/Y.",
+    "L’écran arrière peut désormais être complètement éteint."
+   ],
+   "mots_cles": [
+    "Tesla",
+    "Holiday Update 2026",
+    "FSD v15",
+    "Grok",
+    "Model 3",
+    "Model Y"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0f9cb6b1c8cd393a2fd01553823e3429",
+   "titre": "Ukraine: Rubio accuse Zelensky d'être «ingrat» après ses propos visant l'engagement des États-Unis",
+   "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-ukraine-rubio-accuse-zelensky-d-%C3%AAtre-ingrat-apr%C3%A8s-ses-propos-visant-l-engagement-des-%C3%A9tats-unis",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-09T18:50",
+   "recap": "Le sénateur américain Marco Rubio a qualifié d'« ingrates » les déclarations du président ukrainien Volodymyr Zelensky, qui a critiqué l'engagement des États-Unis après ne pas avoir été invité au sommet du G20 aux États-Unis. Rubio a réagi lors d'une conférence de presse à Washington, se demandant qui était le véritable patron, Trump ou Poutine. Zelensky, dans des interviews à Newsmax et Politico, a exprimé son impatience face au manque de soutien américain, affirmant que la victoire de l'Ukraine signifierait la défaite de la Russie. Il a également demandé à Trump de changer de tactique avec Poutine et a critiqué l'invitation de Poutine au G20 sans lui. Les tensions se sont accrues alors que l'armée russe prépare une offensive hivernale contre l'Ukraine.",
+   "points_cles": [
+    "Rubio qualifie les propos de Zelensky d'« ingrates »",
+    "Zelensky critique le manque de soutien américain",
+    "Il demande à Trump de changer de tactique avec Poutine",
+    "Zelensky se plaint de ne pas être invité au G20"
+   ],
+   "mots_cles": [
+    "Marco Rubio",
+    "Volodymyr Zelensky",
+    "G20",
+    "Trump",
+    "Poutine",
+    "engagement américain"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b0c413e78ea7111d8f1bbf39ca819869",
+   "titre": "Wesam Hamada, la mère de Hind Rajab: «Je ne veux pas qu’une autre mère éprouve la même chose que moi»",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261209-la-m%C3%A8re-de-hind-rajab-r%C3%A9compens%C3%A9e-par-amnesty-je-ne-veux-pas-qu-une-autre-m%C3%A8re-%C3%A9prouve-la-m%C3%AAme-chose-que-moi",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-09T18:50",
+   "recap": "La mère de Hind Rajab, une fillette de 5 ans tuée par l’armée israélienne en 2024 dans la bande de Gaza, a reçu le Prix des « Ambassadeurs de la Conscience » d’Amnesty International à Paris le 7 décembre 2026. Wesam Hamada, qui a quitté Gaza en 2025, a fondé l’ONG Mother of Hind Fund et déclare qu’il n’est pas trop tard pour sauver d’autres enfants. Le prix a également été remis à l’ONG palestinienne Al Haq, à la Rapporteure spéciale de l’ONU Francesca Albanese et au comédien espagnol Javier Bardem pour leur engagement en faveur de Gaza. La cérémonie s’est déroulée dans un lieu secret pour des raisons de sécurité, et les lauréats ont évoqué les sanctions américaines et les restrictions imposées par Israël. Malala Yousafzai, lauréate du Prix Nobel de la Paix 2014, a remis le trophée à Wesam Hamada.",
+   "points_cles": [
+    "Hind Rajab, 5 ans, tuée par l’armée israélienne en 2024",
+    "Wesam Hamada reçoit le Prix des Ambassadeurs de la Conscience 2026",
+    "Al Haq, Francesca Albanese et Javier Bardem sont également lauréats",
+    "Cérémonie tenue à Paris dans un lieu secret pour la sécurité",
+    "Les lauréats évoquent sanctions américaines et restrictions israéliennes"
+   ],
+   "mots_cles": [
+    "Hind Rajab",
+    "Wesam Hamada",
+    "Amnesty International",
+    "Gaza",
+    "Sanctions américaines"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "13e3304062531da29039ff68f198a822",
+   "titre": "Israël: Gadi Eisenkot scelle un accord de dernière minute avec Judaïsme unifié de la Torah",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-gadi-eisenkot-scelle-un-accord-de-derni%C3%A8re-minute-avec-juda%C3%AFsme-unifi%C3%A9-de-la-torah",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-09T18:50",
+   "recap": "Gadi Eisenkot, chef du parti Yashar, a signé à la dernière minute un accord de coalition avec le groupe ultra‑orthodoxe Judaïsme unifié de la Torah (JUT) juste avant le vote de confiance de la Knesset prévu le 10 décembre. L’accord, conclu après des semaines de négociations, lui donne 47 députés de sa coalition de base, 7 de JUT et 8 du parti arabe Raam, soit 62 voix sur 120, renforçant ainsi ses chances de devenir Premier ministre. Le vote de confiance aura lieu jeudi 10 décembre. Benjamin Netanyahu refuse de se rendre et appelle ses partisans à manifester devant le Parlement le 9 décembre, affirmant qu’il y sera présent. L’accord ouvre la possibilité d’un gouvernement majoritaire pour Eisenkot, mais la situation reste fragile en raison de la possibilité de défections individuelles.",
+   "points_cles": [
+    "Eisenkot signe accord de coalition avec JUT",
+    "Accord donne 62 voix sur 120",
+    "Vote de confiance prévu le 10 décembre",
+    "Netanyahu refuse de se rendre",
+    "Possibilité de gouvernement majoritaire"
+   ],
+   "mots_cles": [
+    "Gadi Eisenkot",
+    "Judaïsme unifié de la Torah",
+    "Knesset",
+    "vote de confiance",
+    "Benjamin Netanyahu"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c469e9999b435c06306f7dd7ca8e0091",
+   "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+   "lien": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-09T18:49",
+   "recap": "Le Premier ministre Sébastien Lecornu a utilisé le 49.3 pour faire adopter une partie du projet de loi de financement de la Sécurité sociale (PLFSS). Deux motions de censure, déposées par le PS et LFI, seront examinées vendredi matin à l'Assemblée nationale. Le Rassemblement national (RN) a annoncé qu'il ne déposera pas de motion de censure et ne votera pas celles de la gauche, estimant que le gouvernement a reculé sur l'indexation des retraites à la demande du RN. Marine Le Pen avait auparavant critiqué le plafonnement de l'abattement fiscal des retraités et proposé un amendement pour le rétablir. La décision du RN de ne pas censurer le gouvernement vient après ces concessions et est confirmée par un cadre du parti.",
+   "points_cles": [
+    "Le 49.3 a permis l'adoption partielle du PLFSS",
+    "Deux motions de censure du PS et LFI seront examinées vendredi",
+    "Le RN refuse de censurer le gouvernement après des concessions sur les retraites",
+    "Marine Le Pen a critiqué le plafonnement de l'abattement fiscal",
+    "Le RN ne votera pas les motions de la gauche"
+   ],
+   "mots_cles": [
+    "49.3",
+    "PLFSS",
+    "motion de censure",
+    "RN",
+    "PS",
+    "LFI"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3ecf4053bfb5be1618e7d3e7c3b937ec",
+   "titre": "Quelles recherches ont marqué l’année 2026 ?",
+   "lien": "https://www.franceinfo.fr/internet/google/quelles-recherches-ont-marque-l-annee-2026_8322204.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-09T18:49",
+   "recap": "Google a publié, le 9 décembre 2026, les recherches ayant connu la plus forte progression sur son moteur en France durant l’année 2026. Le communiqué mentionne des thèmes variés, allant des feux de forêt de l’été aux lunettes de soleil d’Emmanuel Macron, illustrant la diversité des sujets qui ont suscité un intérêt croissant.",
+   "points_cles": [
+    "Google a dévoilé les recherches les plus en hausse en France en 2026",
+    "Les thèmes incluent les feux de forêt et les lunettes de soleil d’Emmanuel Macron",
+    "La publication a eu lieu le 9 décembre 2026"
+   ],
+   "mots_cles": [
+    "Google",
+    "recherches",
+    "France",
+    "2026",
+    "feux de forêt",
+    "lunettes de soleil"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d5ea58cd92a4727b139822328ed86e67",
+   "titre": "\"Il faut aussi que les retraites reflètent l’évolution des salaires\" : faut-il desindexer les retraites au nom du \"contrat entre les générations\" ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/il-faut-aussi-que-les-retraites-refletent-l-evolution-des-salaires-faut-il-desindexer-les-retraites-au-nom-du-contrat-entre-les-generations_8298555.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-09T18:49",
+   "recap": "Sylvain Catherine, économiste de la Wharton School, a répondu à Franceinfo sur l'indexation des retraites. Il estime que la revalorisation intégrale des pensions n’est pas énorme mais qu’elle conduit à une pente catastrophique, surtout en période de stagnation salariale depuis 2008. Il plaide pour un rééquilibrage afin que les retraites reflètent l’évolution des salaires et que le système par répartition reste viable. Il souligne que les actifs doivent contribuer davantage, car les retraites actuelles subventionnent les héritages et réduisent la consommation agrégée. Il rappelle que le contrat implicite est entre les retraités et la génération qui paiera leurs pensions, pas entre retraités et l’État. Enfin, il avertit que les efforts demandés aux retraités, comme un report de l’âge de départ, coûteraient plus que la désindexation des retraites.",
+   "points_cles": [
+    "La revalorisation intégrale des pensions est trop élevée pour la stagnation salariale",
+    "Les retraites doivent refléter l’évolution des salaires pour préserver le système par répartition",
+    "Les actifs subventionnent les héritages, réduisant la consommation agrégée",
+    "Le contrat implicite est entre retraités et la génération future, pas l’État",
+    "Un report de l’âge de départ coûterait plus qu’une désindexation"
+   ],
+   "mots_cles": [
+    "retraites",
+    "indexation",
+    "salaries",
+    "répartition",
+    "actifs",
+    "contrat intergénérationnel"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ceef4a916b4980a34340bce4936b1a60",
+   "titre": "Creux bleutés, champ magnétique, glaces aux pôles... Les mystères de Mercure bientôt révélés par la sonde BepiColombo",
+   "lien": "https://www.franceinfo.fr/sciences/astronomie/creux-bleutes-champ-magnetique-glaces-aux-poles-les-mysteres-de-mercure-bientot-reveles-par-la-sonde-bepicolombo_8321295.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-09T18:48",
+   "recap": "La mission BepiColombo, lancée en 2018 par l’ESA et JAXA, arrive à Mercure après des passages gravitationnels. Le vaisseau MPO et son homologue japonais Mio se sépareront le 9 ou 10 décembre, puis entreront en orbite en avril 2027 pour des investigations scientifiques. Les objectifs principaux sont de comprendre l’évolution de Mercure, son noyau de fer, son champ magnétique, les « hollows » bleutés de sa surface et la présence éventuelle de glace aux pôles. La planète, la plus proche du Soleil, est encore mal comprise : son noyau pourrait représenter jusqu’à 80 % de sa masse, son champ magnétique surprenant et ses dépressions récentes suggèrent une activité interne. La mission vise à éclairer ces mystères et à mieux appréhender les exoplanètes proches de leur étoile.",
+   "points_cles": [
+    "BepiColombo arrive à Mercure en 2027 après séparation MPO‑Mio en décembre 2023",
+    "Objectifs : noyau, champ magnétique, hollows bleutés, glace polaire",
+    "Mercure possède un noyau de fer très important et un champ magnétique inattendu",
+    "Les hollows sont jeunes (≈100 000 ans) et reflètent une activité volcanique ou dégazage",
+    "La présence de glace aux pôles reste à confirmer"
+   ],
+   "mots_cles": [
+    "BepiColombo",
+    "Mercure",
+    "champ magnétique",
+    "hollows",
+    "glace polaire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7c4ee8069bb47f80cfeed5223e1232be",
+   "titre": "Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude",
+   "lien": "https://www.franceinfo.fr/elections/des-candidats-a-la-presidentielle-cibles-par-une-campagne-de-desinformation-russe-sur-leur-soutien-a-l-ukraine-selon-une-etude_8320119.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-09T18:48",
+   "recap": "Une étude de NewsGuard a recensé 230 fausses informations ciblant trois candidats à la présidentielle française (Raphaël Glucksmann, Gabriel Attal et Edouard Philippe) depuis juillet. La majorité (215) provient d’une campagne d’influence russe baptisée Matriochka, qui utilise des bots et l’usurpation d’identités médiatiques pour submerger les fact‑checkers. Un second mode opératoire, Storm‑1516, a produit 13 infox, générant 26 833 publications et 137,6 millions de vues sur X. Les campagnes visent à affaiblir les rivaux en diffusant des rivalités fictives, des deepfakes et des documents falsifiés. Marine Le Pen et Jean‑Luc Mélenchon semblent épargnés, tandis que des fausses accusations antisémite et homophobe ont également été diffusées par une entité russe sanctionnée. L’impact réel sur l’engagement reste incertain, mais les chiffres indiquent une diffusion massive.",
+   "points_cles": [
+    "230 fausses infos ciblant trois candidats",
+    "Matriochka et Storm‑1516 comme modes opératoires",
+    "Objectif de submerger les fact‑checkers",
+    "Impact réel sur l’engagement incertain",
+    "Cibles épargnées : Le Pen et Mélenchon"
+   ],
+   "mots_cles": [
+    "désinformation",
+    "campagne russe",
+    "fact‑checking",
+    "Matriochka",
+    "Storm‑1516"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "886d4fd5cac3a77baa1efc08f73c7c6d",
+   "titre": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/09/face-aux-dangers-de-l-ia-la-france-renforce-sa-capacite-d-evaluation-des-nouveaux-modeles_6819824_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-09T18:47",
+   "recap": "Le 7 décembre, l’Institut français pour l’évaluation et la sécurité de l’intelligence artificielle a publié ses premiers travaux. Les autorités françaises expriment une inquiétude particulière concernant les capacités des IA à manipuler des connaissances nucléaires, radiologiques, bactériologiques et chimiques. Cette publication s’inscrit dans un effort national visant à renforcer la capacité d’évaluation des nouveaux modèles d’IA afin de prévenir les risques potentiels liés à ces domaines sensibles.",
+   "points_cles": [
+    "Publication des premiers travaux de l’Institut français pour l’évaluation et la sécurité de l’IA",
+    "Inquiétude des autorités sur les connaissances nucléaires, radiologiques, bactériologiques et chimiques",
+    "Renforcement de la capacité d’évaluation des nouveaux modèles d’IA en France"
+   ],
+   "mots_cles": [
+    "IA",
+    "sécurité",
+    "nucléaire",
+    "radiologie",
+    "bactériologie",
+    "chimie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "64823c568b258327e8b5ba1ac0b1b62a",
+   "titre": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-09T18:47",
+   "recap": "La justice lituanienne a ouvert une enquête sur l’entreprise Kilo après qu’un consortium de médias, dont Le Monde, ait analysé des dizaines de milliers de publicités douteuses pour des produits miracles de perte de poids qui renvoient vers l’écosystème de Kilo.",
+   "points_cles": [
+    "Enquête judiciaire lituanienne sur Kilo",
+    "Consortium de médias, dont Le Monde, a analysé des milliers de publicités",
+    "Publicités concernent des produits miracles de perte de poids",
+    "Les publicités renvoient vers l’écosystème de Kilo"
+   ],
+   "mots_cles": [
+    "justice lituanienne",
+    "Kilo",
+    "publicités douteuses",
+    "produits miracles",
+    "perte de poids",
+    "consortium de médias"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d00c6efb9f9b3cb3fe2255ef9c956d9d",
+   "titre": "Lorsque les animaux font de l’humour : notre sélection des plus belles photos en finale du prix Nikon",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/09/lorsque-les-animaux-font-de-l-humour-notre-selection-des-plus-belles-photos-en-finale-du-prix-nikon_6819769_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-09T18:46",
+   "recap": "Le texte présente les Nikon Comedy Wildlife Awards, un concours annuel qui récompense des images humoristiques du monde animal, alliant qualité technique et moment décisif de prise de vue.",
+   "points_cles": [
+    "Concours annuel Nikon Comedy Wildlife Awards",
+    "Récompense d’images humoristiques animales",
+    "Importance de la qualité technique",
+    "Moment décisif de prise de vue"
+   ],
+   "mots_cles": [
+    "Nikon Comedy Wildlife Awards",
+    "humour animal",
+    "qualité technique",
+    "prise de vue"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "fffe569dfb74779c65c19ced33697af7",
+   "titre": "Lutte contre l’infertilité : la France est en retard, estime le CESE, qui évoque un « problème de société global »",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/09/lutte-conte-l-infertilite-la-france-est-en-retard-estime-le-cese-qui-evoque-un-probleme-de-societe-global_6819747_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-09T18:46",
+   "recap": "Le Conseil économique, social et environnemental (CESE) estime que la France est en retard dans la lutte contre l’infertilité, soulignant un problème de société global. Il identifie plusieurs obstacles aux projets parentaux : difficultés d’accès à un emploi stable, problèmes de logement, coût de la vie élevé, manque de solutions de garde et facteurs environnementaux. Ces barrières sont décrites comme nombreuses et diverses, affectant les Français dans leurs projets de parentalité.",
+   "points_cles": [
+    "France en retard dans la lutte contre l’infertilité",
+    "Barrières multiples : emploi, logement, coût de la vie",
+    "Manque de solutions de garde",
+    "Facteurs environnementaux impactants",
+    "CESE souligne problème de société global"
+   ],
+   "mots_cles": [
+    "CESE",
+    "infertilité",
+    "barrières",
+    "emploi stable",
+    "logement",
+    "coût de la vie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7eba8f9f8f7101264b4c79332f16b36d",
+   "titre": "En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que six jours de trésorerie",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-afrique-du-sud-la-decrepitude-de-johannesburg-qui-ne-possede-plus-que-six-jours-de-tresorerie_6819828_3212.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-09T18:45",
+   "recap": "Herman Mashaba, chef du parti ActionSA, a repris le pouvoir à Johannesburg grâce à une coalition. Il a annoncé que la ville ne dispose plus que six jours de trésorerie. Les finances de la capitale économique sud-africaine sont très fragiles, avec une dette dépassant 740 millions d’euros.",
+   "points_cles": [
+    "Coalition d’ActionSA remporte le pouvoir",
+    "Johannesburg ne dispose que de 6 jours de trésorerie",
+    "Dette publique > 740 M€"
+   ],
+   "mots_cles": [
+    "Johannesburg",
+    "Herman Mashaba",
+    "ActionSA",
+    "déficit",
+    "dette"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d146348318caf4f1ed45abbe5f3dfcfd",
+   "titre": "Quand les petits semblent dire aux grands « faites-nous de la place » : ces correspondances étonnantes entre les mouvements sociaux et la physique des alliages métalliques",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/09/entre-les-mouvements-sociaux-et-la-physique-des-alliages-metalliques-des-correspondances-inedites_6819773_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-09T18:45",
+   "recap": "Dans un article intitulé « Quand les petits semblent dire aux grands « faites-nous de la place » : ces correspondances étonnantes entre les mouvements sociaux et la physique des alliages métalliques », Wiebke Drenckhan et Jean Farago utilisent une comparaison anthropomorphique audacieuse. Ils évoquent le cas du laiton, un alliage composé de cuivre et de zinc, qu’ils décrivent comme une société à deux classes. Cette analogie relie la structure chimique du laiton aux dynamiques sociales observées dans les mouvements sociaux. Les auteurs publient cette réflexion dans la publication « Carte blanche au Monde ». L’article met en lumière la façon dont les éléments métalliques peuvent être interprétés comme des acteurs sociaux. Il suggère que les interactions entre les classes de métal reflètent les tensions et les solidarités au sein des sociétés humaines.",
+   "points_cles": [
+    "La comparaison anthropomorphique du laiton à une société à deux classes",
+    "L'utilisation de cette analogie pour relier physique des alliages et mouvements sociaux",
+    "Publication dans la Carte blanche au Monde"
+   ],
+   "mots_cles": [
+    "laiton",
+    "cuivre",
+    "zinc",
+    "mouvements sociaux",
+    "comparaison anthropomorphique",
+    "alliage"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bd153a09cf8a9b932c70e0b56bc5c8fa",
+   "titre": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-09T18:44",
+   "recap": "Le ministre du logement a annoncé que la subvention MaPrimeRénov’ ne couvrira plus les petits travaux d’économie d’énergie. L’enveloppe globale destinée aux maisons individuelles, d’un montant de 872 millions d’euros, sera presque réduite de moitié. Cette réduction signifie que seule une fraction des foyers modestes pourra bénéficier de l’aide, estimée à 31 130 foyers. L’annonce souligne une limitation importante du dispositif de rénovation énergétique.",
+   "points_cles": [
+    "MaPrimeRénov’ ne couvre plus les petits travaux d’économie d’énergie",
+    "Enveloppe de 872 millions d’euros presque réduite de moitié",
+    "Seuls 31 130 foyers modestes pourront bénéficier de l’aide",
+    "Limitation majeure du dispositif de rénovation énergétique"
+   ],
+   "mots_cles": [
+    "MaPrimeRénov’",
+    "subvention",
+    "réduction",
+    "foyers modestes",
+    "rénovation énergétique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "20ec8d30435cd10347eefea41b832f0e",
+   "titre": "Epargne-retraite : des gestions très coûteuses",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/09/epargne-retraite-des-gestions-tres-couteuses_6819823_1657007.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-09T18:44",
+   "recap": "Le texte indique que le Plan d'Épargne Retraite (PER) offre aux ménages plusieurs options pour capitaliser sur le long terme, mais que ces options sont freinées par des frais de fonctionnement élevés qui réduisent la performance globale.",
+   "points_cles": [
+    "Le PER propose diverses options de capitalisation.",
+    "Les frais de fonctionnement sont lourds.",
+    "Ces frais diminuent la performance du PER.",
+    "Les leviers financiers sont limités par ces coûts."
+   ],
+   "mots_cles": [
+    "PER",
+    "frais de fonctionnement",
+    "capitalisation",
+    "performance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f643279a948aa01a68fc40f5f61b4bf8",
+   "titre": "En Ethiopie, le féminicide de l’athlète Firehiwot Gesese, dernier en date d’une série de meurtres touchant des sportives de haut niveau",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-09T18:44",
+   "recap": "Firehiwot Gesese, une coureuse de fond éthiopienne de 20 ans, a été tuée chez elle par son mari. Cet incident constitue le dernier cas d’une série de meurtres touchant des sportives de haut niveau en Éthiopie. Le drame met en évidence la vulnérabilité des femmes face aux violences conjugales, un problème que les politiques publiques semblent négliger.",
+   "points_cles": [
+    "Féminicide de Firehiwot Gesese, 20 ans",
+    "Victime d’une série de meurtres de sportives de haut niveau",
+    "Victime tuée par son mari à son domicile",
+    "Violences conjugales restent un angle mort des politiques publiques"
+   ],
+   "mots_cles": [
+    "Firehiwot Gesese",
+    "féminicide",
+    "violences conjugales",
+    "sportives de haut niveau",
+    "Éthiopie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b2b118a0d97532610bd5e0b03e2a7168",
+   "titre": "Présidentielle 2027 : dans son nouveau livre, Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/09/presidentielle-2027-dans-son-nouveau-livre-edouard-philippe-en-difficulte-dans-les-sondages-deroule-sa-vision-du-pouvoir_6819833_6205049.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-09T18:43",
+   "recap": "Dans son nouveau livre « Le Pari de la vérité », publié mercredi, le candidat à la présidentielle Edouard Philippe, de Horizons, expose sa vision du pouvoir. Il propose un redressement budgétaire du pays durant les six premiers mois du prochain quinquennat, en recourant à des réformes par ordonnances et référendums. Il souhaite également instaurer des « votations annuelles ». Philippe se trouve en difficulté dans les sondages, mais il tente de présenter une feuille de route claire pour son mandat.",
+   "points_cles": [
+    "Redressement budgétaire en 6 mois",
+    "Réformes par ordonnances et référendums",
+    "Instaurer des votations annuelles",
+    "Candidat Horizons en difficulté sondages"
+   ],
+   "mots_cles": [
+    "Edouard Philippe",
+    "Horizons",
+    "redressement budgétaire",
+    "ordonnances",
+    "référendums",
+    "votations annuelles"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "12231c84943d6305a9300e0c0555a8c2",
+   "titre": "L’Assemblée nationale adopte le projet de loi de protection des enfants, dont l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/09/l-assemblee-nationale-adopte-le-projet-de-loi-de-protection-des-enfants-dont-l-imprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs_6819832_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-09T18:43",
+   "recap": "L’Assemblée nationale a adopté un projet de loi visant à protéger les enfants, notamment en rendant les crimes sexuels commis sur des mineurs imprescriptibles. Initialement conçu pour répondre à la crise de l’aide sociale à l’enfance (ASE), le texte a été progressivement recentré sur la lutte contre la pédocriminalité, influencé par plusieurs affaires. Le projet doit maintenant être examiné par le Sénat.",
+   "points_cles": [
+    "Adoption par l’Assemblée nationale",
+    "Imprescriptibilité des crimes sexuels sur mineurs",
+    "Origine liée à la crise de l’ASE",
+    "Recentrement sur la pédocriminalité",
+    "Examen à venir au Sénat"
+   ],
+   "mots_cles": [
+    "Assemblée nationale",
+    "protection des enfants",
+    "imprescriptibilité",
+    "pédocriminalité",
+    "ASE"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "10e6094944427e9cbd4b72ec100bcf62",
+   "titre": "« Doit-on se reposer sur la générosité de quelques individus pour financer l’école, l’université, l’hôpital ou la transition énergétique ? »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/09/doit-on-se-reposer-sur-la-generosite-de-quelques-individus-pour-financer-l-ecole-l-universite-l-hopital-ou-la-transition-energetique_6819831_3232.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-09T18:43",
+   "recap": "Deux ans après la réouverture de Notre-Dame de Paris, l’économiste Sébastien Laffitte analyse dans une tribune au « Monde » le rôle des grandes fortunes et leurs arrangements fiscaux dans le financement de la reconstruction de l’édifice. Il souligne que les holdings patrimoniales des riches ont contribué à financer le projet. Laffitte questionne la dépendance à la générosité de quelques individus pour soutenir des infrastructures publiques telles que l’école, l’université, l’hôpital ou la transition énergétique. Il met en lumière les mécanismes fiscaux qui permettent aux fortunes de soutenir ces projets. L’article invite à réfléchir sur la durabilité et la justice de ce mode de financement. La tribune appelle à une discussion sur la responsabilité collective et les alternatives de financement public.",
+   "points_cles": [
+    "Les grandes fortunes ont financé la reconstruction de Notre-Dame.",
+    "Les holdings patrimoniales jouent un rôle clé.",
+    "La tribune questionne la dépendance à la générosité privée.",
+    "Il s’agit d’un débat sur la durabilité du financement public.",
+    "L’auteur appelle à réfléchir aux alternatives de financement."
+   ],
+   "mots_cles": [
+    "Notre-Dame",
+    "grandes fortunes",
+    "holdings patrimoniales",
+    "financement public",
+    "responsabilité collective"
+   ],
+   "nature": "analyse"
+  },
+  {
+   "id": "736a586302f69ba92c7a24aec6c225ba",
+   "titre": "EN DIRECT, budget 2027 : le Sénat a adopté le projet de loi de finances, après l’avoir profondément remanié",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-09T18:42",
+   "recap": "Le Sénat a adopté le projet de loi de finances pour 2027 après un remaniement important. Sébastien Lecornu a engagé la responsabilité du gouvernement sur l’article liminaire de la première partie du projet de budget de la Sécurité sociale, ce qui a déclenché le dépôt de deux motions de censure par la gauche, à examiner vendredi à 9h.",
+   "points_cles": [
+    "Adoption du budget 2027 par le Sénat",
+    "Remaniement majeur du projet",
+    "Responsabilité du gouvernement engagée par Lecornu",
+    "Deux motions de censure déposées par la gauche",
+    "Examen prévu vendredi à 9h"
+   ],
+   "mots_cles": [
+    "Sénat",
+    "budget 2027",
+    "Sécurité sociale",
+    "responsabilité gouvernementale",
+    "motions de censure"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f9cba7c30fb1057629c429d30393a120",
+   "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-09T18:42",
+   "recap": "Le président Emmanuel Macron a sollicité, le 9 décembre, le ministre de l’intérieur Laurent Nuñez à entamer de nouvelles consultations sur le calendrier électoral, suite à la contestation du choix du 2 mai pour le second tour de la présidentielle 2027.",
+   "points_cles": [
+    "Macron demande de nouvelles consultations",
+    "Nuñez chargé de la mise en œuvre",
+    "2 mai contesté depuis plusieurs semaines",
+    "Impact sur la planification électorale"
+   ],
+   "mots_cles": [
+    "Emmanuel Macron",
+    "Laurent Nuñez",
+    "présidentielle 2027",
+    "calendrier électoral",
+    "2 mai",
+    "consultations"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "c1cd12e052936ed3e80c7da4a1783539",
    "titre": "Changer de voiture : les automobilistes français les plus fidèles roulent en Tesla",
@@ -3971,730 +4664,6 @@
     "Redécoupage territorial",
     "Présidentielle 2027",
     "Échelon régional"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f5e63a902373c0dc18941c2c75ea7355",
-   "titre": "Fraikin fait tester ce camion électrique de 12 tonnes à ses plus gros clients",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/camions-electriques/354692-fraikin-fait-tester-ce-camion-electrique-de-12-tonnes-a-ses-plus-gros-clients/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-01T23:38",
-   "recap": "Fraikin, loueur de véhicules industriels, confie pendant trois mois son MAN eTGL 12, camion électrique de 12 tonnes, à ses quinze plus gros clients qui utilisent actuellement des camions diesel. L’objectif est de démontrer sur le terrain que l’électrique est viable pour la livraison urbaine et qu’il est moins cher à l’usage. Après une première journée de tests internes, Fraikin propose aux clients de tester le véhicule dans leurs conditions habituelles. Le loueur estime, sur un cas d’étude de 78 mois et 180 000 km, une économie d’environ 9 % du coût total de possession par rapport à un camion thermique équivalent, bien que les hypothèses restent non détaillées. Les clients mesureront l’impact réel en fonction de leur kilométrage quotidien, du coût de l’énergie et de l’installation de bornes de recharge. L’initiative vise à faire évoluer les mentalités des transporteurs vers l’électrique.",
-   "points_cles": [
-    "Fraikin teste son MAN eTGL 12 sur 15 clients pendant 3 mois",
-    "Objectif : prouver viabilité et coût moindre de l’électrique",
-    "Économie estimée à 9 % sur 78 mois/180 000 km",
-    "Résultats dépendront du kilométrage, énergie et bornes",
-    "Clients mesureront conditions réelles"
-   ],
-   "mots_cles": [
-    "Fraikin",
-    "MAN eTGL 12",
-    "électrique",
-    "coût total de possession",
-    "économie",
-    "tests"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9b153de2a3dfc416045efcbe92ca6bf7",
-   "titre": "Essai XPeng G9L : ce nouveau grand SUV électrique chinois peut-il bousculer le premium européen ?",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/354333-essai-xpeng-g9l-ce-nouveau-grand-suv-electrique-chinois-peut-il-bousculer-le-premium-europeen/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-01T23:38",
-   "recap": "Xpeng a lancé le G9L, un grand SUV électrique haut de gamme, plus imposant que le G9 avec des dimensions de 5 120 mm de long, 1 999 mm de large et 1 788 mm de haut. Le véhicule propose des équipements de luxe tels que sièges inclinables et massants, écran 3 K à l’arrière, frigo de 12,5 L, recharge rapide en 12 min et un toit panoramique avec écran tactile. Il est produit à Graz, en Autriche, grâce à un partenariat avec Magna, et s’inscrit dans la stratégie de Xpeng de renforcer son réseau et ses capacités industrielles locales. Le G9L se décline en six ou sept places, avec des options de confort avancées (accoudoirs, porte-gobelets, massages sur 18 points). Xpeng a enregistré 50 237 livraisons en octobre, le meilleur mois de son histoire, avec une croissance internationale de +166 % en un an, et continue d’introduire de nouveaux modèles en France.",
-   "points_cles": [
-    "G9L est un SUV électrique haut de gamme avec des équipements de luxe",
-    "Il est produit à Graz via un partenariat avec Magna",
-    "Xpeng a connu une croissance internationale record en octobre",
-    "Le véhicule offre des options de confort avancées pour jusqu’à sept passagers",
-    "Il intègre un toit panoramique avec écran 3 K et un frigo motorisé"
-   ],
-   "mots_cles": [
-    "Xpeng",
-    "G9L",
-    "SUV électrique",
-    "luxe",
-    "production Graz",
-    "croissance internationale"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c58c343700ab4e8a04189915d9ba9b64",
-   "titre": "Xpeng promet une charge encore plus rapide grâce à une simple mise à jour à distance !",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/actualites-recharge/354668-xpeng-promet-une-charge-encore-plus-rapide-grace-a-une-simple-mise-a-jour-a-distance/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-01T23:38",
-   "recap": "Xpeng a annoncé qu’une mise à jour logicielle permettrait d’augmenter le taux de charge de ses véhicules de 5C à 6C, réduisant le temps de charge de 10 % (de 12 min à 10 min 42 s pour 10 %‑80 %). Cette amélioration, testée sur 1,2 million d’heures de charge sans nuire à la durabilité, pourrait être déployée en Chine puis en Europe. Les modèles concernés sont G6, G9, G9L, X9, P7 et P7+. Le constructeur doit préciser le calendrier de déploiement par modèle et pays.",
-   "points_cles": [
-    "Mise à jour logicielle augmente le taux de charge de 5C à 6C",
-    "Réduction du temps de charge de 10 % (12 min → 10 min 42 s)",
-    "Tests internes montrent aucune perte de durabilité",
-    "Modèles concernés : G6, G9, G9L, X9, P7, P7+",
-    "Calendrier de déploiement à préciser"
-   ],
-   "mots_cles": [
-    "Xpeng",
-    "mise à jour",
-    "taux de charge",
-    "durabilité",
-    "modèles"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "65e06e4ac587b2ec00eaf77e04ae4c93",
-   "titre": "Harry Potter : on connait enfin le calendrier de sortie de la série HBO",
-   "lien": "https://www.numerama.com/pop-culture/2389329-harry-potter-on-connait-enfin-le-calendrier-de-sortie-de-la-serie-hbo.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-01T23:37",
-   "recap": "HBO a annoncé le calendrier de diffusion de la première saison de son adaptation de Harry Potter, qui débutera le 25 décembre 2026 à 9h00 sur HBO Max en France, avec deux premiers épisodes mis en ligne simultanément dans les 110 territoires où la plateforme est disponible. La série sera diffusée en mode mondial synchronisé, puis les épisodes suivants seront publiés chaque lundi à 2h00 (heure française) du 4 janvier au 8 février 2027, pour un total de huit épisodes. HBO lance également une campagne « 25 Days of Hogwarts » à partir du 1er décembre, présentant chaque jour des images inédites et des contenus interactifs. La série, écrite par Francesca Gardiner et réalisée par Mark Mylod, met en scène Dominic McLaughlin, Arabella Stanton et Alastair Stout dans les rôles principaux, avec un casting prestigieux incluant John Lithgow, Janet McTeer, Paapa Essiedu, Nick Frost, Johnny Flynn, Bel Powley et Warwick Davis.",
-   "points_cles": [
-    "HBO lance la série Harry Potter le 25 décembre 2026 avec deux épisodes initiaux.",
-    "Diffusion mondiale synchronisée, puis hebdomadaire chaque lundi jusqu’en février 2027.",
-    "Campagne « 25 Days of Hogwarts » pour teaser la série.",
-    "Casting mixte de jeunes talents et de stars britanniques.",
-    "Saison de huit épisodes, écrite par Francesca Gardiner, réalisée par Mark Mylod."
-   ],
-   "mots_cles": [
-    "HBO",
-    "Harry Potter",
-    "Calendrier",
-    "Diffusion",
-    "Casting"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "88f8b52e5c9db450129adf41627c81c4",
-   "titre": "En attendant Avengers: Doomsday, on vous résume X-Men",
-   "lien": "https://www.numerama.com/pop-culture/2384031-en-attendant-avengers-doomsday-on-vous-resume-x-men.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-01T23:37",
-   "recap": "Le texte présente un calendrier de l’Avent de 15 jours, du 1er au 15 décembre, pour préparer le film Avengers: Doomsday. Il propose de revoir, via Disney+, des œuvres clés du MCU et des X-Men, en commençant par le film X‑Men de 2000. Le résumé du premier X‑Men décrit l’univers des mutants, les tensions entre Xavier et Magnéto, la quête de Malicia et le combat final à la Statue de la Liberté. Les autres titres listés incluent les films Avengers, Captain America, Loki, Spider‑Man, Shang‑Chi, Doctor Strange, Black Panther, Deadpool & Wolverine, et le Fantastic Four. L’article souligne que cette sélection aide les spectateurs à suivre les personnages et événements susceptibles d’apparaître dans Avengers: Doomsday.",
-   "points_cles": [
-    "Calendrier de l’Avent de 15 jours pour préparer Avengers: Doomsday",
-    "X‑Men (2000) introduit les mutants et le conflit entre Xavier et Magnéto",
-    "Liste de 15 œuvres MCU et X‑Men à revoir via Disney+",
-    "Le combat final se déroule à la Statue de la Liberté",
-    "Le film promet de réunir plusieurs univers Marvel"
-   ],
-   "mots_cles": [
-    "Avengers: Doomsday",
-    "X‑Men",
-    "Marvel Studios",
-    "Calendrier de l’Avent",
-    "Disney+"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d2d8d81db86aad8bdfa7fd3ce5978283",
-   "titre": "Derrière Baer et Ghost, les nouveaux « loups géants » de Colossal, se cachent deux clones de loup gris",
-   "lien": "https://www.numerama.com/sciences/2389377-derriere-baer-et-ghost-les-nouveaux-loups-geants-de-colossal-se-cachent-deux-clones-de-loup-gris.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-01T23:37",
-   "recap": "En avril 2025, la start‑up texane Colossal Biosciences a annoncé la résurrection du loup géant, une espèce éteinte depuis plus de 10 000 ans, en présentant trois louveteaux blancs. Le 1er décembre 2026, l’entreprise a dévoilé deux nouveaux petits, Baer et Ghost, nés en septembre et octobre, et a annoncé qu’ils seraient filmés tout au long de leur croissance. Les animaux ne sont pas de vrais loups géants : Colossal utilise l’ADN de loups gris, modifie 20 gènes pour reproduire la carrure et le pelage du loup géant, puis clone ces cellules dans des ovules de chienne. Baer et Ghost sont des clones l’un de l’autre. Selon une étude de 2026, le loup géant était composé à 61 % de loups gris et de coyotes, et à 39 % d’autres canidés sud‑américains. Les nouveaux loups resteront en captivité dans une réserve des Rocheuses ; Colossal prévoit de les introduire dans la meute existante et de produire des femelles reproductrices.",
-   "points_cles": [
-    "Colossal utilise l’ADN de loups gris modifié pour créer des clones du loup géant.",
-    "Baer et Ghost sont des clones l’un de l’autre, nés en 2026.",
-    "Les animaux resteront en captivité et ne seront pas relâchés.",
-    "Le loup géant était composé majoritairement de loups gris et coyotes.",
-    "Colossal prévoit de produire des femelles reproductrices pour la suite de la désextinction."
-   ],
-   "mots_cles": [
-    "Colossal Biosciences",
-    "loup géant",
-    "clonage",
-    "loups gris",
-    "Rocheuses"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e46b985cad7bdf59cd57ddc658b4f688",
-   "titre": "États-Unis: mort de l'investisseur Warren Buffett, l'un des hommes les plus riches du monde",
-   "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-mort-de-l-investisseur-warren-buffett-l-un-des-hommes-les-plus-riches-du-monde",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-01T23:36",
-   "recap": "Warren Buffett, investisseur américain et l'un des hommes les plus riches du monde, est décédé à 96 ans le mardi. Son entreprise Berkshire Hathaway a annoncé le décès sans préciser la cause. Buffett, originaire d'Omaha, a bâti sa fortune en adoptant un mode de vie simple. Il était philanthrope, ayant donné au moins 66 milliards de dollars en actions et prévoyant que ses trois enfants distribuent le reste de ses actions de Berkshire Hathaway à des œuvres caritatives. La société, initialement textile, est devenue un conglomérat d'investissement.",
-   "points_cles": [
-    "Décès de Warren Buffett à 96 ans",
-    "Berkshire Hathaway a confirmé le décès sans cause précise",
-    "Buffett a donné 66 milliards de dollars en actions",
-    "Les enfants vont distribuer les actions restantes à la charité"
-   ],
-   "mots_cles": [
-    "Warren Buffett",
-    "Berkshire Hathaway",
-    "philanthropie",
-    "fortune mondiale",
-    "Omaha"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e5861a9ce6e8a51bb5b073d3363affbe",
-   "titre": "Liban: heurts entre le Hezbollah et le pouvoir après l'envoi de cinq membres devant la Cour de justice",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-liban-frictions-entre-le-hezbollah-et-le-pouvoir-apr%C3%A8s-l-envoi-de-cinq-membres-devant-la-cour-de-justice",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-01T23:36",
-   "recap": "Des centaines de partisans du Hezbollah se sont rassemblés à Beyrouth pour protester contre l'arrestation de cinq membres du parti, déférés devant une Cour de justice d’exception après la saisie de 500 kg d’explosifs en octobre. Le Conseil des ministres, présidé par Joseph Aoun, a confirmé cette décision. Les manifestations ont provoqué des tensions, dont un soldat de l’armée libanaise tué par une voiture. Le Premier ministre Nawaf Salam a condamné l’acte et appelé à la justice. Le Hezbollah a qualifié la décision d’« autoritaire » et d’« américano‑israélienne », dénonçant une trahison. La situation reste sous contrôle malgré des blocages de routes et des affrontements entre manifestants et forces de l’ordre.",
-   "points_cles": [
-    "5 membres du Hezbollah déférés à la Cour de justice",
-    "500 kg d’explosifs saisis en octobre",
-    "Un soldat tué lors des manifestations",
-    "Le Hezbollah qualifie la décision d’« autoritaire »",
-    "La situation reste sous contrôle"
-   ],
-   "mots_cles": [
-    "Hezbollah",
-    "Cour de justice",
-    "explosifs",
-    "Beyrouth",
-    "tensions"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "610cb45cb88b3f14baf105241b7f4ae3",
-   "titre": "L’intelligence artificielle, la nouvelle arme des commerçants contre le vol",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-intelligence-artificielle-la-nouvelle-arme-des-commercants-contre-le-vol_8310144.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-01T23:35",
-   "recap": "Le reportage décrit l'installation de caméras intelligentes dans les magasins, notamment chez Carrefour City, où l'IA détecte en temps réel les comportements suspects et alerte le commerçant. Pour 400 € par mois, cinq caméras surveillent les rayons hygiène et café, envoyant une notification en moins de 10 s lorsqu'un vol est détecté. Des essais de vol simulés montrent que l'IA n'est pas infaillible mais reste efficace. En France, environ 3 000 commerces utilisent cette technologie, et certains, comme un pharmacien, affirment avoir réduit les vols de moitié pour 900 € par mois, remplaçant parfois les agents de sécurité. Des entreprises développent des logiciels d'interconnexion des caméras pour suivre le parcours du voleur en temps réel. L'usage de l'IA en vidéoprotection est autorisé à titre expérimental jusqu’au 31 décembre 2027, avec des références législatives et CNIL citées.",
-   "points_cles": [
-    "Installation de caméras IA détecte vols en temps réel",
-    "Coût mensuel de 400 € pour cinq caméras",
-    "Réduction des vols de 50 % dans certains commerces",
-    "Possibilité de remplacer les agents de sécurité",
-    "Autorisation expérimentale jusqu’en 2027"
-   ],
-   "mots_cles": [
-    "caméras intelligentes",
-    "vol à l’étalage",
-    "détection IA",
-    "sécurité commerciale",
-    "autorisation expérimentale"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "01fcc81a091eaa4662fe7a9d375bbdba",
-   "titre": "Israël: manifestation devant la Knesset contre la formation du gouvernement d'Eisenkot sans le Likoud",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-manifestation-devant-la-knesset-contre-la-formation-du-gouvernement-d-eisenkot-sans-le-likoud",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-01T23:35",
-   "recap": "Le 1er décembre, plusieurs milliers de manifestants se sont rassemblés devant la Knesset pour protester contre la formation d’un gouvernement dirigé par Gadi Eisenkot qui compterait sur le soutien des partis arabes et exclurait le Likoud, le parti de Benjamin Netanyahu. Les manifestants, majoritairement de droite, dénoncent l’idée que des partisans de terrorisme soutiennent le gouvernement et affirment que le gouvernement serait illégal. Ils espèrent que le gouvernement tombera et que de nouvelles élections permettront à la droite de regagner le pouvoir. Le texte ne fournit pas de chiffres précis sur le nombre de manifestants ni sur les résultats électoraux. La manifestation reflète la tension politique autour de la coalition envisagée et la contestation de la participation des partis arabes à la gouvernance.",
-   "points_cles": [
-    "Manifestation devant la Knesset le 1er décembre",
-    "Opposition à la coalition d’Eisenkot qui compterait sur les partis arabes",
-    "Exclusion du Likoud et du Premier ministre intérimaire Netanyahu",
-    "Manifestants de droite considèrent le gouvernement illégal",
-    "Espoir de faire tomber le gouvernement et de revenir à la droite"
-   ],
-   "mots_cles": [
-    "Knesset",
-    "Gadi Eisenkot",
-    "partis arabes",
-    "Likoud",
-    "manifestation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "157868a2d6da6b681fde27e671ab6ddd",
-   "titre": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
-   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-01T23:34",
-   "recap": "La cour d'appel de Paris a jugé que l'État libyen, successeur de Mouammar Kadhafi, était légitime à réclamer des comptes pour deux virements effectués en 2006 sur le compte Rossfield, lié à la campagne présidentielle de Nicolas Sarkozy en 2007. Nicolas Sarkozy, Claude Guéant et Brice Hortefeux ont été reconnus coupables d'association de malfaiteurs et condamnés à verser 5 000 000 € à l'État libyen (4 999 380 € pour préjudice matériel et 100 000 € pour préjudice moral). En parallèle, ils doivent indemniser les proches des victimes de l'attentat du DC‑10 de 1989, en versant 7 000 € chacun (3 000 € pour préjudice moral et le reste pour frais d'avocats). La décision inclut également la recevabilité des parties civiles des associations de lutte contre la corruption, qui pourront réclamer leurs frais judiciaires. Les condamnés peuvent faire appel, mais la décision civile ne suspend pas la peine de prison ferme de cinq ans prononcée contre Sarkozy.",
-   "points_cles": [
-    "Sarkozy, Guéant et Hortefeux reconnus coupables d'association de malfaiteurs",
-    "Condamnation à 5 000 000 € envers l'État libyen",
-    "Indemnisation de 7 000 € aux proches des victimes du DC‑10",
-    "Recevabilité des parties civiles des associations anti-corruption",
-    "Possibilité d'appel sans suspension de la peine de prison"
-   ],
-   "mots_cles": [
-    "Sarkozy",
-    "association de malfaiteurs",
-    "État libyen",
-    "DC‑10",
-    "indemnisation",
-    "cour d'appel"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4530c33cd7edb883234e9435e48c1570",
-   "titre": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
-   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-01T23:34",
-   "recap": "Les enquêteurs ont repris des fouilles à Sérignac-sur-Garonne, à une dizaine de kilomètres d’Agen, dans le cadre de l’enquête sur la disparition de la fillette Marion Wagon, âgée de 10 ans, en 1996. La propriété, d’environ 11 hectares, appartient à un agriculteur de 76 ans, producteur de kiwis, qui n’a pas été placé en garde à vue et reste présumé innocent. Les fouilles, qui pourraient durer jusqu’à deux semaines, sont menées par une trentaine de gendarmes et incluent des travaux subaquatiques. Le propriétaire est décrit comme solitaire et est connu de la police, mais sans condamnation. Il a été mis en cause dans des affaires d’agressions sexuelles sur mineurs et d’enlèvement en 1989, sans être condamné. Un radiesthésiste a signalé la présence possible du corps de Marion Wagon sur le terrain, ce qui a motivé la poursuite des investigations. Les enquêteurs cherchent notamment l’ADN de la fillette et d’autres personnes.",
-   "points_cles": [
-    "Fouilles à Sérignac-sur-Garonne pour disparition de Marion Wagon",
-    "Propriétaire 76 ans, producteur de kiwis, non placé en garde à vue",
-    "Enquête menée par 30 gendarmes, travaux subaquatiques",
-    "Radiesthésiste a signalé présence du corps",
-    "Propriétaire mis en cause dans affaires d’agressions sexuelles mais non condamné"
-   ],
-   "mots_cles": [
-    "Marion Wagon",
-    "Sérignac-sur-Garonne",
-    "fouilles",
-    "propriétaire",
-    "radiesthésiste"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "84c716bdf5b2f54d69869a1cbfa9e15f",
-   "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-   "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-01T23:34",
-   "recap": "Le Premier ministre français, Sébastien Lecornu, a déclaré dans un entretien au Figaro le 1er décembre qu’il souhaite que le budget 2027 soit adopté avant Noël afin d’éviter une crise financière et de garantir une campagne présidentielle loyale. Il a précisé que le budget doit prévoir 54 milliards d’économies pour redresser les finances publiques. Face aux blocages parlementaires, il n’exclut pas l’usage de l’article 49.3 de la Constitution, bien qu’il privilégie un vote classique par les deux chambres. Il a également annoncé avoir saisi le Conseil d’État pour préparer une loi spéciale en cas d’absence de budget, et a indiqué qu’il se prépare à tous les scénarios. Le Premier ministre évoquera ces points lors du Conseil des ministres du mercredi.",
-   "points_cles": [
-    "Budget 2027 à adopter avant Noël",
-    "54 milliards d’économies demandés",
-    "Blocages parlementaires possibles",
-    "Recours possible à l’article 49.3",
-    "Préparation d’une loi spéciale par le Conseil d’État"
-   ],
-   "mots_cles": [
-    "Sébastien Lecornu",
-    "budget 2027",
-    "49.3",
-    "économies",
-    "Conseil d’État"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b3c4b602f2a4c290fa7fb2cfd7b265e4",
-   "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-01T23:33",
-   "recap": "Le champion néerlandais ASML, fleuron européen des semi‑conducteurs, fait face à un risque de durcissement des restrictions américaines qui pourraient l’empêcher de vendre ses machines de fabrication de puces en Chine.",
-   "points_cles": [
-    "ASML est le leader européen des semi‑conducteurs.",
-    "Il risque un durcissement des restrictions américaines.",
-    "Ces restrictions pourraient bloquer les ventes de ses machines en Chine.",
-    "La situation reflète la guerre des puces entre les États‑Unis et la Chine."
-   ],
-   "mots_cles": [
-    "ASML",
-    "semi‑conducteurs",
-    "restrictions américaines",
-    "Chine",
-    "guerre des puces"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "83b927a65c1789bfc0eb50acfff169e1",
-   "titre": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-01T23:33",
-   "recap": "Robert Reich, ancien secrétaire au travail de Bill Clinton, affirme que la démission puis la réintégration de Jensen Huang, PDG de Nvidia, illustre un phénomène selon lequel les personnes très riches et bien connectées aux marchés boursiers aux États-Unis bénéficient d'un passe-droit pour enfreindre la loi, au détriment de la sécurité nationale.",
-   "points_cles": [
-    "Robert Reich critique la protection accordée aux riches",
-    "La situation de Jensen Huang est citée comme exemple",
-    "Le problème est présenté comme un risque pour la sécurité nationale",
-    "Le texte suggère une inégalité d'application de la loi"
-   ],
-   "mots_cles": [
-    "Robert Reich",
-    "Jensen Huang",
-    "Nvidia",
-    "sécurité nationale",
-    "passe-droit",
-    "richesse"
-   ],
-   "nature": "analyse"
-  },
-  {
-   "id": "728da60141da24551f4936884f4c4e4e",
-   "titre": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
-   "lien": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-01T23:33",
-   "recap": "À quatre mois du premier tour de la présidentielle, les candidats consacrent la majorité de leur parole aux thèmes du travail et de l’emploi (18,8 %) et de la pauvreté et des inégalités (18,7 %). Le coût de la vie, le budget et le déficit public, puis la sécurité suivent. Les plus petites parts de parole concernent la justice (5,5 %), le logement, la biodiversité et l’Ukraine (4,4 %). Parmi les candidats, Nathalie Arthaud (Lutte ouvrière) parle le plus du travail (69,7 %), tandis que Marine Le Pen et Eric Zemmour consacrent peu (11 % et 7,5 %). Sur les réseaux sociaux, la stratégie de campagne domine les publications, surtout pour Marine Le Pen (31,9 %) et Raphaël Glucksmann (30,6 %). La sécurité est le deuxième thème sur les réseaux pour Bruno Retailleau (19,2 %) et Marine Le Pen (18,1 %).",
-   "points_cles": [
-    "Le travail et l’emploi sont les thèmes les plus abordés",
-    "La pauvreté et les inégalités suivent de près",
-    "La stratégie de campagne domine les réseaux sociaux",
-    "Les candidats varient fortement dans la proportion consacrée au travail",
-    "La sécurité est un thème secondaire sur les réseaux"
-   ],
-   "mots_cles": [
-    "travail",
-    "emploi",
-    "pauvreté",
-    "inégalités",
-    "sécurité",
-    "stratégie de campagne"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "eb942b8c82167a63a12b59f8b7734bf1",
-   "titre": "Une éruption solaire exceptionnelle, il y a 14 300 ans, attestée par des traces dans les glaces de l’Antarctique",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/01/une-eruption-solaire-exceptionnelle-il-y-a-14-300-ans-attestee-par-des-traces-dans-les-glaces-de-l-antarctique_6817226_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-01T23:32",
-   "recap": "Une étude de 2023 a identifié une concentration exceptionnelle de béryllium‑10 dans une carotte glaciaire antarctique, confirmant une éruption solaire majeure survenue il y a 14 300 ans, détectée initialement grâce à l’analyse du carbone 14 dans des pins sylvestres préhistoriques. L’événement a laissé des traces dans les glaces, indiquant une puissance solaire remarquable. Les chercheurs utilisent ces isotopes pour dater et caractériser l’éruption, soulignant son importance pour comprendre les variations solaires et leurs impacts climatiques.",
-   "points_cles": [
-    "Éruption solaire majeure il y a 14 300 ans",
-    "Concentration exceptionnelle de béryllium‑10 dans glaces antarctiques",
-    "Détection initiale via carbone 14 dans pins sylvestres",
-    "Confirmation par analyse glaciaire",
-    "Importance pour l’étude des variations solaires"
-   ],
-   "mots_cles": [
-    "béryllium‑10",
-    "glaces antarctiques",
-    "carbone 14",
-    "éruption solaire",
-    "variations solaires"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "6e79affe3bfa5c5128376a1238fd2322",
-   "titre": "L’impact des débris des fusées d’Elon Musk dans le golfe du Mexique inquiète les défenseurs de l’environnement",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/01/dechets-spatiaux-et-boules-de-feu-dans-le-golfe-du-mexique-l-impact-des-fusees-d-elon-musk-inquiete-les-defenseurs-de-l-environnement_6817211_3244.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-01T23:32",
-   "recap": "Des fusées lancées depuis la base texane d’Elon Musk, à proximité de la frontière mexicaine, ont provoqué des explosions, des chutes de débris et un effet de souffle, suscitant des alertes de pollution marine dans le golfe du Mexique. La présidente mexicaine, Claudia Sheinbaum, considère cette situation comme un enjeu de souveraineté nationale.",
-   "points_cles": [
-    "Lancements de fusées près de la frontière mexicaine",
-    "Débris et explosions polluant la mer",
-    "Alertes de pollution marine",
-    "Claudia Sheinbaum qualifie la situation de question de souveraineté"
-   ],
-   "mots_cles": [
-    "fusées",
-    "débris",
-    "pollution marine",
-    "souveraineté",
-    "Elon Musk",
-    "Claudia Sheinbaum"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f9434f8486a7382b08d415fa56a38b59",
-   "titre": "Faire connaître la PrEP : « Limiter l’information aux seules personnes considérées comme à risque face au VIH serait une erreur »",
-   "lien": "https://www.lemonde.fr/sante/article/2026/12/01/faire-connaitre-la-prep-limiter-l-information-aux-seules-personnes-considerees-comme-a-risque-face-au-vih-serait-une-erreur_6817190_1651302.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-01T23:32",
-   "recap": "À l’occasion de la Journée mondiale de lutte contre le sida, des médecins spécialistes du VIH ont publié une tribune au « Monde » dénonçant la méconnaissance générale de la PrEP en France. Ils soulignent que la PrEP est devenue un outil essentiel pour prévenir la transmission du VIH et qu’il est erroné de limiter son information aux seules personnes considérées comme à risque. Les auteurs appellent à une démocratisation de la PrEP pour tous les publics afin d’augmenter son usage et de réduire la propagation du virus.",
-   "points_cles": [
-    "Méconnaissance de la PrEP en France",
-    "PrEP essentielle pour prévenir le VIH",
-    "Limitation de l’information aux seuls « à risque » est une erreur",
-    "Appel à démocratiser la PrEP pour tous les publics"
-   ],
-   "mots_cles": [
-    "PrEP",
-    "VIH",
-    "méconnaissance",
-    "démocratisation",
-    "Journée mondiale du sida"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5ba4d0558a8b72608ad5003f38ef5e15",
-   "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-01T23:31",
-   "recap": "Le secrétaire général de l’OTAN, Mark Rutte, a déclaré lors d’une conférence de presse à Bruxelles que l’OTAN est plus puissante que la Russie, affirmant que l’alliance ne peut être vaincue et que la Russie ne peut rien contre son unité. Cette déclaration s’adresse directement au Kremlin et souligne la supériorité perçue de l’OTAN en matière de forces armées. Aucun chiffre précis n’est fourni, et la déclaration reste une affirmation générale sans données chiffrées. L’enjeu principal est de renforcer la position de l’OTAN face à la Russie et de signaler la détermination de l’alliance à défendre ses membres. La suite attendue pourrait inclure des réponses diplomatiques du Kremlin ou des mesures de défense supplémentaires de l’OTAN.",
-   "points_cles": [
-    "Mark Rutte affirme la supériorité de l’OTAN sur la Russie",
-    "Déclaration faite à Bruxelles en conférence de presse",
-    "Aucune donnée chiffrée fournie",
-    "Message destiné au Kremlin",
-    "Renforcement de la position de l’OTAN"
-   ],
-   "mots_cles": [
-    "OTAN",
-    "Russie",
-    "Mark Rutte",
-    "Bruxelles",
-    "Kremlin",
-    "supériorité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7cb3dcd891247db2ae5f775731757a35",
-   "titre": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-01T23:31",
-   "recap": "Des attaques de gangs armés ont eu lieu lundi et mardi dans l’État du Niger, au Nigeria, faisant plus de 50 morts. Les cibles étaient des localités habitées par des membres de la communauté kambari. Un rapport de renseignement, consulté par l’Agence France‑Presse, a fourni ces informations, que la police affirme vérifier.",
-   "points_cles": [
-    "Attaques de gangs armés dans l’État du Niger",
-    "Plus de 50 morts",
-    "Cibles : communautés kambari",
-    "Police vérifie les informations",
-    "Rapport de renseignement consulté par AFP"
-   ],
-   "mots_cles": [
-    "Nigeria",
-    "Niger",
-    "gangs armés",
-    "communauté kambari",
-    "plus de 50 morts",
-    "rapport de renseignement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "fb878e3b7238da9cf908653420bf91ee",
-   "titre": "Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-01T23:31",
-   "recap": "Une enquête est en cours sur un colis suspect trouvé à la base aérienne de Molesworth, située au nord de Londres et exploitée par l’armée de l’air américaine. La base abrite également un centre de renseignement de l’OTAN. Un porte-parole a déclaré que la situation est maîtrisée et qu’il n’y a aucun risque pour le personnel de la base ni pour la communauté locale.",
-   "points_cles": [
-    "Colis suspect trouvé à Molesworth",
-    "Base exploitée par l’armée américaine",
-    "Centre de renseignement OTAN présent",
-    "Situation maîtrisée, aucun risque déclaré"
-   ],
-   "mots_cles": [
-    "Molesworth",
-    "colis suspect",
-    "OTAN",
-    "armée américaine",
-    "sécurité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e57b424453e3b5080848fc29f4333756",
-   "titre": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-01T23:30",
-   "recap": "Christine Lagarde, présidente actuelle de la Banque centrale européenne, est sur le point d’être nommée présidente du Forum économique mondial le 4 décembre, ce qui l’éloigne d’une éventuelle candidature à l’élection présidentielle française.",
-   "points_cles": [
-    "Lagarde est présidente de la BCE.",
-    "Elle devrait devenir présidente du Forum économique mondial le 4 décembre.",
-    "Sa nomination éloigne une candidature présidentielle française.",
-    "Le Forum économique mondial est l’organisation concernée.",
-    "La décision est attendue le 4 décembre."
-   ],
-   "mots_cles": [
-    "Christine Lagarde",
-    "Banque centrale européenne",
-    "Forum économique mondial",
-    "présidence",
-    "élection présidentielle française"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "26fcd3e841dd240f422999e582f2b670",
-   "titre": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-01T23:30",
-   "recap": "Le président français Emmanuel Macron a déclaré qu’il n’y avait aucun risque de sécurité lié à Nvidia pour la France, alors que le géant américain fait face à un scandale impliquant son patron. Il a appelé à réduire la forte dépendance de l’Europe envers Nvidia.",
-   "points_cles": [
-    "Macron rassure sur la sécurité de Nvidia en France",
-    "Nvidia fait face à un scandale lié à son patron",
-    "Macron appelle à réduire la dépendance européenne envers Nvidia"
-   ],
-   "mots_cles": [
-    "Emmanuel Macron",
-    "Nvidia",
-    "sécurité",
-    "dépendance européenne",
-    "scandale"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bf0a460ef8e7198601b0a02c1edd3ad0",
-   "titre": "Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires",
-   "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-01T23:29",
-   "recap": "Les députés de l’Assemblée nationale ont adopté à l’unanimité une proposition de loi visant à élargir l’indemnisation des victimes des essais nucléaires en Polynésie française. Le texte reconnaît officiellement les personnes exposées aux retombées radioactives et prévoit une amélioration de leur dédommagement. La ministre des armées, Catherine Vautrin, a indiqué que le coût de l’application du texte serait d’environ 2,3 milliards d’euros sur une période de dix ans. Cette décision intervient malgré l’opposition du gouvernement, qui a exprimé des réserves quant aux implications financières et juridiques du projet. L’adoption définitive de la loi marque une avancée importante pour les survivants et les familles touchées par les essais nucléaires, tout en posant des questions sur la mise en œuvre et le financement à long terme.",
-   "points_cles": [
-    "Adoption unanime de la loi",
-    "Reconnaissance officielle des victimes",
-    "Coût estimé à 2,3 milliards d’euros",
-    "Opposition du gouvernement",
-    "Impact sur les survivants"
-   ],
-   "mots_cles": [
-    "Polynésie française",
-    "essais nucléaires",
-    "indemnisation",
-    "département des armées",
-    "coût",
-    "déclaration"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e622e57f44fb7799a39a062e8db6a4fc",
-   "titre": "A Paris, des universitaires envahissent les locaux du groupe d’enseignement supérieur privé Galileo",
-   "lien": "https://www.lemonde.fr/campus/article/2026/12/01/a-paris-des-universitaires-envahissent-les-locaux-du-groupe-d-enseignement-superieur-prive-galileo_6817288_4401467.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-01T23:29",
-   "recap": "Une centaine d’enseignants‑chercheurs ont pénétré le campus du groupe Galileo le 1ᵉʳ décembre pour protester contre les milliards d’euros de subventions publiques que reçoit le secteur de l’enseignement supérieur privé lucratif grâce aux aides à l’apprentissage.",
-   "points_cles": [
-    "Centaines d’enseignants‑chercheurs ont envahi le campus",
-    "Galileo est le leader français de l’enseignement supérieur privé lucratif",
-    "Protestation contre les subventions publiques massives",
-    "Motif : aides à l’apprentissage"
-   ],
-   "mots_cles": [
-    "Galileo",
-    "enseignants‑chercheurs",
-    "subventions publiques",
-    "aides à l’apprentissage",
-    "campus",
-    "protestation"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d40f3887caca34fcb1da868496918422",
-   "titre": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-01T23:29",
-   "recap": "Le texte évoque la situation de la fonction publique où, malgré les difficultés salariales des agents, la logique de rassemblement semble prévaloir sur les rivalités électorales. Le scrutin des élections professionnelles prévu le 10 décembre est présenté comme déterminant et lourd d’enjeux.",
-   "points_cles": [
-    "Difficultés salariales des agents publics",
-    "Rassemblement plutôt que rivalités électorales",
-    "Scrutin du 10 décembre déterminant"
-   ],
-   "mots_cles": [
-    "fonction publique",
-    "agents publics",
-    "élections professionnelles",
-    "rassemblement",
-    "enjeux"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f646fe6c76cc2e9537ff08838858d294",
-   "titre": "L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/01/l-observatoire-des-inegalites-met-en-cause-la-responsabilite-des-politiques-publiques-dans-la-hausse-de-la-pauvrete-en-france_6817259_3224.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-01T23:28",
-   "recap": "L’Observatoire des inégalités publie son rapport bisannuel le 2 décembre. Il attribue la hausse de la pauvreté en France à plusieurs facteurs, notamment la démographie et la faible revalorisation, voire la diminution, des aides sociales. Le rapport souligne que ces politiques publiques contribuent à l’augmentation de la part de la population vivant sous le seuil de pauvreté.",
-   "points_cles": [
-    "Hausse de la pauvreté liée à la démographie",
-    "Faible revalorisation des aides sociales",
-    "Diminution possible des aides sociales",
-    "Rapport bisannuel publié le 2 décembre"
-   ],
-   "mots_cles": [
-    "Observatoire des inégalités",
-    "pauvreté",
-    "aides sociales",
-    "démographie",
-    "rapport bisannuel"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4860c95e501783fe83958a478d7f399c",
-   "titre": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-01T23:28",
-   "recap": "Le 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes selon le ministère de l’intérieur, et plus de 100 000 selon la CGT. Cette participation est en forte baisse par rapport au pic du 5 novembre, où entre 575 000 et 1,6 million de personnes avaient manifesté.",
-   "points_cles": [
-    "Mobilisation du 1ᵉʳ décembre",
-    "Participation estimée entre 48 000 et 100 000",
-    "Baisse par rapport au 5 novembre",
-    "Appel de l’intersyndicale de la fonction publique",
-    "Participation du privé"
-   ],
-   "mots_cles": [
-    "mobilisation",
-    "intersyndicale",
-    "fonction publique",
-    "salariés du privé",
-    "participation",
-    "baisse"
    ],
    "nature": "fait"
   }
