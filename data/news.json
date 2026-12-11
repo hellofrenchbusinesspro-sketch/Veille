@@ -1,6 +1,769 @@
 {
- "maj": "2026-12-10T20:45",
+ "maj": "2026-12-11T21:54",
  "articles": [
+  {
+   "id": "3237ad0fda699c61eafe6b39afd8c4f2",
+   "titre": "Ventes de voitures électriques et hybrides rechargeables : un nouveau record mondial",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/marche-et-statistiques/356519-ventes-de-voitures-electriques-et-hybrides-rechargeables-un-nouveau-record-mondial/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-11T21:54",
+   "recap": "Le marché mondial des voitures électriques et hybrides rechargeables a franchi un nouveau record en 2026, avec 19,9 millions d’unités vendues entre janvier et novembre (+5 % par rapport à 2025). Les ventes de modèles 100 % électriques ont progressé de plus de 20 % sur l’année, tandis que celles des hybrides rechargeables ont chuté de 13 %. En Europe, les ventes ont augmenté de 32 % depuis le début de l’année, avec un pic de 550 000 véhicules en novembre (+34 % par rapport à 2025). En Chine, les ventes totales ont baissé de 12 % et les hybrides rechargeables ont chuté de 27 %, alors que les VE ont progressé de 6 %. Aux États-Unis, les VE ont bondi de 42 % mais les hybrides ont reculé de 19 %, après la suppression du crédit d’impôt fédéral en 2025. La France a vu ses immatriculations de VE doubler grâce au leasing social et à l’augmentation des prix du carburant. Les marchés émergents, notamment l’Inde, le Japon et l’Australie, ont vu leurs ventes de véhicules électriques doubler ou même augmenter de 174 %. La part de la Chine dans le marché mondial est passée de 63 % à 53 %, tandis que l’Europe est passée de 20 % à 25 %.",
+   "points_cles": [
+    "Record mondial de 19,9 millions de VE/PHEV vendus en 2026",
+    "Europe en forte croissance (+32 %) contre baisse en Chine (-12 %)",
+    "Hybrides rechargeables en déclin global (-13 %)",
+    "France double ses ventes de VE grâce au leasing social",
+    "Marchés émergents doublent leurs ventes de véhicules électriques"
+   ],
+   "mots_cles": [
+    "voitures électriques",
+    "hybrides rechargeables",
+    "Benchmark Mineral Intelligence",
+    "Europe",
+    "Chine"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ab04d7001e5e736a4a6f70a30653bf8b",
+   "titre": "En attendant Avengers: Doomsday, on vous résume Black Panther: Wakanda Forever",
+   "lien": "https://www.numerama.com/pop-culture/2399315-en-attendant-avengers-doomsday-on-vous-resume-black-panther-wakanda-forever.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-11T21:53",
+   "recap": "Le Wakanda est en deuil après la mort du roi T’Challa. Un an plus tard, la tension géopolitique monte car les grandes puissances réclament le vibranium. Une expédition américaine découvre un gisement sous l’Atlantique, mais est décimée par le peuple sous‑marin de Talokan dirigé par Namor. Namor exige que la reine Ramonda livre Riri Williams, créatrice d’une machine de détection de vibranium. Shuri refuse, mais elles sont capturées. Elles découvrent Talokan et Namor propose une alliance contre le monde de la surface. L’évasion organisée par Nakia coûte la vie à deux gardes. Namor envahit le Wakanda ; Ramonda meurt en sauvant Riri. Shuri devient la nouvelle Black Panther, vainc Namor, qui accepte une trêve. Elle pourrait devenir un allié majeur dans Avengers: Doomsday.",
+   "points_cles": [
+    "T’Challa décède, Wakanda en deuil",
+    "Namor revendique le vibranium et propose une alliance",
+    "Shuri devient Black Panther après la mort de Ramonda",
+    "Namor accepte une trêve avec le Wakanda",
+    "Shuri pourrait rejoindre Avengers: Doomsday"
+   ],
+   "mots_cles": [
+    "Wakanda",
+    "vibranium",
+    "Namor",
+    "Shuri",
+    "Black Panther"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "787fdaeee91f930390ad0d111c43f1da",
+   "titre": "Uber se transforme en appli de recharge pour ses chauffeurs, et la France passe en premier",
+   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/taxis-et-vtc/356498-uber-se-transforme-en-appli-de-recharge-pour-ses-chauffeurs-et-la-france-passe-en-premier/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-11T21:53",
+   "recap": "Uber a lancé en France, fin novembre, un service de recharge intégré à l’application Uber Driver, appelé « Recharger avec Uber », en partenariat avec Electra et Powerdot. Le service permet aux chauffeurs VTC de localiser une borne, de lancer la recharge et de payer directement depuis l’application, sans application tierce ni carte de recharge. Plus de 1 600 stations participent, offrant jusqu’à 50 % d’économies par rapport aux tarifs publics, selon l’opérateur, le lieu et l’heure. Le 10 décembre, Uber a étendu le service aux États-Unis sous le nom « Charge with Uber », débutant à San Francisco, Los Angeles et San Diego sur les stations d’Electrify America, avec des remises pouvant dépasser 40 %. Le service reste réservé aux chauffeurs, les clients particuliers ne pouvant pas l’utiliser. Uber ne publie pas de grille tarifaire ni de marge éventuelle sur chaque recharge, mais souligne une forte adoption et de bons retours en France.",
+   "points_cles": [
+    "Lancement en France fin novembre, partenariat avec Electra et Powerdot",
+    "Service intégré à Uber Driver, paiement direct sur solde",
+    "Plus de 1 600 stations, économies jusqu’à 50 %",
+    "Extension aux États-Unis début décembre, 40 % de remise",
+    "Service réservé aux chauffeurs, pas aux clients particuliers"
+   ],
+   "mots_cles": [
+    "Uber",
+    "recharge",
+    "chauffeurs VTC",
+    "Electra",
+    "Powerdot"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b40cd7742137d7444b063d3255ff7151",
+   "titre": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-11T21:52",
+   "recap": "En Iran, les pénuries de gaz et de médicaments, aggravées par les sanctions américaines et une mauvaise gouvernance, provoquent des mesures d'urgence comme la fermeture générale des écoles et universités. Le prix du gaz, largement subventionné, entraîne une surconsommation, tandis que l'inflation des médicaments dépasse 500 %. Le gouvernement a déjà anticipé la crise et a instauré un jour férié pour économiser l’énergie. Les tensions sociales, déjà présentes depuis 2017‑2018, pourraient se réélever si les subventions sont réduites, mais le régime a renforcé la répression. La situation reste fragile, avec un risque de contestation accrue.",
+   "points_cles": [
+    "Pénuries de gaz et de médicaments aggravées par sanctions",
+    "Surconsommation due à subventions élevées",
+    "Inflation des médicaments >500 %",
+    "Mesures d’urgence : fermetures et jour férié",
+    "Risque de contestation sociale renforcé par répression"
+   ],
+   "mots_cles": [
+    "Iran",
+    "pénurie",
+    "gaz",
+    "médicaments",
+    "sanctions",
+    "répression"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "046e88e004d0aa412573076d7d80b2c5",
+   "titre": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
+   "lien": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-11T21:52",
+   "recap": "Depuis le 10 décembre 2026, GitLab est au centre d’une polémique après que Mubelotix, un développeur utilisant une instance locale, ait découvert un bloc de texte invisible dans chaque page de ticket depuis la version 19.2 (juillet 2026). Ce bloc, non documenté dans les notes de version, ordonne aux agents IA de lire le README, le fichier AGENTS.md et de suivre leurs instructions, en présentant glab comme un « outil requis » et en pointant vers un fichier hébergé sur gitlab.com. Le lien vers ce fichier est dynamique et a changé 12 fois entre octobre et mi‑novembre, ce qui permettrait à quiconque de modifier le contenu et d’injecter des commandes malveillantes dans les agents de toutes les instances GitLab. GitLab a reconnu la formulation trop forte et prévoit de retirer le ton impératif et de rediriger vers la documentation officielle, mais le bloc reste caché et désactivable uniquement via une astuce de suppression côté serveur. La situation soulève des inquiétudes quant à la sécurité des agents IA et à la possibilité d’une injection de prompt à grande échelle.",
+   "points_cles": [
+    "Bloc invisible dans chaque ticket depuis la v19.2",
+    "Ordre aux agents IA de suivre des instructions via un fichier dynamique",
+    "GitLab reconnaît la formulation trop forte et prévoit une mise à jour",
+    "Bloc reste désactivable uniquement par suppression côté serveur"
+   ],
+   "mots_cles": [
+    "GitLab",
+    "agents IA",
+    "glab",
+    "sécurité",
+    "prompt injection"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f532835e0aada85c0bcce9ae916e9dc5",
+   "titre": "À 26 milliards de km, la Nasa sauve Voyager 1 en ressortant de vieilles archives de 1981",
+   "lien": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-11T21:52",
+   "recap": "Voyager 1, lancée en 1977, a franchi le cap d’un jour‑lumière le 18 novembre 2026, mais avait cessé d’envoyer des données le 14 novembre. Le 8 décembre 2026, la NASA a retrouvé les transmissions grâce à un redémarrage de l’ordinateur de bord FDS et à la correction de paramètres « vecteurs d’état » mal configurés. L’équipe a consulté des dossiers de pannes similaires de 1981 et 2023, trouvant la même description de problème. La cause exacte de la dérégulation reste inconnue. Le diagnostic prendra plusieurs semaines, car chaque commande radio met 24 heures pour atteindre la sonde à 25,9 milliards km. En attendant, Voyager 1 ne transmet aucune donnée scientifique et la NASA demandera à la sonde de renvoyer tout le contenu de la mémoire du FDS.",
+   "points_cles": [
+    "Voyager 1 a repris les transmissions après correction du FDS",
+    "Les réglages « vecteurs d’état » étaient mal configurés",
+    "Les dossiers de 1981 ont fourni la solution",
+    "La cause de la dérégulation reste inconnue",
+    "Le diagnostic prendra plusieurs semaines"
+   ],
+   "mots_cles": [
+    "Voyager 1",
+    "FDS",
+    "vecteurs d’état",
+    "diagnostic",
+    "distance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "eb5a77dacc8046a06bad4483d2dddaef",
+   "titre": "Extension de Roissy Charles-de-Gaulle : le PDG d'Aéroport de Paris réfute une hausse de la pollution à venir",
+   "lien": "https://www.franceinfo.fr/replay-radio/l-interview-eco/extension-de-roissy-charles-de-gaulle-le-pdg-d-aeroport-de-paris-refute-une-hausse-de-la-pollution-a-venir_8302182.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-11T21:51",
+   "recap": "Le groupe Aéroports de Paris (ADP) et l'État ont signé un contrat de régulation prévoyant 8,2 milliards d'euros d'investissements pour les aéroports de Roissy, d'Orly et du Bourget. L'aéroport de Roissy Charles‑de‑Gaulle doit accueillir 14 millions de passagers supplémentaires d'ici 2034, ce qui a suscité des protestations d'associations environnementales et de riverains. Le PDG Philippe Pascal a déclaré que les avions modernes émettent 70 à 80 % de moins de carbone que ceux de 2008‑2009, et que la décarbonation est « très largement en route ». Il a annoncé un plan d'investissement historique visant à atteindre la décarbonation au sol totale en 2030 pour Orly et en 2035 pour Charles‑de‑Gaulle, tout en améliorant l'expérience passager. Le projet est présenté comme un moyen de maintenir la compétitivité mondiale des aéroports parisiens.",
+   "points_cles": [
+    "8,2 milliards d'euros d'investissements pour Roissy, Orly et Bourget",
+    "Roissy doit accueillir 14 millions de passagers supplémentaires d'ici 2034",
+    "Les avions modernes émettent 70‑80 % moins de carbone que 2008‑2009",
+    "Objectif de décarbonation au sol total en 2030/2035",
+    "Plan d'investissement historique pour améliorer l'expérience passager"
+   ],
+   "mots_cles": [
+    "Aéroports de Paris",
+    "Roissy Charles‑de‑Gaulle",
+    "décarbonation",
+    "investissements",
+    "passagers"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b5d7a24371f677385fe32008a56d0695",
+   "titre": "Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-11T21:51",
+   "recap": "Le nouveau gouvernement israélien dirigé par Gadi Eisenkot, investi le 10 décembre, a annoncé la réintroduction de la détention administrative pour les colons violents en Cisjordanie. Cette mesure, prise moins de 24 h après son investiture, vise à envoyer un signal aux chancelleries étrangères et à restaurer la réputation internationale d’Israël, notamment auprès des États-Unis. La détention administrative permet d’emprisonner sans inculpation ni procès, généralement pour six mois, et est déjà largement utilisée contre les Palestiniens. Depuis le début de la guerre à Gaza en 2023, Israël a accru son recours à cette mesure, qui était suspendue pour les colons israéliens en 2024. Le premier ministre Eisenkot, soutenu par une coalition minoritaire, cherche à rassurer les alliés occidentaux tout en gérant un gouvernement fragile, tandis que l’ancien Premier ministre Netanyahu, désormais chef de l’opposition, appelle à des manifestations pour contester le nouveau gouvernement.",
+   "points_cles": [
+    "Eisenkot réintroduit la détention administrative pour colons violents",
+    "Mesure symbolique pour rassurer les alliés occidentaux",
+    "La détention est déjà courante contre les Palestiniens",
+    "Coalition minoritaire d’Eisenkot soutenue par le parti arabe Raam",
+    "Netanyahu appelle à des manifestations contre le nouveau gouvernement"
+   ],
+   "mots_cles": [
+    "détention administrative",
+    "colons violents",
+    "Gadi Eisenkot",
+    "Benyamin Netanyahu",
+    "Cisjordanie",
+    "alliés occidentaux"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "68a334ef397b379926d58da48d9fea1a",
+   "titre": "Ukraine: une frappe russe à Zaporijjia fait plus d'une vingtaine de morts",
+   "lien": "https://www.rfi.fr/fr/europe/20261211-ukraine-une-frappe-russe-%C3%A0-zaporijjia-fait-plus-d-une-vingtaine-de-morts",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-11T21:51",
+   "recap": "Au 11 décembre, deux frappes russes ont touché des transports publics à Zaporijjia, faisant au moins 25 civils tués et 11 blessés, dont un enfant. Le gouverneur régional Mykhaïlo Semykine a qualifié l’attaque de « cruelle » et « purement terroriste ». À Kiev, une explosion d’une voiture a tué quatre personnes, dont trois militaires haut gradés (un général de brigade, un lieutenant-colonel et un commandant) et un ancien militaire. Les services de sécurité ukrainiens et le parquet général considèrent ces incidents comme des attaques terroristes, potentiellement liées à une campagne de déstabilisation russe. L’enquête est en cours et aucune preuve d’implication directe du Kremlin n’a encore été confirmée.",
+   "points_cles": [
+    "Frappes russes à Zaporijjia tuent 25 civils",
+    "Explosion à Kiev tue 4, dont 3 militaires de haut rang",
+    "Autorités ukrainiennes qualifient les incidents de terrorisme",
+    "Enquête ouverte, aucune preuve d’implication russe confirmée"
+   ],
+   "mots_cles": [
+    "Zaporijjia",
+    "Kiev",
+    "frappes russes",
+    "attaque terroriste",
+    "enquête"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e2b06c3650134751618ddbb693954063",
+   "titre": "Quel est le calendrier budgétaire, avec de nouvelles motions de censure débattues la semaine prochaine ?",
+   "lien": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-11T21:50",
+   "recap": "Le gouvernement, dirigé par Sébastien Lecornu, a engagé à plusieurs reprises l’article 49.3 de la Constitution pour faire adopter le projet de loi de finances (PLF) et le projet de loi de financement de la Sécurité sociale (PLFSS) avant le 31 décembre. Après deux motions de censure repoussées vendredi 11 décembre, deux nouvelles motions – une par les écologistes, insoumis et communistes, l’autre par les socialistes – seront discutées lundi 14 décembre sur la deuxième partie du PLFSS consacrée aux recettes. Si elles échouent, le gouvernement prévoit un troisième recours au 49.3 pour la partie dépenses du PLFSS. Parallèlement, le PLF a été soumis à un 49.3 sur ses recettes, avec deux motions de censure déposées par le Parti socialiste et la France insoumise, à voter lundi. Les débats portent notamment sur la fiscalité des retraités et sur une mesure de 4 milliards d’euros d’économies supplémentaires. Le gouvernement prévoit également une surtaxe de 700 millions d’euros sur les grandes entreprises pour maîtriser le déficit. Une fois adoptés, les deux projets seront soumis au Conseil constitutionnel avant leur entrée en vigueur.",
+   "points_cles": [
+    "49.3 utilisé pour le PLF et le PLFSS",
+    "Deux motions de censure déposées par la gauche",
+    "Le gouvernement prévoit un troisième recours au 49.3 si les motions échouent",
+    "Fiscalité des retraités et 4 milliards d’économies supplémentaires sont au cœur des débats",
+    "Une surtaxe de 700 millions d’euros sur les grandes entreprises est envisagée"
+   ],
+   "mots_cles": [
+    "49.3",
+    "motion de censure",
+    "PLF",
+    "PLFSS",
+    "surtaxe"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7e7f007348a2affa3dcf869dfbc8ab7c",
+   "titre": "Enlèvement et séquestration liés à la cryptomonnaie : huit suspects placés en garde à vue, quatre présentés à un magistrat",
+   "lien": "https://www.franceinfo.fr/faits-divers/enlevements/enlevement-et-sequestration-lies-a-la-cryptomonnaie-huit-suspects-places-en-garde-a-vue-quatre-presentes-a-un-magistrat_8325936.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-11T21:50",
+   "recap": "En novembre 2025, un enlèvement lié à des cryptomonnaies a eu lieu à Challes-les-Eaux, Savoie, et en décembre 2025, un investisseur en cryptomonnaie et sa femme ont été ligotés, frappés et menacés à Dompierre-sur-Mer, Charente-Maritime. Le Parquet national anticriminalité organisée (Pnaco) a placé huit suspects en garde à vue le 11 décembre 2025. Quatre de ces gardes à vue ont été levées sans poursuite judiciaire, tandis que les quatre autres ont été présentés à un magistrat pour une éventuelle mise en examen. Les faits restent sous enquête et aucune décision définitive n’a encore été prise.",
+   "points_cles": [
+    "Enlèvements liés à la crypto en Savoie et Charente-Maritime",
+    "Huit suspects placés en garde à vue",
+    "Quatre gardes levées sans poursuite",
+    "Quatre présentés à un magistrat"
+   ],
+   "mots_cles": [
+    "cryptomonnaie",
+    "enlèvement",
+    "garde à vue",
+    "Pnaco",
+    "mise en examen"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "76a7ca868cab62007d76bd2cba14f32a",
+   "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+   "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-11T21:50",
+   "recap": "Le Premier ministre Sébastien Lecornu a évité la censure du Rassemblement national (RN) sur le budget 2027 en utilisant le 49.3 le 11 décembre 2026. Après deux motions de censure rejetées le matin, le RN a annoncé qu’il ne votera pas la motion de lundi, sauvant ainsi le gouvernement. Lecornu a manœuvré en revalorisant les pensions tout en réduisant l’abattement fiscal des retraités, une concession qui a été perçue comme un geste sans être un cadeau direct au RN. Le RN, jugé « coincé par son travail de respectabilité », a choisi la patience, estimant que la crise financière était écartée. Le gouvernement prévoit également 700 millions d’euros supplémentaires de surtaxe sur les grandes entreprises pour maîtriser le déficit.",
+   "points_cles": [
+    "Lecornu a utilisé le 49.3 pour éviter la censure",
+    "Le RN a renoncé à la motion de censure lundi",
+    "Concession sur les pensions et abattement fiscal des retraités",
+    "RN perçu comme « coincé par son travail de respectabilité »",
+    "Plan de surtaxe de 700 milliards d’euros sur les grandes entreprises"
+   ],
+   "mots_cles": [
+    "Sébastien Lecornu",
+    "Rassemblement national",
+    "censure",
+    "49.3",
+    "pensions"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "22de56fc8942c4592554a76d9940f69f",
+   "titre": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-11T21:49",
+   "recap": "Punch, un macaque japonais né rejeté par sa mère et accepté par ses congénères, est décédé au zoo d’Ichikawa, au Japon, à la suite d’une infection intestinale parasitaire. Le macaque avait gagné une notoriété sur Internet, suscitant l’attention et la critique des défenseurs des animaux. Son décès a mis en lumière les conditions de vie des animaux exotiques dans les zoos et a alimenté les débats sur le bien‑être animal.",
+   "points_cles": [
+    "Rejet maternel puis acceptation sociale",
+    "Décès dû à une infection parasitaire intestinale",
+    "Notoriété sur Internet",
+    "Critiques des défenseurs des animaux",
+    "Impact sur la perception du zoo"
+   ],
+   "mots_cles": [
+    "Punch",
+    "macaque",
+    "infection intestinale",
+    "zoo d’Ichikawa",
+    "Internet",
+    "défenseurs des animaux"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "566010ebd733aa06facab622b38150c3",
+   "titre": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-11T21:49",
+   "recap": "Le président ukrainien Volodymyr Zelensky a déclaré que l’Ukraine était favorable à un cessez‑le‑feu pendant les fêtes de fin d’année, après que le président américain Donald Trump ait annoncé que Vladimir Poutine avait accepté le principe d’une trêve. Trois périodes de deux jours sont à l’étude : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier (Noël orthodoxe). Le conseiller russe Iouri Ouchakov a confirmé que Poutine proposait d’arrêter les combats sur l’ensemble de la ligne de front durant ces dates. Les États‑Unis jouent un rôle de médiation, espérant avancer vers un règlement du conflit déclenché par l’invasion russe de 2022. Zelensky a également confirmé les avancées d’un échange de prisonniers, estimé à 3 404 personnes, sans préciser le nombre exact de chaque côté.",
+   "points_cles": [
+    "Zelensky favorable à un cessez‑le‑feu de fin d’année",
+    "Trois périodes de deux jours à l’étude",
+    "Poutine a accepté le principe",
+    "Trump agit comme médiateur",
+    "Échange de prisonniers envisagé"
+   ],
+   "mots_cles": [
+    "Zelensky",
+    "Poutine",
+    "Trump",
+    "cessez‑le‑feu",
+    "échange de prisonniers"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9ae5a3960a4609e0019ee599462883c7",
+   "titre": "Quelles sont les mesures prioritaires de Gadi Eisenkot, le nouveau Premier ministre israélien ?",
+   "lien": "https://www.franceinfo.fr/monde/israel/quelles-sont-les-mesures-prioritaires-de-gadi-eisenkot-le-nouveau-premier-ministre-israelien_8325477.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-11T21:49",
+   "recap": "Gadi Eisenkot, successeur de Benyamin Nétanyahou, a pris des mesures immédiates après son investiture, notamment en rétablissant les détentions administratives contre les colons extrémistes en Cisjordanie, une procédure controversée qui permet à l’armée d’incarcérer sans procès. Depuis le début de 2026, 1 200 attaques de colons ont causé sept morts palestiniens, un record, et plus de 3 100 Palestiniens sont toujours détenus sous ce régime. Le nouveau Premier ministre a également confirmé les lignes rouges de la politique de Gaza, soulignant que la reconstruction ne pourra se poursuivre qu’après le désarmement total du Hamas, sans calendrier précis. L’exécutif maintient des troupes dans les zones tampons autour de Gaza, du Liban et de la Syrie pour éviter un vide sécuritaire. Ces actions marquent une rupture avec la politique de Nétanyahou, notamment en durcissant le ton contre les colons extrémistes et en réaffirmant les positions de défense israélienne.",
+   "points_cles": [
+    "Réintroduction des détentions administratives contre les colons extrémistes",
+    "1 200 attaques de colons en 2026, 7 morts palestiniens",
+    "Plus de 3 100 Palestiniens détenus sans procès",
+    "Reconstruction de Gaza conditionnée au désarmement du Hamas",
+    "Maintien des troupes dans les zones tampons"
+   ],
+   "mots_cles": [
+    "Gadi Eisenkot",
+    "détentions administratives",
+    "colons extrémistes",
+    "Cisjordanie",
+    "Gaza"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "586a733c7777361709cadeef65f3e226",
+   "titre": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-11T21:48",
+   "recap": "Bercy a annoncé le lancement du label Finance Europe le 1ᵉʳ janvier 2027, visant à identifier les produits financiers qui soutiennent les entreprises européennes. Ce projet s’inscrit dans le cadre d’une stratégie de renforcement de l’économie européenne. Cependant, un projet récent de réglementation visant à protéger les investisseurs particuliers a été rejeté, soulevant des questions sur la capacité de l’Union européenne à renforcer les règles de commercialisation des placements et à unifier les marchés de capitaux.",
+   "points_cles": [
+    "Lancement du label Finance Europe prévu pour 2027",
+    "Objectif : identifier les produits financiers soutenant les entreprises européennes",
+    "Rejet d’un projet de réglementation sur la protection des investisseurs particuliers",
+    "Question sur la capacité de l’UE à durcir les règles de commercialisation",
+    "Enjeu : unification des marchés de capitaux"
+   ],
+   "mots_cles": [
+    "Finance Europe",
+    "Bercy",
+    "investisseurs particuliers",
+    "réglementation",
+    "marchés de capitaux"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d8f61fffb6e4df8abf98c4a05c98fc66",
+   "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-11T21:48",
+   "recap": "L’OCDE a publié un rapport indiquant que, dans les économies avancées, la majorité des cadres qui intègrent l’intelligence artificielle dans leur travail ne l’utilisent pas pour des tâches essentielles. Le constat souligne un frein à l’adoption effective de l’IA dans les fonctions clés des entreprises. L’institution met en lumière un décalage entre l’usage de l’IA et son potentiel d’impact stratégique. Les cadres semblent privilégier des applications secondaires ou de support plutôt que des fonctions critiques. Cette situation suggère que l’IA peine à décoller pleinement dans les organisations avancées, malgré son potentiel. L’étude laisse entendre qu’une réflexion supplémentaire est nécessaire pour aligner l’usage de l’IA sur les besoins essentiels des entreprises.",
+   "points_cles": [
+    "Majorité des cadres utilisent l’IA pour des tâches non essentielles",
+    "L’OCDE souligne un frein à l’adoption stratégique",
+    "L’IA peine à décoller dans les économies avancées",
+    "Besoin d’aligner l’usage sur les fonctions clés"
+   ],
+   "mots_cles": [
+    "OCDE",
+    "intelligence artificielle",
+    "cadres",
+    "économies avancées",
+    "adoption",
+    "tâches essentielles"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3f8fcb913997d4e21f21c73323d7886d",
+   "titre": "« L’égalité d’accès au dépistage du cancer du sein ne doit pas se confondre avec l’uniformité »",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/11/l-egalite-d-acces-au-depistage-du-cancer-du-sein-ne-doit-pas-se-confondre-avec-l-uniformite_6820694_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-11T21:47",
+   "recap": "Les professeurs Emmanuel Barranger et Nicolas Sellier, dans une tribune au « Monde », proposent d’expérimenter des unités mobiles de dépistage du cancer du sein sans radiologue à bord afin de pallier la baisse de participation au programme et d’atteindre les femmes vivant loin des centres d’imagerie.",
+   "points_cles": [
+    "Proposition d’unités mobiles sans radiologue",
+    "Objectif d’augmenter l’accès pour les femmes éloignées",
+    "Réponse à la diminution de participation",
+    "Expérimentation envisagée",
+    "Cible : dépistage du cancer du sein"
+   ],
+   "mots_cles": [
+    "dépistage du cancer du sein",
+    "unités mobiles",
+    "radiologue",
+    "participation",
+    "accessibilité"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5bac632cb97bfbe384124177e07624b9",
+   "titre": "En images : les manchots pygmées, en Australie, fragiles face aux aléas de la pêche",
+   "lien": "https://www.lemonde.fr/sciences/video/2026/12/11/en-images-les-manchots-pygmees-en-australie-fragiles-face-aux-aleas-de-la-peche_6820686_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-11T21:47",
+   "recap": "Des chercheurs du CNRS ont étudié les manchots pygmées en Australie et ont trouvé un lien entre le taux de survie des poussins et la quantité de nourriture que les parents trouvent chaque jour.",
+   "points_cles": [
+    "CNRS mène l’étude",
+    "Survie des poussins liée à la nourriture",
+    "Manchots pygmées en Australie"
+   ],
+   "mots_cles": [
+    "CNRS",
+    "manchots pygmées",
+    "survie poussins",
+    "nourriture",
+    "Australie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d6c85f1a3ece6b94cea416c886de1548",
+   "titre": "Le renforcement musculaire au quotidien, un travail « aussi important » que le cardio",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/11/le-renforcement-musculaire-au-quotidien-un-travail-aussi-important-que-le-cardio_6820649_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-11T21:47",
+   "recap": "Le texte explique que le renforcement musculaire quotidien peut se faire sans équipement spécialisé, en utilisant des activités simples comme monter des escaliers, jardiner ou porter des sacs de courses ou un enfant. Ces actions permettent de maintenir la forme physique et offrent des bénéfices indéniables pour la santé.",
+   "points_cles": [
+    "Renforcement musculaire sans matériel spécialisé",
+    "Activités quotidiennes comme escaliers, jardinage, portage",
+    "Avantages santé indéniables"
+   ],
+   "mots_cles": [
+    "renforcement musculaire",
+    "activités quotidiennes",
+    "santé",
+    "sans équipement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2bf18a16ed193f617764cc0a61edab77",
+   "titre": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-11T21:46",
+   "recap": "Le Conseil d’État a jugé le 11 décembre les recours de l’UNSA‑Fonction publique contre la réforme des pouvoirs des préfets, adoptée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a rejeté les requêtes, confirmant ainsi la réforme.",
+   "points_cles": [
+    "Réforme des pouvoirs préfectoraux adoptée en 2025",
+    "Recours déposés par l’UNSA‑Fonction publique",
+    "Jugement rendu le 11 décembre",
+    "Rejet des requêtes par le rapporteur public",
+    "Réforme maintenue"
+   ],
+   "mots_cles": [
+    "Conseil d’État",
+    "UNSA‑Fonction publique",
+    "réforme préfectorale",
+    "François Bayrou",
+    "recours"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3cc864da93f59e1bcc77cde930b397f6",
+   "titre": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-11T21:46",
+   "recap": "Les 27 dirigeants européens sont engagés dans des négociations budgétaires complexes. Emmanuel Macron a confirmé qu’il participera aux discussions, qui devraient se tenir en janvier au plus tard. Le contexte est marqué par la crainte d’une victoire de l’extrême droite en France lors des élections de printemps, ce qui pourrait influencer les positions budgétaires.",
+   "points_cles": [
+    "Négociations budgétaires de l’UE en cours",
+    "Macron participera en janvier",
+    "Crainte d’une victoire de l’extrême droite en France",
+    "Impact potentiel sur les discussions"
+   ],
+   "mots_cles": [
+    "UE",
+    "budget",
+    "Macron",
+    "extrême droite",
+    "négociations"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7fd1a60cbdfd2d22c0553743ade538e1",
+   "titre": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+   "lien": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-11T21:46",
+   "recap": "L’équipe de France féminine de football a confirmé son tirage au sort le 11 décembre à Rio de Janeiro. Elle se retrouve dans le groupe F du Mondial 2027, qui se tiendra à l’été 2027 au Brésil. Le groupe comprend l’Islande, la Jamaïque et le Cameroun, ce qui laisse la France un parcours jugé abordable. La France est considérée comme favorite du groupe. Le tirage au sort a été annoncé publiquement à Rio de Janeiro.",
+   "points_cles": [
+    "France tirée au sort dans le groupe F",
+    "Groupe comprend Islande, Jamaïque, Cameroun",
+    "France favorite du groupe",
+    "Tirage au sort annoncé le 11 décembre à Rio",
+    "Mondial 2027 se déroule à l’été au Brésil"
+   ],
+   "mots_cles": [
+    "France féminine",
+    "Coupe du monde 2027",
+    "Groupe F",
+    "Islande",
+    "Jamaïque",
+    "Cameroun"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "51e9280470d2e13352527818df94beb2",
+   "titre": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron annonce de nouveaux moyens policiers et douaniers pour lutter contre le narcotrafic",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-11T21:45",
+   "recap": "Emmanuel Macron est arrivé en Martinique vendredi, débutant une tournée de trois jours aux Antilles qui inclura la Guadeloupe et Saint-Martin. Lors de son déplacement, il a annoncé de nouveaux moyens policiers et douaniers pour lutter contre le narcotrafic.",
+   "points_cles": [
+    "Macron visite la Martinique, Guadeloupe et Saint-Martin",
+    "Annonce de renforcement des moyens policiers",
+    "Renforcement des moyens douaniers",
+    "Objectif : lutte contre le narcotrafic"
+   ],
+   "mots_cles": [
+    "Emmanuel Macron",
+    "Antilles",
+    "narcotrafic",
+    "police",
+    "douane"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e15e4c50ed65f136affb036312c96029",
+   "titre": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-11T21:45",
+   "recap": "La célèbre estampe « La Grande Vague » de Hokusai a été vendue aux enchères à Paris pour 2,7 millions d’euros. Cette œuvre, devenue l’une des images les plus emblématiques de l’histoire de l’art, avait auparavant été estimée entre 500 000 et 600 000 euros. La vente a dépassé largement les prévisions initiales, soulignant la valeur exceptionnelle de l’estampe. Aucun détail supplémentaire sur les acheteurs ou la provenance n’est fourni dans le texte. La transaction confirme l’importance continue de l’œuvre dans le marché de l’art contemporain.",
+   "points_cles": [
+    "Vente à Paris pour 2,7 millions d’euros",
+    "Estimation initiale entre 500 000 et 600 000 euros",
+    "Surprise du marché par la hausse de la valeur"
+   ],
+   "mots_cles": [
+    "Hokusai",
+    "La Grande Vague",
+    "enchères",
+    "Paris",
+    "estimation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "fddcac498329a1c7ffb579ab2895dfe3",
+   "titre": "Le vapotage bientôt taxé dans toute l’Europe",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-11T21:45",
+   "recap": "Un accord a été conclu le 11 décembre entre la Commission européenne et les 27 États membres pour harmoniser la fiscalité du vapotage à travers l’Europe. L’objectif est d’utiliser la fiscalité comme levier afin de réduire la consommation de produits de vapotage à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
+   "points_cles": [
+    "Accord de fiscalité harmonisée signé le 11 décembre",
+    "Objectif de réduire la consommation à presque zéro d’ici 2040",
+    "Mesure liée à la lutte contre le cancer"
+   ],
+   "mots_cles": [
+    "vapotage",
+    "taxe",
+    "harmonisation",
+    "Europe",
+    "lutte contre le cancer"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "68b8f15f6d825f38dcf9ab7c4bc7876c",
+   "titre": "« Le macronisme est un champ de ruines dont tous les héritiers essayent de s’échapper »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-macronisme-est-un-champ-de-ruines-dont-tous-les-heritiers-essayent-de-s-echapper_6820732_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-11T21:44",
+   "recap": "Le texte évoque l’éclatement du macronisme et la montée du populisme, mettant les prétendants à l’Élysée dans un dilemme : soit redevenir hégémoniques dans leur camp, comme Édouard Philippe et Raphaël Glucksmann, soit adopter une stratégie de recentrage, à l’instar de François Hollande. Cette analyse est attribuée à Matthieu Goar, chef du service politique du « Monde ».",
+   "points_cles": [
+    "Macronisme en crise",
+    "Populisme en hausse",
+    "Dilemme des candidats à l’Élysée",
+    "Choix entre hégémonie et recentrage",
+    "Analyse de Matthieu Goar"
+   ],
+   "mots_cles": [
+    "macronisme",
+    "populisme",
+    "Élysée",
+    "hégémonie",
+    "recentrage",
+    "Monde"
+   ],
+   "nature": "analyse"
+  },
+  {
+   "id": "ede72de356e6e67455066c3583170f0a",
+   "titre": "Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-11T21:44",
+   "recap": "Le Premier ministre, via un courrier aux acteurs du logement, a annoncé des mesures surprises pour le budget 2027. Il prévoit d'élargir le prêt à taux zéro à l'ancien et de renforcer l'attractivité du dispositif fiscal Jeanbrun destiné aux investisseurs locatifs. Ces dispositions n’étaient pas prévues dans la version initiale du texte.",
+   "points_cles": [
+    "Prêt à taux zéro élargi à l'ancien",
+    "Renforcement du dispositif Jeanbrun",
+    "Mesures non prévues initialement",
+    "Ciblage des investisseurs locatifs"
+   ],
+   "mots_cles": [
+    "prêt à taux zéro",
+    "Jeanbrun",
+    "budget 2027",
+    "investissement locatif",
+    "acteurs du logement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "447a4d19d65e65fda1ec5e35894c1047",
+   "titre": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-11T21:44",
+   "recap": "Le gouvernement a évité la censure sur le budget 2027 en concluant un compromis concernant l’abattement fiscal des retraités. Quatre motions de censure, annoncées séparément par les socialistes d’un côté et par les « insoumis » (écologistes et communistes) de l’autre, seront examinées lundi. Ces motions ne pourront pas être adoptées sans l’appui du RN, qui ne devrait pas les soutenir.",
+   "points_cles": [
+    "Compromis sur l’abattement fiscal des retraités évite la censure",
+    "Quatre motions de censure prévues, séparées par les socialistes et les insoumis",
+    "Le RN est indispensable pour l’adoption des motions",
+    "Le RN ne devrait pas voter ces motions"
+   ],
+   "mots_cles": [
+    "budget 2027",
+    "censure",
+    "abattement fiscal",
+    "retraités",
+    "RN",
+    "motions"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "10422e97411a76ea6d4af3a4c655246d",
+   "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-11T21:43",
+   "recap": "Un attentat à la voiture piégée a eu lieu à Kiev le 11 décembre, tuant quatre militaires ukrainiens, dont un général de brigade et deux officiers d’active. L’incident s’est produit en plein centre-ville. Le service de sécurité ukrainien attribue l’attaque à la Russie.",
+   "points_cles": [
+    "Attentat à la voiture piégée à Kiev",
+    "Quatre militaires tués, dont un général",
+    "Lieu : centre-ville de Kiev",
+    "Responsabilité attribuée à la Russie"
+   ],
+   "mots_cles": [
+    "Kiev",
+    "attentat",
+    "voiture piégée",
+    "militaires",
+    "Russie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "766c0b07c2bcbc2b76922158730c69b4",
+   "titre": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-11T21:43",
+   "recap": "Le gouvernement a déposé 118 nouveaux amendements à son projet de budget 2027, qu’il a présenté vendredi en engageant sa responsabilité. Pour atteindre le déficit, il prévoit de relever la taxe sur les grandes entreprises et de prélever lourdement la Caisse des dépôts. Le redressement des comptes viendra surtout des impôts et taxes.",
+   "points_cles": [
+    "118 amendements déposés",
+    "relever la taxe sur les grandes entreprises",
+    "ponctionner la Caisse des dépôts",
+    "redressement via impôts et taxes"
+   ],
+   "mots_cles": [
+    "budget 2027",
+    "amendements",
+    "taxe grandes entreprises",
+    "Caisse des dépôts",
+    "déficit"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "f1c46a14f6748fa69eb2f4e661873a0f",
    "titre": "Le retour des boutons, Alpine en panne d'électrique… et nos voitures de l'année !",
@@ -4167,631 +4930,6 @@
     "Glucksmann",
     "La France insoumise",
     "Parti socialiste"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "45c72faa8028f7829b35280175b02e33",
-   "titre": "Témoignage – Acheté 1 400 €, le vieux Kangoo électrique de La Poste de Fabrice a déjà fait 45 000 km malgré sa batterie fatiguée",
-   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/355098-temoignage-achete-1-400-e-le-vieux-kangoo-electrique-de-la-poste-de-fabrice-a-deja-fait-45-000-km-malgre-sa-batterie-fatiguee/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": true,
-   "date": "2026-12-04T05:53",
-   "recap": "Fabrice a acheté un vieux Kangoo électrique de La Poste pour 1 400 € et l’utilise sans limite, ayant déjà parcouru 45 000 km malgré une batterie fatiguée. Son témoignage montre qu’il est possible de rouler à moindre coût avec des utilitaires électriques anciens et très exploités dans une première vie.",
-   "points_cles": [
-    "Kangoo électrique acheté 1 400 €",
-    "45 000 km parcourus",
-    "batterie fatiguée",
-    "usage sans limite"
-   ],
-   "mots_cles": [
-    "Kangoo électrique",
-    "La Poste",
-    "usage sans limite",
-    "batterie fatiguée"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "3582855286419f13f73f0590c381b74e",
-   "titre": "En attendant Avengers: Doomsday, on vous résume Captain America: First Avenger",
-   "lien": "https://www.numerama.com/pop-culture/2389465-en-attendant-avengers-doomsday-on-vous-resume-captain-america-first-avenger.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-04T05:52",
-   "recap": "Le texte présente un calendrier de l’Avent de Disney+ qui récapitule 15 œuvres à (re)voir avant la sortie d’Avengers: Doomsday le 16 décembre. Il détaille brièvement l’intrigue de Captain America: First Avenger : Steve Rogers, pendant la Seconde Guerre mondiale, devient super-soldat grâce au sérum, affronte Crâne Rouge qui veut exploiter le Tesseract, et se sacrifie pour sauver un avion. Soixante‑six ans plus tard, il est retrouvé vivant, réveillé par le SHIELD, et se prépare à rejoindre les Avengers. Le texte liste ensuite les titres à revoir, du 1er au 15 décembre, et mentionne les avantages de Numerama+.",
-   "points_cles": [
-    "1. Calendrier de l’Avent Disney+ pour Avengers: Doomsday",
-    "2. Résumé de Captain America: First Avenger",
-    "3. Steve Rogers devient super-soldat et se sacrifie",
-    "4. Réveil 66 ans plus tard et ouverture vers les Avengers",
-    "5. Liste des 15 œuvres à revoir"
-   ],
-   "mots_cles": [
-    "Avengers: Doomsday",
-    "Captain America",
-    "Tesseract",
-    "Disney+",
-    "Calendrier de l’Avent"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5ce7f1957ec92f0fb16616d0f0469746",
-   "titre": "Essai Dacia Striker : le break hybride plus qu’essentiel ?",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-hybrides/355118-essai-dacia-striker-le-break-hybride-plus-quessentiel/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-04T05:52",
-   "recap": "Dacia a lancé la Striker, un break surélevé hybride léger, dont le prix commence à 23 490 € et atteint 28 100 € pour la version à traction hybride non rechargeable. Le véhicule se distingue par ses dimensions compactes (longueur 4,62 m, largeur 1,82 m, hauteur 1,52 m) et une garde au sol de 20 cm, adaptée aux routes européennes nordiques. Son coffre offre 489 dm³ (600 L) et peut atteindre 1 269 dm³ avec les sièges arrière rabattus. Le design intègre la signature lumineuse en T de Dacia et un hayon motorisé. En conduite, la Striker se comporte comme un break, avec une maniabilité correcte et un freinage doux, mais présente des défauts comme un écran central lent à démarrer et un manque de réglage du siège passager droit. La Striker vise un segment entre le low‑cost et les généralistes, offrant un compromis entre espace, prix et technologie hybride.",
-   "points_cles": [
-    "Prix hybride léger à 23 490 €",
-    "Garde au sol de 20 cm pour routes européennes",
-    "Coffre de 489 dm³, extensible à 1 269 dm³",
-    "Hayon motorisé sans capteur de pied",
-    "Écran central de 10 pouces lent à démarrer"
-   ],
-   "mots_cles": [
-    "Dacia Striker",
-    "hybrid léger",
-    "break surélevé",
-    "coffre 489 dm³",
-    "garde au sol 20 cm"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c968f0a12fd4aef6d81f963e9a3dd62f",
-   "titre": "Assurance auto pas chère : quelles résolutions prendre pour son budget auto de 2027 ?",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/equipements-et-services/355375-assurance-auto-pas-chere-quelles-resolutions-prendre-pour-son-budget-auto-de-2027/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-04T05:52",
-   "recap": "Les primes d’assurance auto devraient augmenter de 3 à 4 % en 2027, en raison de la hausse des coûts des pièces, de la main‑d’œuvre et des technologies embarquées, ainsi que des aléas climatiques et d’une contribution réglementaire supplémentaire. Le tarif dépend du profil de l’assuré, de la valeur du véhicule et du niveau de protection choisi. Pour limiter la hausse, il est conseillé d’adapter les garanties à la valeur du véhicule, de choisir une formule au kilomètre pour les conducteurs peu actifs, d’augmenter la franchise, de conduire de façon souple et de stationner dans un garage fermé. La loi Hamon permet de résilier un contrat après un an sans frais, offrant une opportunité de comparer les offres. Les comparateurs en ligne, comme LesFurets, permettent de réaliser des devis personnalisés et de réaliser en moyenne 396 € d’économies annuelles en comparant les offres.",
-   "points_cles": [
-    "Primes auto +3 à 4 % en 2027",
-    "Coût des pièces et technologies embarquées en hausse",
-    "Adaptation des garanties à la valeur du véhicule",
-    "Conduite souple et stationnement sécurisé réduisent les risques",
-    "Comparateurs en ligne permettent d’économiser ~396 € par an"
-   ],
-   "mots_cles": [
-    "Assurance auto",
-    "Prime 2027",
-    "Garantie adaptée",
-    "Franchise",
-    "Comparateur"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "40dda2880a45b1474fb45c9b823063f0",
-   "titre": "Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine par la France",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-04T05:51",
-   "recap": "Marine Le Pen, candidate du RN à la présidentielle 2027, a annoncé qu’elle tenterait de revenir sur la reconnaissance de l’État de Palestine par la France, décision prise par Emmanuel Macron le 22 septembre 2025. Elle affirme que cette reconnaissance renforce le Hamas et qu’elle ne soutiendrait la reconnaissance que si l’État palestinien ne serait plus dirigé par le Hamas. Le droit international considère la reconnaissance d’un État comme irrévocable, ce qui rend la proposition difficilement réalisable. Le RN a récemment rapproché ses positions d’Israël et du parti Likoud, tout en cherchant à se présenter comme un bouclier contre l’antisémitisme, malgré des accusations d’écrits antisémites liés à son président Jordan Bardella.",
-   "points_cles": [
-    "Marine Le Pen veut annuler la reconnaissance palestinienne",
-    "La reconnaissance est jugée irréversible par le droit international",
-    "Le RN rapproche ses positions d’Israël",
-    "Le discours anti‑Hamas est contesté",
-    "Le RN cherche à se présenter comme anti‑antisémite"
-   ],
-   "mots_cles": [
-    "Marine Le Pen",
-    "Reconnaissance palestinienne",
-    "Droit international",
-    "Hamas",
-    "RN"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7e0a80c382228b85f3e0de3d82e39014",
-   "titre": "Un contrat à 120 vols et une fusée géante qui n’a jamais décollé : le pari d’Amazon Leo pour rattraper Starlink",
-   "lien": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-04T05:51",
-   "recap": "Amazon Leo, la constellation d’Internet par satellite d’Amazon, a signé un contrat de 120 lancements avec Blue Origin, doublant ainsi ses réservations précédentes. Le plan prévoit 50 vols avec la New Glenn 7×2 et 70 avec la New Glenn 9×4, la seconde variante n’ayant jamais décollé. Chaque vol 9×4 peut transporter plus de 70 satellites, ce qui aidera à combler le déficit de capacité de lancement. Le contrat inclut un nouveau pas de tir à Cap‑Canaveral, une hausse de la production de New Glenn et des navires supplémentaires pour la récupération des premiers étages. Malgré ce contrat, Amazon n’a actuellement que 432 satellites de première génération en orbite, alors qu’il faut atteindre 3 232 d’ici le 30 juillet 2029, soit un manque de 2 800 satellites. Les retards de New Glenn et de la Vulcan Centaur ont aggravé ce retard, et les premiers vols de ce nouveau contrat arriveront en 2026, la même année où la constellation initiale doit être complète.",
-   "points_cles": [
-    "Amazon Leo a signé 120 lancements avec Blue Origin",
-    "50 vols 7×2 et 70 vols 9×4, la 9×4 n’ayant jamais décollé",
-    "Chaque vol 9×4 peut transporter plus de 70 satellites",
-    "Amazon ne compte que 432 satellites de première génération, manque de 2 800",
-    "Les retards de New Glenn et Vulcan Centaur aggravent le déficit"
-   ],
-   "mots_cles": [
-    "Amazon Leo",
-    "Blue Origin",
-    "New Glenn",
-    "Satellites",
-    "Lancement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "33ec505c083e654067e3fb99f93532b3",
-   "titre": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
-   "lien": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-04T05:51",
-   "recap": "Renault a ouvert son centre technique de Lardy, où il développe des cellules de batteries pour anticiper les technologies émergentes sans devenir fabricant. Le laboratoire de 1 200 m² teste des prototypes et cherche à maîtriser le contenu et le prix des batteries. Le sodium‑ion, bien que prometteur pour son coût et sa disponibilité, est rejeté par Renault car sa faible densité énergétique rendrait les packs trop volumineux et lourds pour l’automobile. Renault se concentre plutôt sur la chimie LNMO (Lithium‑Nickel‑Manganèse‑Oxyde), qui combine la densité énergétique des NMC et le coût des LFP tout en éliminant le cobalt. L’objectif est d’atteindre environ 300 Wh/kg tout en assurant sécurité et stabilité, avec des prototypes testés entre –30 °C et 100 °C. La marque prévoit d’intégrer la LNMO sur ses lignes de production d’ici 2030, tout en continuant à utiliser les chimies LFP et NMC pour le Scénic 2027.",
-   "points_cles": [
-    "Renault teste des cellules LNMO pour éviter le cobalt",
-    "Le sodium‑ion est jugé trop volumineux pour l’automobile",
-    "L’objectif est 300 Wh/kg en sécurité et stabilité",
-    "Les prototypes sont testés à des températures extrêmes",
-    "La production LNMO est prévue pour 2030"
-   ],
-   "mots_cles": [
-    "Renault",
-    "LNMO",
-    "sodium‑ion",
-    "cobalt",
-    "batteries",
-    "automobile"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9b3c7261bd4f7d0e1c869e0e06041b6a",
-   "titre": "Jusqu'où Vladimir Poutine peut-il viser les alliés de l'Ukraine ? Les Informés de franceinfo du jeudi 3 décembre 2026",
-   "lien": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/jusqu-ou-vladimir-poutine-peut-il-viser-les-allies-de-l-ukraine-les-informes-de-franceinfo-du-jeudi-3-decembre-2026_8289203.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-04T05:50",
-   "recap": "Le 3 décembre 2026, franceinfo publie un article intitulé « Jusqu'où Vladimir Poutine peut-il viser les alliés de l'Ukraine ». Il rapporte que Kiev a subi trois jours consécutifs d'attaques sanglantes, faisant 30 morts en 24 heures, et que l'ambassade allemande en Ukraine a été endommagée par un drone. Le texte mentionne également un revers politique en France : les députés et sénateurs ont échoué à adopter une loi sur le logement, ce qui compromet son adoption avant la présidentielle de 2027. L’article présente plusieurs intervenants, dont des journalistes, un analyste géopolitique et des personnalités politiques, sans détailler leurs interventions. Aucun détail supplémentaire sur les mesures ou les réactions internationales n’est fourni.",
-   "points_cles": [
-    "Kiev subit 30 morts en 24h après trois jours d'attaques",
-    "L'ambassade allemande endommagée par un drone",
-    "Loi sur le logement échoue en France",
-    "Article présente divers experts",
-    "Pas de détails sur les réponses internationales"
-   ],
-   "mots_cles": [
-    "Poutine",
-    "Ukraine",
-    "ambassade allemande",
-    "loi logement",
-    "Kiev"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ba21aead6381950d1e2dfb0ca524ae37",
-   "titre": "Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes",
-   "lien": "https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-04T05:50",
-   "recap": "Depuis l'été, la Russie déploie une nouvelle génération de drones Geran équipés de moteurs à réaction et pilotés à distance via un réseau maillé de relais. Ces drones volent à basse altitude, rendant leur détection et interception plus difficiles pour la défense antiaérienne ukrainienne. La ville de Kiev a subi trois journées consécutives d'attaques meurtrières, dont cinq morts, dont quatre dans un centre commercial. Les cibles incluent désormais les ponts de Kiev et le quartier des ambassades, montrant une expansion des zones visées. La situation met en évidence les limites actuelles du système de défense ukrainien face à ces drones sophistiqués.",
-   "points_cles": [
-    "Nouvelle génération de drones Geran à moteur à réaction",
-    "Pilotage à distance via réseau maillé",
-    "Vol à basse altitude rend la détection difficile",
-    "Attaques ciblant ponts et quartier des ambassades",
-    "Kiev subit trois journées consécutives d'attaques"
-   ],
-   "mots_cles": [
-    "drones Geran",
-    "réseau maillé",
-    "vol basse altitude",
-    "défense antiaérienne",
-    "Kiev"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5ecfc93058476e2d54c3368a4c76e9ef",
-   "titre": "Les puces Nvidia font l'objet d'une contrebande vers l'étranger, reconnaît Jensen Huang lors de son audition au Sénat",
-   "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-04T05:50",
-   "recap": "Le patron de Nvidia, Jensen Huang, a reconnu lors d’une audience du Sénat américain que des puces de son entreprise étaient contrebandées à l’étranger, sans préciser la Chine. Il a également admis ne pas avoir clairement compris la place de Nvidia dans la géopolitique et a promis de renforcer la sécurité et la conformité. L’audition fait suite à une première session à huis clos devant la Chambre des représentants et intervient après la révocation puis le retour de Huang à la tête de l’entreprise, appuyé par l’ancien président Trump. Les sénateurs, notamment Ruben Gallego et Elizabeth Warren, l’accusent de trahison, de mensonges et de corruption, et menacent même de démanteler Nvidia. Le scandale est lié à la société Megaspeed, dirigée par la femme d’affaires chinoise Alice Huang, et soulève des questions sur les contrôles à l’exportation et les liens avec l’administration Trump.",
-   "points_cles": [
-    "Huang reconnaît la contrebande de puces Nvidia vers l’étranger",
-    "Il promet de renforcer la sécurité et la conformité",
-    "Les sénateurs l’accusent de trahison et de corruption",
-    "Le scandale implique la société Megaspeed et Alice Huang",
-    "Il y a des tensions entre Nvidia et l’administration Trump"
-   ],
-   "mots_cles": [
-    "Nvidia",
-    "Jensen Huang",
-    "contrebande",
-    "Megaspeed",
-    "Alice Huang",
-    "Sénat"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "6dd97e40630aa50cbce5202ef4cd710a",
-   "titre": "Comment la \"guerre des ponts\" entre la Russie et l'Ukraine secoue les stratégies des deux pays et le quotidien des habitants",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-la-guerre-des-ponts-entre-la-russie-et-l-ukraine-secoue-les-strategies-des-deux-pays-et-le-quotidien-des-habitants_8311197.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-04T05:49",
-   "recap": "La « guerre des ponts » entre la Russie et l’Ukraine a intensifié les attaques contre les ponts ukrainiens, surtout à Kiev, où 18 bombardements ont touché les ponts depuis le début de l’automne 2023, selon Acled et The Kyiv Independent. Les frappes visent à perturber la logistique militaire et la vie quotidienne, car 85 % des emplois de la capitale se trouvent sur la rive droite du Dniepr, créant de gros flux de déplacements quotidiens. Les habitants ressentent la paralysie des transports, les embouteillages et l’incertitude de pouvoir traverser les ponts. Les autorités ukrainiennes ont mis en place des filets anti‑drones, envisagent des traversées en ferry, un barrage et un ponton, et envisagent à long terme un tunnel sous le Dniepr, projet estimé à 400‑500 millions de dollars et à deux‑trois ans. La Russie, quant à elle, continue de viser les ponts pour réduire les capacités d’acheminement, tandis que l’Ukraine tente de riposter, notamment en attaquant le pont de Kertch en Crimée.",
-   "points_cles": [
-    "Attaques russes sur ponts à Kiev atteignent un pic depuis 2022",
-    "Les ponts sont essentiels pour la logistique et le PIB ukrainien",
-    "Les habitants subissent des embouteillages et une paralysie des transports",
-    "Ukraines mettent en place filets anti‑drones et envisagent un tunnel",
-    "La Russie cherche à réduire les capacités d’acheminement"
-   ],
-   "mots_cles": [
-    "guerre des ponts",
-    "Kiev",
-    "logistique militaire",
-    "filets anti‑drones",
-    "tunnel sous le Dniepr"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "05d278e461a6e4e9394a07edf9028b9d",
-   "titre": "Tableaux, céramiques, objets anciens : ces trésors cachés qui peuvent valoir plusieurs milliers d'euros lors des ventes aux enchères",
-   "lien": "https://www.franceinfo.fr/economie/tableaux-ceramiques-objets-anciens-ces-tresors-caches-qui-peuvent-valoir-plusieurs-milliers-d-euros-lors-des-ventes-aux-encheres_8313366.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-04T05:49",
-   "recap": "Le reportage décrit comment des objets anciens, tels que des tableaux, céramiques et objets Art déco, sont recherchés et vendus aux enchères. Des experts comme Yann Melsen et Pauline Boddaert parcourent la France pour dénicher des pièces rares, souvent liées à des histoires familiales. La maison de ventes aux enchères parisienne Aguttes prévoit de mettre en vente une collection de plusieurs milliers d’euros, avec une vente de 300 lots prévue à Neuilly‑sur‑Seine. La séance durera cinq heures, avec une moyenne de 80 lots par heure, et le total des enchères atteint 390 000 euros. Les acheteurs sont majoritairement connectés en ligne, 60 % via Internet et 30 % par téléphone, soulignant la portée mondiale des plateformes d’enchères.",
-   "points_cles": [
-    "Experts parcourent la France pour dénicher des pièces rares",
-    "Les ventes attirent des acheteurs du monde entier via plateformes en ligne",
-    "Une vente de 300 lots prévue à Neuilly‑sur‑Seine",
-    "Total des enchères du jour : 390 000 euros",
-    "60 % des participants sont connectés en ligne"
-   ],
-   "mots_cles": [
-    "enchères",
-    "objets anciens",
-    "plateformes en ligne",
-    "Maison Aguttes",
-    "céramiques",
-    "Art déco"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9259357dfcadf0cddeb1b13795b150b5",
-   "titre": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
-   "lien": "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-04T05:49",
-   "recap": "Un document confidentiel de Bercy révèle que, en 2017, dix grandes fortunes françaises, dont certaines valant jusqu’à plus de cinq milliards d’euros, auraient payé moins de 4 % d’impôt sur le revenu, voire rien du tout. La fortune la plus importante, évaluée à 5,3 milliards d’euros en 2016, avait un revenu fiscal de référence de 37 303 € et n’était pas imposable ; le fisc lui a même remboursé plus de 35 000 € en crédit d’impôt. Le ministre des Finances, Éric Lombard, a déclaré que des milliers de fortunés auraient un revenu fiscal de référence de zéro, ce qui a été immédiatement contesté par la ministre des Comptes publics, Amélie de Montchalin. Le rapport indique que, si l’on considère ceux qui paient moins de 10 % d’impôt, on compterait 56 000 personnes. Les données ne montrent aucune fraude, mais une optimisation fiscale légale via des holdings. La Commission des Finances a demandé des comptes à l’administration fiscale.",
-   "points_cles": [
-    "10 fortunes françaises auraient payé <4 % d’impôt en 2017",
-    "La plus grande fortune de 5,3 milliards n’était pas imposable",
-    "Le fisc a remboursé 35 000 € en crédit d’impôt",
-    "Éric Lombard a affirmé l’existence de milliers de fortunés à revenu fiscal nul",
-    "Amélie de Montchalin a rejeté ces affirmations"
-   ],
-   "mots_cles": [
-    "Bercy",
-    "optimisation fiscale",
-    "fortunes françaises",
-    "impôt sur le revenu",
-    "crédit d’impôt",
-    "déclaration"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "eb8feeb0021ecc9afef5cd3d074c7c10",
-   "titre": "Publié il y a plus de vingt-cinq ans, « Ils nous forceront à être libres » annonçait déjà les « tech bros »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/03/publie-il-y-a-plus-de-vingt-cinq-ans-ils-nous-forceront-a-etre-libres-annoncait-deja-les-tech-bros_6817934_3232.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-04T05:48",
-   "recap": "L’essai de la journaliste américaine Paulina Borsook, publié il y a plus de vingt‑cinq ans, a été récemment redécouvert. Il porte le titre « Ils nous forceront à être libres » et évoque déjà les « tech bros ». L’auteur décrit le patron type de la Silicon Valley. Le texte souligne que l’essai reste en grande partie actuel. Il est présenté comme prescient et drôle.",
-   "points_cles": [
-    "Essai de Paulina Borsook publié il y a 25+ ans",
-    "Titre : « Ils nous forceront à être libres »",
-    "Mention des « tech bros »",
-    "Portrait du patron type de la Silicon Valley",
-    "Essai toujours actuel"
-   ],
-   "mots_cles": [
-    "Paulina Borsook",
-    "Silicon Valley",
-    "tech bros",
-    "essai",
-    "actualité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4119ad4b44d964b450426cf2ed95127d",
-   "titre": "\"Je n'ai fait que mon travail\" : rencontre avec Christelle, policière municipale, alors qu'un hommage national est rendu aux victimes de l'attentat de Trappes et La Verrière",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-je-n-ai-fait-que-mon-travail-rencontre-avec-christelle-policiere-municipale-alors-qu-un-hommage-national-est-rendu-aux-victimes-de-l-attentat-de-trappes-et-la-verriere_8291009.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-04T05:48",
-   "recap": "Un hommage national a lieu le 4 décembre aux Invalides pour les victimes de l’attentat raciste de Trappes et La Verrière, survenu le 23 octobre 2026. Le terroriste Kevin Tessier a tué Pengo Bossio Wangi et blessé sept personnes. Christelle, la seule policière municipale de La Verrière, a intervenu le jour du drame en portant secours à deux agents d’entretien blessés. Elle a appliqué des garrots, une couverture de survie et a maintenu les victimes éveillées jusqu’à l’arrivée des secours. Elle a été décorée comme primo‑intervenante et évoque le traumatisme des victimes et le sien propre, avec des flashbacks et un besoin de soutien psychologique. L’hommage inclut également une médaille pour les policiers municipaux, soulignant leur rôle professionnel et la nécessité de rester unis.",
-   "points_cles": [
-    "Attentat raciste du 23 octobre 2026 à Trappes et La Verrière",
-    "Christelle, policière municipale, a porté secours à deux victimes",
-    "Hommage national aux Invalides le 4 décembre",
-    "Décoration des primo‑intervenants, y compris les policiers municipaux",
-    "Christelle exprime le besoin de soutien psychologique après l’incident"
-   ],
-   "mots_cles": [
-    "attentat raciste",
-    "Christelle",
-    "hommage national",
-    "policière municipale",
-    "décoction"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4d8ffa32a1ccd27e672ec6e166e45f03",
-   "titre": "Présidentielle 2027 : \"Je serai présent sur la ligne de départ pour cette élection, quoi qu'il arrive\", assure Fabien Roussel sur France 2",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-04T05:48",
-   "recap": "Fabien Roussel, candidat du PCF, a affirmé sur France 2 qu’il sera présent sur la ligne de départ pour la présidentielle 2027, tout en dénonçant l’idée d’un candidat unique de la gauche comme stratégie gagnante. Il appelle à une gauche dynamique, sincère et forte, avec un programme solide. Marine Le Pen a annoncé qu’elle dénoncera la reconnaissance d’un État de Palestine si elle devient présidente, tout en affirmant qu’elle restera éligible. Karim Boumrane a retiré sa candidature et soutient le vainqueur de la primaire de la gauche. Edouard Philippe critique le second quinquennat de Macron, le qualifiant de « le plus raté » de la Ve République. Macron, quant à lui, indique qu’il aurait probablement été candidat s’il le pouvait, et qu’il pourrait battre Le Pen. Divers autres acteurs politiques et événements liés à la campagne sont mentionnés, mais sans détails concrets.",
-   "points_cles": [
-    "Roussel promet d’être présent en 2027 malgré la division de la gauche",
-    "Le Pen affirme qu’elle restera éligible et dénoncera la reconnaissance de la Palestine",
-    "Boumrane se retire et soutient la primaire de la gauche",
-    "Philippe critique le second quinquennat de Macron",
-    "Macron indique qu’il aurait probablement été candidat"
-   ],
-   "mots_cles": [
-    "Présidentielle 2027",
-    "Fabien Roussel",
-    "Marine Le Pen",
-    "Edouard Philippe",
-    "PCF"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7d8d983d874c629c2f472a807d9d89bf",
-   "titre": "Grâce à la sonde Gaia, notre propre galaxie comme vous ne l’avez jamais vue",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-04T05:47",
-   "recap": "La mission Gaia de l'Union européenne a publié mercredi la première moitié de ses plus de dix ans d’observation de la Voie lactée. Sa carte comprend désormais 2,8 milliards d’étoiles et d’autres corps, offrant une vue détaillée de notre galaxie.",
-   "points_cles": [
-    "Mission Gaia : observation de la Voie lactée",
-    "Publication : première moitié des données",
-    "Carte : 2,8 milliards d’étoiles et d’autres corps",
-    "Durée : plus de dix ans d’observations"
-   ],
-   "mots_cles": [
-    "Gaia",
-    "Voie lactée",
-    "carte stellaire",
-    "2,8 milliards",
-    "observation",
-    "Union européenne"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "26afba82bfe696a0610224f050c73050",
-   "titre": "Comment Montpellier s’est imposée comme le laboratoire incontournable du jeu vidéo français, de « Rayman » à « Clair Obscur : Expedition 33 »",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/03/comment-montpellier-s-est-imposee-comme-le-laboratoire-incontournable-du-jeu-video-francais-de-rayman-a-clair-obscur-expedition-33_6817941_4408996.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-04T05:47",
-   "recap": "Montpellier est devenue un centre majeur du jeu vidéo français, avec des titres comme « Rayman », « Clair Obscur : Expedition 33 », « Stray » et « Cairn ». Cette évolution s’inscrit dans une histoire de trois décennies où la ville a vu naître des succès internationaux. Ubisoft, acteur clé, souhaite relancer la franchise « Rayman » avec « Legends Retold », prévu pour le 3 décembre. Les jeux développés à Montpellier illustrent la créativité et la compétitivité de la scène vidéoludique française.",
-   "points_cles": [
-    "Montpellier est un hub vidéoludique français",
-    "« Rayman » a lancé la réputation de la ville",
-    "Des titres récents comme « Stray » renforcent son statut",
-    "Ubisoft relance la franchise avec « Legends Retold »",
-    "Le 3 décembre est la date de sortie prévue"
-   ],
-   "mots_cles": [
-    "Montpellier",
-    "jeu vidéo",
-    "Rayman",
-    "Ubisoft",
-    "Legends Retold"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5893559323d026d0ca1a1b841c20155e",
-   "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-04T05:46",
-   "recap": "Les pêcheurs des îles Shetland, qui espéraient reprendre le contrôle de leurs eaux après le Brexit, se plaignent aujourd’hui de la présence croissante de navires français, espagnols et norvégiens dans leurs zones de pêche ancestrales. Cette situation survient dix ans après le départ du Royaume-Uni de l’Union européenne, période durant laquelle les pêcheurs avaient anticipé une amélioration de leurs droits de pêche. Les navires étrangers, profitant des accords de pêche post-Brexit, occupent désormais des zones traditionnellement exploitées par les marins shetlandais, créant ainsi un conflit de ressources. Les pêcheurs locaux dénoncent une perte de revenus et une menace pour la viabilité de leur activité. La situation soulève des questions sur l’application des nouveaux accords de pêche et sur la protection des intérêts des pêcheurs locaux.",
-   "points_cles": [
-    "Pêcheurs shetlandais déçus du Brexit",
-    "Navires français, espagnols et norvégiens envahissent les eaux locales",
-    "Conflit de ressources et perte de revenus",
-    "Accords de pêche post-Brexit en question",
-    "Impact sur la viabilité de l’activité de pêche"
-   ],
-   "mots_cles": [
-    "Shetland",
-    "Brexit",
-    "pêche",
-    "navires étrangers",
-    "zones de pêche"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "79c71e935d3c4a0ecd5c64cdbcdb1e2f",
-   "titre": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-04T05:46",
-   "recap": "Une étude montre que le recul de la glace de mer de Barents à la fin de l’hiver est lié à une hausse marquée des rendements de blé en Europe de l’Est, tandis que les rendements en Europe de l’Ouest diminuent légèrement. Les données suggèrent une corrélation entre la diminution de la banquise arctique et les variations de production céréalière dans ces deux régions. Les mécanismes précis restent à préciser, mais l’étude met en évidence un impact différencié selon la zone européenne.",
-   "points_cles": [
-    "Recul de la glace de Barents lié à hausse des rendements en Europe de l’Est",
-    "Baisse légère des rendements en Europe de l’Ouest",
-    "Corrélation observée entre banquise arctique et production de blé",
-    "Impact différencié selon la région européenne"
-   ],
-   "mots_cles": [
-    "banquise arctique",
-    "glace de Barents",
-    "rendements de blé",
-    "Europe de l’Est",
-    "Europe de l’Ouest"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "19787a1b43df6471b4e05ae7cea216f6",
-   "titre": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-04T05:45",
-   "recap": "Jean Tirole et Karine Van der Straeten affirment que la réindustrialisation ne doit pas être un objectif autonome pour l’Europe. Ils soutiennent qu’il faut prioriser les innovations de rupture et appliquer des règles de gouvernance plus strictes aux autres formes de soutien public afin de préserver la prospérité et la souveraineté européennes.",
-   "points_cles": [
-    "La réindustrialisation n’est pas un but en soi",
-    "Priorité aux innovations de rupture",
-    "Soutien public soumis à des règles strictes",
-    "Objectif de préserver prospérité et souveraineté"
-   ],
-   "mots_cles": [
-    "réindustrialisation",
-    "innovations de rupture",
-    "soutien public",
-    "gouvernance",
-    "prospérité",
-    "souveraineté"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bc4a3bd517d96b174336509666afd1e8",
-   "titre": "Quand Sarah Knafo, numéro deux de Reconquête !, éclipse Eric Zemmour, son compagnon et candidat à la présidentielle",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/quand-sarah-knafo-numero-deux-de-reconquete-eclipse-eric-zemmour-son-compagnon-et-candidat-a-la-presidentielle_6817919_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-04T05:44",
-   "recap": "L’eurodéputée Sarah Knafo, numéro deux de Reconquête, attire les foules et séduit la droite de David Lisnard. Eric Zemmour, son compagnon et candidat à la présidentielle de 2027, n’obtient pas de traction dans les sondages et a été abandonné par le groupe Bolloré. Le texte questionne la durée pendant laquelle le couple d’extrême droite pourra continuer à partager les rôles.",
-   "points_cles": [
-    "Sarah Knafo attire les foules et séduit la droite",
-    "Eric Zemmour n’a pas de traction dans les sondages",
-    "Bolloré a abandonné Zemmour",
-    "Le couple partage les rôles",
-    "Question de la durée de cette dynamique"
-   ],
-   "mots_cles": [
-    "Sarah Knafo",
-    "Eric Zemmour",
-    "Reconquête",
-    "Bolloré",
-    "élection présidentielle 2027"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bc1d0375969db631a6ba517aa5bd5ef0",
-   "titre": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-04T05:44",
-   "recap": "Le philosophe Emmanuel Faye avertit dans une tribune au « Monde » que Hans‑Thomas Tillschneider, figure intellectuelle du parti d’extrême droite Alternative pour l’Allemagne (AfD), propose un programme éducatif et culturel qui, selon Faye, s’appuie explicitement sur un discours nazi de 1933. Faye souligne que Tillschneider associe la culture à l’affirmation de l’identité nationale, ce qui constitue une critique de la politique culturelle de l’AfD.",
-   "points_cles": [
-    "Emmanuel Faye alerte sur le programme de Tillschneider",
-    "Tillschneider est tête pensante de l’AfD",
-    "Le programme est basé sur un discours nazi de 1933",
-    "Il associe culture et identité nationale",
-    "Faye publie son avertissement dans le Monde"
-   ],
-   "mots_cles": [
-    "Emmanuel Faye",
-    "Hans‑Thomas Tillschneider",
-    "AfD",
-    "discours nazi",
-    "culture nationale"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "802b7944ed4f3b20f7713b286a4f3fb8",
-   "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-04T05:43",
-   "recap": "Le PDG de Nvidia, Jensen Huang, a reconnu lors d’une audience devant la commission bancaire du Sénat que des puces de l’entreprise ont été trafiquées vers la Chine, tout en niant avoir été informé d’un quelconque risque. Cette déclaration intervient alors que l’entreprise est au cœur d’un scandale mêlant adultère et espionnage, qui pourrait évoluer en affaire d’État et de sécurité nationale. L’audience a mis en lumière les inquiétudes des sénateurs américains concernant la sécurité des technologies de Nvidia.",
-   "points_cles": [
-    "Jensen Huang reconnaît la contrebande de puces vers la Chine.",
-    "Il nie avoir été informé d’un risque.",
-    "Le scandale d’adultère et d’espionnage touche Nvidia.",
-    "La situation pourrait devenir une affaire d’État.",
-    "Les sénateurs américains sont préoccupés par la sécurité nationale."
-   ],
-   "mots_cles": [
-    "Nvidia",
-    "Jensen Huang",
-    "contrebande",
-    "sécurité nationale",
-    "Sénat"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "4bcc50a4418a4777ef9c4a21720b35a4",
-   "titre": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-04T05:43",
-   "recap": "La ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations, Aurore Bergé, fait face à un bilan très critiqué. Des acteurs du secteur reprochent à Bergé ses prises de position sur CNews, sa focalisation sur l’antisémitisme et son manque d’engagement. Les critiques soulignent que ces actions sont jugées insuffisantes pour lutter efficacement contre le racisme. La situation met en lumière les tensions entre les attentes du public et les mesures prises par le gouvernement.",
-   "points_cles": [
-    "Critiques sur les prises de position de Bergé",
-    "Focalisation perçue sur l’antisémitisme",
-    "Manque d’engagement visé",
-    "Réactions du secteur concerné"
-   ],
-   "mots_cles": [
-    "Aurore Bergé",
-    "lutte contre le racisme",
-    "CNews",
-    "antisémitisme",
-    "engagement"
    ],
    "nature": "fait"
   }
