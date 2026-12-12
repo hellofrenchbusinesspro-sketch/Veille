@@ -1,6 +1,676 @@
 {
- "maj": "2026-12-11T21:54",
+ "maj": "2026-12-12T20:35",
  "articles": [
+  {
+   "id": "e9f251ede19c1a9eae827c8928da97e9",
+   "titre": "Chiffres de vente & immatriculations de voitures électriques en France",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/guides-et-conseils/guide-voiture-electrique/4083-chiffres-vente-immatriculations-france/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-12T20:35",
+   "recap": "Le texte présente les immatriculations de voitures électriques neuves en France de 2010 à 2026, avec un démarrage très faible (184 en 2010) et une forte croissance jusqu'à plus de 520 000 en janvier‑novembre 2026 (+82,7 % sur la même période 2025). Le marché a franchi les 100 000 unités en 2020, les 300 000 en 2025, mais a connu une légère baisse en 2024 (-2,6 %). Les tableaux détaillent les évolutions annuelles, mensuelles et les Top 10 modèles chaque année, montrant la domination croissante de la Tesla Model Y et l’émergence de la Renault 5. Les parts de marché des modèles varient, la Renault 5 atteignant 11,6 % en 2025, tandis que la Tesla Model Y reste leader avec environ 9‑12 % selon les années. Le texte ne fournit aucune analyse ou prévision, seulement les chiffres constatés.",
+   "points_cles": [
+    "Immatriculations de 184 en 2010 à 520 076 (janv‑nov 2026).",
+    "Croissance annuelle moyenne forte, sauf une baisse de 2,6 % en 2024.",
+    "Tesla Model Y en tête du Top 10 depuis 2023, suivie de la Renault 5 depuis 2025.",
+    "Le marché a dépassé 300 000 unités en 2025 et 500 000 en 2026 (11 mois).",
+    "Part de marché maximale : Renault 5 11,6 % en 2025, Tesla Y 9,3‑12,4 % les années suivantes."
+   ],
+   "mots_cles": [
+    "voitures électriques",
+    "immatriculations",
+    "France",
+    "Tesla Model Y",
+    "Renault 5",
+    "croissance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7107cd90c0a6c41bdb402063b408e647",
+   "titre": "Test de Warhammer 40,000 Dawn of War IV : l’Empereur protège, mais c’est quand même à vous de faire la micro-gestion",
+   "lien": "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-12T20:34",
+   "recap": "Warhammer 40,000 Dawn of War IV, sorti le 3 décembre 2023 sur PC, est le premier volet de la série depuis 2017, développé par King Art Games sous l'édition de Deep Silver après Relic Entertainment. Le jeu propose un RTS exigeant avec cinq niveaux de difficulté, quatre factions jouables (Space Marines, Orks, Nécrons, Adeptus Mechanicus) et plus de 70 missions réparties en arcs narratifs. La campagne, découpée par faction, offre une histoire centrée sur la guerre sans grande originalité, mais la micro‑gestion des unités, le placement, les capacités et l'équipement personnalisable sont au cœur du gameplay. Les ressources principales sont la réquisition et l’énergie, avec des points de ravitaillement pour reconstituer les escouades. Le mode multijoueur est présent, mais la durée de vie solo reste substantielle grâce aux nombreuses missions.",
+   "points_cles": [
+    "Développé par King Art Games, sorti le 3 décembre 2023.",
+    "Quatre factions et plus de 70 missions en campagne.",
+    "Gameplay centré sur la micro‑gestion, le placement et l’équipement des escouades.",
+    "Cinq niveaux de difficulté, le mode Normal étant particulièrement difficile.",
+    "Ressources principales : réquisition, énergie et points de ravitaillement."
+   ],
+   "mots_cles": [
+    "Warhammer 40,000",
+    "RTS",
+    "King Art Games",
+    "micro‑gestion",
+    "factions",
+    "campagne"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9b3fc94c692cfa49208a6667b46680e9",
+   "titre": "La recharge ultra-rapide de BYD ne craint pas le grand froid",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/actualites-recharge/355789-la-recharge-ultra-rapide-de-byd-ne-craint-pas-le-grand-froid/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-12T20:34",
+   "recap": "BYD a testé sa technologie de recharge ultra‑rapide en conditions de grand froid à Mohe, la ville la plus au nord de Chine, où la température était de -30 °C. Quatre modèles (Great Han, Seal 06, Fang Cheng Bao Tai 7 et Denza N9) ont été chargés de 20 % à 97 % en 10 à 12 minutes, montrant que le froid n’ajoute que quelques minutes au temps de charge. La batterie LFP de dernière génération de BYD promet 10 % à 97 % en 9 minutes en conditions normales, avec seulement 3 minutes de plus au froid. BYD possède déjà plus de 30 000 points de charge compatibles et propose 19 modèles, dont le SUV Atto8 qui sera le premier en Europe, avec d’autres prévus pour 2027. Le test a été réalisé sans préconditionnement de la batterie, les véhicules étant même recouverts de glace. Le réseau de recharge continue de s’étendre, mais aucun chiffre précis n’est donné pour l’Europe.",
+   "points_cles": [
+    "Test de recharge ultra‑rapide à -30 °C à Mohe.",
+    "Temps de charge de 20 % à 97 % entre 10 et 12 minutes selon le modèle.",
+    "Technologie LFP de BYD maintient performance avec seulement 3 minutes de plus au froid.",
+    "Plus de 30 000 points de charge compatibles déjà déployés.",
+    "Le SUV Atto8 sera le premier modèle européen équipé de cette technologie."
+   ],
+   "mots_cles": [
+    "BYD",
+    "recharge ultra‑rapide",
+    "grand froid",
+    "batterie LFP",
+    "Mohe"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "900784d1e23c5caa3adf3f5b57a0e3a1",
+   "titre": "Au Royaume-Uni, on peut désormais réserver une BYD sur AliExpress",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/marche-et-statistiques/355445-au-royaume-uni-on-peut-desormais-reserver-une-byd-sur-aliexpress/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-12T20:34",
+   "recap": "Au Royaume-Uni, AliExpress propose pour la première fois de réserver en ligne deux modèles hybrides rechargeables de BYD, la Dolphin G DM-i et l'Atto 2 DM-i, contre un acompte de 1 000 £, avec finalisation dans six concessions anglaises. Cette offre arrive quelques jours après l’annonce d’Amazon Autos, qui prévoit de lancer son service de vente de voitures en ligne au Royaume‑Uni début 2027, Hyundai étant le premier partenaire. BYD, présent depuis 2023, a enregistré en septembre 2026 20 140 immatriculations, soit +80 % sur un an, et détient 5,76 % du marché, se classant deuxième marque du pays. Le succès britannique s’explique par l’absence de surtaxe sur les véhicules électriques importés de Chine, contrairement à l’UE où les droits de douane peuvent atteindre 27 % et où un quota de 191 780 hybrides chinois est en vigueur du 1 dec‑2026 au 18 juin‑2027. En Europe, BYD continue de réduire ses prix, comme en Allemagne où le modèle Seal 6 DM-i Touring Boost est passé de 42 990 € à 26 490 € avec la prime de 4 500 €.",
+   "points_cles": [
+    "AliExpress permet de réserver deux hybrides BYD au Royaume‑Uni avec un acompte de 1 000 £.",
+    "Amazon lancera son service de vente de voitures en ligne au Royaume‑Uni début 2027, Hyundai premier partenaire.",
+    "BYD a vendu 20 140 voitures en septembre 2026 au Royaume‑Uni, +80 % en un an, 5,76 % de part de marché.",
+    "Le Royaume‑Uni n’applique pas de surtaxe sur les véhicules électriques BYD, contrairement à l’UE.",
+    "Un quota européen limite à 191 780 le nombre d’hybrides chinois importés entre déc‑2026 et juin‑2027."
+   ],
+   "mots_cles": [
+    "AliExpress",
+    "BYD",
+    "hybrides rechargeables",
+    "Royaume-Uni",
+    "Amazon Autos",
+    "quota importations"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e5f8d536643eadce2da1769b1ea68108",
+   "titre": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
+   "lien": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-12T20:33",
+   "recap": "Le 12 décembre, le roi Philippe a accepté la démission du gouvernement belge dirigé par Bart De Wever, suite à l’échec des négociations budgétaires au sein d’une coalition de cinq partis centre‑droit. Depuis début novembre, des divergences entre le Mouvement réformateur (MR) et les socialistes flamands (Vooruit) sur les recettes et la fiscalité ont bloqué un accord. De Wever, premier nationaliste flamand à la tête du gouvernement depuis février 2025, voulait un effort budgétaire de 10 milliards d’euros d’ici 2029 pour réduire le déficit qui dépasse 5 % du PIB. Les syndicats et la mobilisation populaire ont renforcé les exigences des socialistes. Après une dernière réunion sans issue, De Wever a présenté sa démission au palais, le roi a chargé le gouvernement de gérer les affaires courantes, laissant la Belgique avec un gouvernement démissionnaire.",
+   "points_cles": [
+    "Le roi Philippe accepte la démission du gouvernement De Wever le 12 décembre.",
+    "L’échec des négociations budgétaires entre MR et Vooruit bloque un accord de 10 milliards d’euros.",
+    "Le déficit public belge dépasse 5 % du PIB, l’un des plus élevés de la zone euro.",
+    "Bart De Wever était le premier nationaliste flamand à diriger le gouvernement fédéral depuis février 2025.",
+    "Le gouvernement reste en fonction pour les affaires courantes malgré la démission."
+   ],
+   "mots_cles": [
+    "dépression budgétaire",
+    "démission",
+    "roi Philippe",
+    "Bart De Wever",
+    "déficit public",
+    "coalition centre‑droit"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7576647347901a7cf15eb00acb3e67ed",
+   "titre": "En attendant Avengers: Doomsday, on vous résume Deadpool & Wolverine",
+   "lien": "https://www.numerama.com/pop-culture/2399357-en-attendant-avengers-doomsday-on-vous-resume-deadpool-wolverine.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-12T20:33",
+   "recap": "Marvel et Disney ont publié en août une liste de 15 œuvres à (re)voir avant la sortie d'Avengers: Doomsday, prévue le 16 décembre 2024. Dans le cadre de leur calendrier de l'Avent du 1er au 15 décembre, ils ont présenté le 12e rendez‑vous, le film Deadpool & Wolverine sorti en juillet 2024. Le film se déroule six ans après Deadpool 2, où Wade Wilson, devenu vendeur de voitures, est capturé par la TVA et informé que la mort de Logan dans le film Logan (2017) menace d’effacer son univers. Deadpool vole un dispositif multiversel pour retrouver un autre Logan, un Wolverine alcoolisé et culpabilisé, et les deux sont envoyés dans le Néant, un désert où résident des héros oubliés. Ils affrontent Cassandra Nova, la sœur de Charles Xavier, qui veut détourner la machine Time Ripper pour détruire le multivers. En surchargeant la machine, ils la font exploser, sauvant ainsi leur réalité, et Logan décide de rester dans cet univers.",
+   "points_cles": [
+    "Marvel a publié une liste de 15 œuvres à revoir avant Avengers: Doomsday.",
+    "Deadpool & Wolverine se déroule six ans après Deadpool 2 et implique la TVA.",
+    "Wade Wilson et un Logan alcoolisé voyagent dans le Néant pour sauver leur univers.",
+    "Cassandra Nova tente de détruire le multivers avec la machine Time Ripper."
+   ],
+   "mots_cles": [
+    "Avengers: Doomsday",
+    "Deadpool & Wolverine",
+    "TVA",
+    "multivers",
+    "Cassandra Nova",
+    "Logan"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9ae05b4cd9005cb0c20d1162bd97fe6d",
+   "titre": "Prix de l'immobilier élevés : quels leviers pour acheter moins cher ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/prix-de-l-immobilier-eleves-quels-leviers-pour-acheter-moins-cher_8303991.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-12T20:32",
+   "recap": "Dans un contexte de ralentissement économique et de hausse des taux d'intérêt (environ 4 % sur 25 ans), les prix de l'immobilier ancien baissent légèrement au niveau national (‑1,2 % sur un an), mais restent très hétérogènes selon les zones et les quartiers, comme à Paris où le prix moyen varie de 7 000 €/m² à 14 000 €/m². Plusieurs leviers permettent d'acheter moins cher : le Bail réel solidaire (BRS) qui réduit le prix de 30 à 40 % en séparant le terrain du bâti, le prêt à taux zéro (PTZ) qui finance jusqu’à 50 % d’un neuf ou 30 % d’un ancien avec travaux, ainsi que d’autres aides locales et exonérations de taxe foncière. Acheter un bien à rénover peut être plus économique que d’en acquérir un déjà rénové. Pour identifier un prix excessif, il faut comparer les annonces avec les ventes réelles (via la plateforme DVF), vérifier la durée de l’annonce (plus de 3 mois) et prendre en compte les défauts du bien (DPE, nuisances, travaux, localisation).",
+   "points_cles": [
+    "Les prix de l’ancien baissent de 1,2 % sur un an, mais restent très variables selon les territoires.",
+    "Le Bail réel solidaire permet d’acquérir un logement 30‑40 % moins cher que le marché.",
+    "Le prêt à taux zéro finance jusqu’à 50 % du prix d’un neuf et 30 % d’un ancien avec travaux.",
+    "Comparer les annonces avec les ventes réelles (DVF) et la durée d’affichage aide à repérer les prix trop élevés."
+   ],
+   "mots_cles": [
+    "immobilier",
+    "taux d'intérêt",
+    "Bail réel solidaire",
+    "prêt à taux zéro",
+    "DVF"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1fb595128a24ae934f01b09bd5509d92",
+   "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+   "lien": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-12T20:32",
+   "recap": "L'usine d'explosifs Prva Iskra, située à Baric près de Belgrade, a explosé dans la nuit du 11 au 12 décembre, faisant au moins onze morts et 1 772 blessés selon un bilan provisoire. Construite en 1939, l'usine, dont l'État serbe possède plus de 45 % du capital, produit des explosifs civils et militaires et a été presque entièrement détruite lors des bombardements de l'OTAN en 1999 avant de rouvrir en 2016. Le site a déjà connu plusieurs explosions meurtrières dans les années 1970, 1980, 1990 et en 2006, mais aucune n'avait atteint cette ampleur. Les autorités n'ont pas encore déterminé les causes et le ministre de la Défense n'exclut pas un possible sabotage, l'enquête étant confiée au parquet serbe spécialisé dans le crime organisé. Le complexe, situé à environ 30 km du centre de Belgrade, est entouré d'environ 10 000 habitants. Selon le Wall Street Journal, l'usine exportait des équipements d'artillerie et des roquettes à des intermédiaires qui les transmettaient à l'Ukraine, ce qui a suscité des accusations de la Russie contre la Serbie.",
+   "points_cles": [
+    "Explosion du 11‑12 décembre : 11 morts, 1 772 blessés.",
+    "Usine historique, partiellement détruite en 1999, rouverte en 2016.",
+    "Causes indéterminées, sabotage possible selon le ministre de la Défense.",
+    "Enquête confiée au parquet serbe anti‑crime organisé.",
+    "Exportations d'armes vers l'Ukraine, source de tensions avec la Russie."
+   ],
+   "mots_cles": [
+    "Prva Iskra",
+    "explosion",
+    "Sabotage",
+    "industrie de défense",
+    "Ukraine",
+    "Serbie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "91576a300f7cb900e30ae4caef196ce7",
+   "titre": "L'ambassadeur israélien aux États-Unis démissionne après la chute de Benyamin Netanyahu",
+   "lien": "https://www.rfi.fr/fr/moyen-orient/20261212-l-ambassadeur-isra%C3%A9lien-aux-%C3%A9tats-unis-d%C3%A9missionne-apr%C3%A8s-la-chute-de-benyamin-netanyahu",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-12T20:32",
+   "recap": "Yechiel Leiter, ambassadeur d'Israël aux États-Unis depuis janvier 2025, a annoncé sa démission à la suite de l'arrivée de Gadi Eisenkot comme Premier ministre d'Israël. Dans une lettre adressée à Eisenkot, il évoque la nécessité d'un homme de confiance à ce poste sensible et souhaite bonne chance à son successeur. Leiter, 67 ans, était proche de l'ancien Premier ministre Benjamin Netanyahu et avait dirigé son cabinet lorsqu'il était ministre des Finances. Né aux États-Unis, il est connu pour ses positions favorables à la colonisation en Cisjordanie et son soutien à la guerre à Gaza, ainsi que pour des propos controversés contre J Street. Son départ intervient dans un contexte de recomposition diplomatique où Eisenkot promet de tourner la page de certaines orientations de Netanyahu. Le choix du nouveau ambassadeur, parmi des noms comme Amir Eshel ou Tal Becker, sera attentivement suivi.",
+   "points_cles": [
+    "Yechiel Leiter démissionne après l'arrivée de Gadi Eisenkot au poste de Premier ministre.",
+    "Leiter était un proche de Benjamin Netanyahu et a dirigé son cabinet des Finances.",
+    "Il est connu pour son soutien à la colonisation en Cisjordanie et à la guerre à Gaza.",
+    "Son départ s'inscrit dans une recomposition diplomatique annoncée par Eisenkot."
+   ],
+   "mots_cles": [
+    "Yechiel Leiter",
+    "départ",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "colonisation",
+    "guerre à Gaza"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "12530376994230a975b64fb626bc4eb4",
+   "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+   "lien": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-12T20:31",
+   "recap": "Le ministre de l’Économie, Roland Lescure, a annoncé que l’effort supplémentaire de 4 milliards d’euros prévu pour le budget 2027 reposera sur l’État et ses opérateurs, représentant plus de la moitié de cette somme. Cette mesure vise à maintenir le déficit public à 5 % du PIB. Lescure a précisé que la suppression de 1 800 postes en administration centrale et 3 000 chez les opérateurs serait appliquée à tous les ministères, sauf ceux touchés par des crises structurelles comme l’enseignement supérieur, l’éducation nationale et l’agriculture. Sébastien Lecornu, menacé de censure à l’Assemblée, a proposé un compromis sur les pensions et a lancé un plan de 49,3 % sur les recettes de l’État et de la Sécurité sociale pour soutenir la croissance en berne. Le gouvernement cherche également à augmenter les recettes via les bénéfices des grandes entreprises.",
+   "points_cles": [
+    "Effort supplémentaire de 4 milliards d’euros pour le budget 2027",
+    "Plus de la moitié de l’effort repose sur l’État et ses opérateurs",
+    "Suppression de 1 800 postes en administration centrale et 3 000 chez les opérateurs",
+    "Censure menacée pour Sébastien Lecornu, plan de 49,3 % sur les recettes",
+    "Objectif de déficit public à 5 % du PIB"
+   ],
+   "mots_cles": [
+    "budget 2027",
+    "déficit public",
+    "suppression de postes",
+    "censure",
+    "recettes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b36a436d828c43803b760b2e124e9753",
+   "titre": "Le Code du travail est-il un boulet pour les entreprises ?",
+   "lien": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-12T20:31",
+   "recap": "Le texte présente le débat autour du Code du travail français, jugé trop volumineux par le candidat à la présidentielle David Lisnard, qui le compare à celui de la Suisse. Lisnard affirme que le Code français dépasse 4 000 pages contre moins de 100 en Suisse, argument qu’il répète sur BFMTV le 22 novembre et que le député Guillaume Kasbarian reprend le 7 décembre. Le texte précise que l’édition citée compte plus de 11 000 articles, mais inclut commentaires et annotations, et que la croissance du Code résulte de nombreuses dérogations, comme celles relatives au travail le dimanche. En Suisse, le droit du travail est réparti sur plusieurs lois (loi fédérale sur le travail, Code des obligations, etc.) totalisant environ 1 000 pages, avec un pouvoir d’interprétation judiciaire plus important. Des experts tels qu’Emmanuel Dockès, Aurélien Witzig, Jean‑Philippe Dunand, Bérénice Baudin et Cyril Wolmark sont cités pour expliquer ces différences. Le texte indique que les équipes de France Télévisions ont vérifié les affirmations, mais ne fournit pas de conclusion définitive sur la supériorité ou l’infériorité du Code français.",
+   "points_cles": [
+    "David Lisnard critique la taille du Code du travail français (plus de 4 000 pages).",
+    "L'édition citée comprend plus de 11 000 articles, incluant commentaires et annotations.",
+    "La complexité provient de nombreuses dérogations, comme celles sur le travail le dimanche.",
+    "En Suisse, le droit du travail est réparti sur plusieurs lois totalisant environ 1 000 pages.",
+    "Les experts soulignent que la différence réside aussi dans le pouvoir d’interprétation des juges."
+   ],
+   "mots_cles": [
+    "Code du travail",
+    "David Lisnard",
+    "dérogations",
+    "Suisse",
+    "expertise juridique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "02809af5f8517d4b2e832e85d9da1f5d",
+   "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+   "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-12T20:30",
+   "recap": "Une explosion massive s’est produite dans l’usine d’explosifs Prva Iskra, à Baric, à environ 30 km au sud‑ouest de Belgrade, entre le vendredi 11 et le samedi 12 décembre. Au moins 11 personnes ont perdu la vie et environ 1 800 autres ont été blessées, selon le ministère de l’Intérieur serbe. Le gouvernement a décrété trois jours de deuil national. La cause reste inconnue, mais le directeur de l’usine évoque un sabotage possible. Plusieurs pays voisins – Bulgarie, Hongrie – et l’Union européenne, ainsi que la France, ont proposé leur aide. La situation est toujours en évolution, les chiffres précis des blessés étant encore ajustés.",
+   "points_cles": [
+    "Explosion dans l’usine Prva Iskra, 11 morts, 1 800 blessés",
+    "Gouvernement serbe déclare trois jours de deuil national",
+    "Cause inconnue, sabotage possible évoqué",
+    "Aide internationale proposée par la France, l’UE, Bulgarie et Hongrie"
+   ],
+   "mots_cles": [
+    "Serbie",
+    "explosion",
+    "deuil national",
+    "Prva Iskra",
+    "aide internationale"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "08ab18ee8d0a3ebb1fda7f45ef3a7ce7",
+   "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+   "lien": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-12T20:30",
+   "recap": "Le roi Philippe a accepté la démission du Premier ministre Bart De Wever le 12 décembre, après l’échec des négociations budgétaires au sein de la coalition de cinq partis. De Wever, conservateur flamand, avait déjà tenté de démissionner début novembre, mais le roi l’avait refusé pour laisser la coalition poursuivre les discussions. Le gouvernement, en place depuis février 2025, ne parvient pas à s’accorder sur un plan budgétaire incluant un effort de 10 milliards d’euros d’ici 2029. La Belgique, dont le déficit dépasse 5 % du PIB, est alors plongée dans une crise politique. Les options envisagées sont la nomination d’un nouveau Premier ministre pour former un nouveau gouvernement ou la convocation de nouvelles élections législatives.",
+   "points_cles": [
+    "Démission de De Wever acceptée le 12 décembre",
+    "Échec des négociations budgétaires avec cinq partis",
+    "Déficit public >5 % du PIB",
+    "Options : nouveau gouvernement ou élections",
+    "Rôle du roi Philippe comme médiateur"
+   ],
+   "mots_cles": [
+    "Belgique",
+    "roi Philippe",
+    "Bart De Wever",
+    "crise budgétaire",
+    "déficit public"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ff96854eeab7cdb5a0c6834af9d9a93f",
+   "titre": "Sophie Adenot raconte au « Monde » ce qui lui a donné envie de devenir astronaute",
+   "lien": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-12T20:29",
+   "recap": "Deux mois après son retour sur Terre, Sophie Adenot a donné une interview au journal Le Monde. Elle a évoqué les personnes qui l’ont influencée dans son parcours. Elle a expliqué ce que signifie être une source d’inspiration pour les jeunes générations. L’interview met en lumière son expérience d’astronaute. Elle souligne l’importance de partager son parcours pour motiver les futurs explorateurs. Le récit se concentre sur son retour et son rôle d’inspiration.",
+   "points_cles": [
+    "Sophie Adenot interviewée après son retour",
+    "Elle parle de ses influences",
+    "Elle est source d’inspiration pour les jeunes"
+   ],
+   "mots_cles": [
+    "Sophie Adenot",
+    "Le Monde",
+    "astronaute",
+    "inspiration",
+    "jeunes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "43acaecf223c52c68929fcece6463663",
+   "titre": "Seize à la suite, l’énigme maths du « Monde » nᵒ 123",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-12T20:29",
+   "recap": "Dans le numéro 123 du magazine « Monde », Mickaël Launay propose une énigme mathématique axée sur les nombres premiers. L’article invite les lecteurs à tester leurs connaissances en mathématiques en se confrontant à cette première épreuve. L’énigme est présentée comme un défi stimulant pour les amateurs de chiffres et de logique. Aucun détail supplémentaire sur la nature exacte de l’énigme n’est fourni dans le texte. L’objectif est de susciter l’intérêt et la curiosité autour des nombres premiers. Les lecteurs sont encouragés à participer et à partager leurs solutions, ce qui pourrait ouvrir la voie à d’autres défis dans les prochaines éditions.",
+   "points_cles": [
+    "Énigme mathématique centrée sur les nombres premiers",
+    "Mickaël Launay est l’auteur du défi",
+    "Proposé dans le numéro 123 du magazine « Monde »",
+    "Invitons les lecteurs à participer",
+    "Possibilité de futurs défis"
+   ],
+   "mots_cles": [
+    "énigme",
+    "nombres premiers",
+    "Mickaël Launay",
+    "Monde",
+    "défi"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "06e3aac01492136f20a60bd8f9cd17cf",
+   "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-12T20:29",
+   "recap": "L’économiste Nicolas Dufrêne, dans une tribune au « Monde », compare la chute du bitcoin à la bulle des tulipes hollandaises de 1637. Il affirme que la cryptomonnaie n’a pas réalisé de plus-value économique ni sociale, et que son effondrement est désormais inévitable.",
+   "points_cles": [
+    "Bitcoin comparé à la bulle des tulipes",
+    "Pas de plus-value économique ou sociale",
+    "Effondrement inévitable"
+   ],
+   "mots_cles": [
+    "Bitcoin",
+    "bulle spéculative",
+    "tulipes hollandaises",
+    "plus-value",
+    "effondrement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6ebe0e877e4a043beb59dc2d8135afb1",
+   "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-12T20:28",
+   "recap": "Carles Puigdemont, figure centrale de la proclamation d’indépendance catalane en 2017, est revenu d’exil le 12 décembre. À son retour, il constate un paysage sociologique et politique radicalement changé. Un nouveau parti d’extrême droite catalan a émergé, représentant une menace directe pour Junts, la formation conservatrice qu’il dirige. Les tensions entre ces deux forces politiques se font déjà sentir, et l’avenir de Junts semble incertain face à cette concurrence. Les enjeux incluent la préservation de l’identité catalane et la lutte contre l’influence de l’extrême droite.",
+   "points_cles": [
+    "Puigdemont revient d’exil le 12 décembre",
+    "Un parti d’extrême droite catalan apparaît",
+    "Ce parti menace Junts",
+    "L’avenir de Junts est incertain",
+    "Conflit d’identités politiques"
+   ],
+   "mots_cles": [
+    "Carles Puigdemont",
+    "Catalonie",
+    "Junts",
+    "extrême droite",
+    "indépendance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "540c9aa2a4ab9e2d92d210b2572ef648",
+   "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-12T20:28",
+   "recap": "En Allemagne, des dizaines de milliers de personnes ont manifesté contre l’arrivée au pouvoir de l’AfD dans le Land de Saxe-Anhalt. Ulrich Siegmund, nouvellement élu à la tête du Land, a promis d’augmenter les expulsions d’étrangers, d’instaurer des patrouilles citoyennes en complément de la police, de réduire l’importance du passé nazi dans les cours d’histoire et de mettre fin au financement de l’audiovisuel public. Les manifestations reflètent une opposition forte à ces propositions controversées.",
+   "points_cles": [
+    "Manifestations massives contre l’AfD",
+    "Promesses de Siegmund : expulsions, patrouilles, réduction du passé nazi, fin du financement audiovisuel",
+    "Réaction publique intense"
+   ],
+   "mots_cles": [
+    "AfD",
+    "Saxe-Anhalt",
+    "Ulrich Siegmund",
+    "manifestations",
+    "politiques d’immigration"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c7615f67d48c64c9be9e62d27875f906",
+   "titre": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-12T20:27",
+   "recap": "La Commission nationale de l’informatique et des libertés (CNIL) a mis en demeure la direction générale des finances publiques (DGFiP) pour de nombreux manquements. Cette décision intervient après deux intrusions survenues cet été, qui ont entraîné le vol de données de près de 1 million de particuliers et de professionnels. Le ministère de l’économie a annoncé que la direction générale du Trésor était également visée par une cyberattaque. Les faits soulignent la vulnérabilité des services publics face aux attaques informatiques.",
+   "points_cles": [
+    "CNIL met en demeure la DGFiP pour manquements",
+    "Deux intrusions cet été ont volé des données de 1 million de personnes",
+    "Le Trésor est visé par une cyberattaque",
+    "Le ministère de l’économie a annoncé la situation"
+   ],
+   "mots_cles": [
+    "CNIL",
+    "DGFiP",
+    "cyberattaque",
+    "vol de données",
+    "Trésor",
+    "ministère de l’économie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d0e3bac3db3379f14916b99a28fb9ea7",
+   "titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-12T20:27",
+   "recap": "L’économiste Jamal Bouoiyour, dans une tribune au « Monde », souligne le paradoxe du bitcoin : bien qu’il ait été conçu pour fonctionner sans autorité centrale, il dépend désormais des institutions et des infrastructures qu’il prétendait remplacer pour survivre.",
+   "points_cles": [
+    "Bitcoin vise l’indépendance vis-à-vis des autorités.",
+    "Il dépend pourtant des institutions et infrastructures existantes.",
+    "Ce paradoxe soulève des questions sur sa viabilité à long terme.",
+    "La tribune met en lumière la tension entre autonomie et dépendance.",
+    "Le débat porte sur la nécessité de coordination pour la survie du bitcoin."
+   ],
+   "mots_cles": [
+    "Bitcoin",
+    "indépendance",
+    "institutions",
+    "infrastructures",
+    "paradoxe"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "46245430381bc09804e2e1ce829e56aa",
+   "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-12T20:27",
+   "recap": "À Zaporijia, un bombardement a fait 27 morts et 50 blessés, ciblant un car et un minibus. Le bilan a été annoncé samedi par le service d’État pour les situations d’urgence. Aucun autre détail sur les circonstances ou les responsables n’est fourni.",
+   "points_cles": [
+    "27 morts à Zaporijia",
+    "50 blessés",
+    "ciblage d’un car et d’un minibus",
+    "bilan annoncé samedi",
+    "source : service d’État"
+   ],
+   "mots_cles": [
+    "Zaporijia",
+    "bombardement",
+    "car",
+    "minibus",
+    "27 morts",
+    "50 blessés"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0354fa8bb1d2cee0deee127078453432",
+   "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-12T20:26",
+   "recap": "Le ministre de l’économie, Roland Lescure, a annoncé que l’État et ses opérateurs devront assumer plus de la moitié de l’effort supplémentaire de 4 milliards d’euros prévu pour le budget 2027. Tous les ministères seront concernés, à l’exception de ceux ayant connu des crises structurelles cette année, comme l’enseignement supérieur, l’éducation nationale et l’agriculture.",
+   "points_cles": [
+    "L’État et ses opérateurs couvriront plus de la moitié des 4 milliards d’effort supplémentaire.",
+    "Tous les ministères touchés sauf ceux en crise structurelle.",
+    "Les secteurs en crise structurelle incluent l’enseignement supérieur, l’éducation nationale et l’agriculture."
+   ],
+   "mots_cles": [
+    "budget 2027",
+    "effort supplémentaire",
+    "ministères",
+    "crises structurelles",
+    "Roland Lescure"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "745e5a251c25cec853fa53cadd5f7c3b",
+   "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-12T20:26",
+   "recap": "Emmanuel Macron a inauguré le Centre Hospitalier Universitaire (CHU) de Guadeloupe, pierre posée en 2018, et a déclaré qu’il n’y aurait plus de déserts médicaux grâce aux décisions et investissements à venir. Il a annoncé une réunion prévue à la mi‑janvier pour discuter de l’eau potable.",
+   "points_cles": [
+    "Inauguration du CHU de Guadeloupe",
+    "Pierre posée en 2018",
+    "Déclaration de fin des déserts médicaux",
+    "Réunion à la mi‑janvier sur l’eau potable"
+   ],
+   "mots_cles": [
+    "Emmanuel Macron",
+    "CHU Guadeloupe",
+    "déserts médicaux",
+    "eau potable",
+    "réunion"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "61931542b7f6cc860dd56418d9f316d2",
+   "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-12T20:26",
+   "recap": "Le candidat d'Horizons, Edouard Philippe, est en déplacement en Mayenne où il invite David Lisnard à débattre. Philippe demande du temps pour « discuter » et « parler de fond », reportant la décision d’un candidat unique du centre et de la droite à la fin février. Il est accompagné de ses proches, dont la numéro deux de son parti, Christelle Morançais.",
+   "points_cles": [
+    "Philippe invite Lisnard à débattre en Mayenne.",
+    "Il demande du temps pour discuter et parler de fond.",
+    "La décision d’un candidat unique est repoussée à fin février.",
+    "Christelle Morançais, numéro deux d’Horizons, l’accompagne.",
+    "Le contexte est la présidentielle 2027.",
+    ""
+   ],
+   "mots_cles": [
+    "Edouard Philippe",
+    "David Lisnard",
+    "Horizons",
+    "Mayenne",
+    "débat",
+    "présidentielle 2027"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6dd980be8667d5ed8914902b0dff4aca",
+   "titre": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-12T20:25",
+   "recap": "Quatre soldats russes, réfugiés en France après avoir fui le front ukrainien, ont accepté de partager leur expérience avec le photographe russe Sergei Stroitelev, exilé en Europe. Ils racontent leur parcours de désertion et décrivent l’horreur de la guerre de Poutine, affirmant que plus d’une centaine de soldats sont morts dans leurs bras. Le témoignage est rare et offre un aperçu personnel de la réalité vécue par des déserteurs russes.",
+   "points_cles": [
+    "Quatre soldats russes réfugiés en France",
+    "Ils ont déserté le front ukrainien",
+    "Ils témoignent de l’horreur de la guerre",
+    "Plus d’une centaine de soldats sont morts dans leurs bras",
+    "Le photographe Sergei Stroitelev les a interviewés"
+   ],
+   "mots_cles": [
+    "déserteurs russes",
+    "guerre de Poutine",
+    "réfugiés en France",
+    "photographe Sergei Stroitelev",
+    "horreur de la guerre"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "8f0a01f2d0de205aa9c9cb925d255a01",
+   "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-12T20:25",
+   "recap": "Une énorme explosion et une série de détonations extrêmement puissantes ont eu lieu dans l’usine Prva Iskra, près de Belgrade, en Serbie, durant la nuit de samedi à dimanche. L’incident a fait 11 morts et 1 600 blessés. La Serbie a décrété un deuil national de trois jours.",
+   "points_cles": [
+    "Explosion massive à l’usine Prva Iskra",
+    "11 morts, 1 600 blessés",
+    "Déuil national de trois jours"
+   ],
+   "mots_cles": [
+    "explosion",
+    "Prva Iskra",
+    "Belgrade",
+    "Serbie",
+    "deuil national"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b387163356a5b5400488e3bcfadf3cf1",
+   "titre": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
+   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-12T20:25",
+   "recap": "La rougeole est de retour aux États-Unis, avec une vingtaine de morts depuis 2025. La Pennsylvanie est le principal foyer de l’épidémie. Les communautés amish de l’État sont accusées de contribuer à la propagation du virus, non pas principalement pour des raisons religieuses mais à cause de la diffusion de discours complotistes de l’administration Trump.",
+   "points_cles": [
+    "Redécouverte de la rougeole aux États-Unis depuis 2025",
+    "Vingt morts signalés",
+    "Pennsylvanie comme zone principale",
+    "Communautés amish ciblées",
+    "Influence des discours complotistes Trump"
+   ],
+   "mots_cles": [
+    "rougeole",
+    "Pennsylvanie",
+    "amish",
+    "vaccination",
+    "Trump"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "3237ad0fda699c61eafe6b39afd8c4f2",
    "titre": "Ventes de voitures électriques et hybrides rechargeables : un nouveau record mondial",
@@ -4212,724 +4882,6 @@
     "déni",
     "mémoire",
     "1986"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ef70f6d1a570b1975ab3afbc0afafc3e",
-   "titre": "Témoignage – Recalé par ses collègues pour un Porsche Macan thermique, Nicolas est aujourd'hui ravi de rouler en Audi A6 Avant e-tron",
-   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/355473-temoignage-recale-par-ses-collegues-pour-un-porsche-macan-thermique-nicolas-est-aujourdhui-ravi-de-rouler-en-audi-a6-avant-e-tron/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": true,
-   "date": "2026-12-05T14:10",
-   "recap": "Nicolas, retraité, possède une Audi A6 e-tron Avant Quattro qu’il utilise pour ses déplacements réguliers de 650 km entre deux points de chute, souvent avec un coffre plein. Il apprécie la sécurité et le confort de ce véhicule électrique, surtout sur les routes de montagne. Avant d’avoir cette Audi, il utilisait une BMW i3 Rex.",
-   "points_cles": [
-    "Audi A6 e-tron Avant Quattro : véhicule électrique",
-    "Déplacements de 650 km deux fois par mois",
-    "Confort et sécurité en montagne",
-    "Passage d’une BMW i3 Rex à une Audi"
-   ],
-   "mots_cles": [
-    "Audi A6 e-tron",
-    "BMW i3 Rex",
-    "déplacements longue distance",
-    "véhicule électrique",
-    "confort",
-    "sécurité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c9d33d0a537bf0be84b41c29198214d1",
-   "titre": "En attendant Avengers: Doomsday, on vous résume Avengers: Infinity War",
-   "lien": "https://www.numerama.com/pop-culture/2392865-en-attendant-avengers-doomsday-on-vous-resume-avengers-infinity-war.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-05T14:09",
-   "recap": "À quelques jours de la sortie d’Avengers: Doomsday (16 décembre), le studio Marvel propose un récapitulatif de 15 œuvres Disney+ pour préparer les spectateurs. Le résumé d’Avengers: Infinity War (2018) décrit Thanos cherchant les six Pierres d’Infinité pour éliminer la moitié de l’univers, les Avengers se divisant en groupes pour l’arrêter : sur Titan, Titan, Nidavellir et Wakanda. Malgré les efforts de Stormbreaker, de la pierre de l’Esprit et de la destruction de la pierre par Wanda, Thanos obtient toutes les pierres et déclenche le Snap, faisant disparaître Spider‑Man, Doctor Strange, Black Panther, Bucky Barnes, Falcon, Star‑Lord et d’autres. Les survivants, dont Iron Man, Captain America, Thor, Black Widow, Hulk et Rocket, restent impuissants. Le film se termine sur la victoire de Thanos et la disparition de Nick Fury. Le MCU passe d’un ton léger à un récit sombre où les héros échouent, annonçant une continuation dramatique dans Avengers: Doomsday.",
-   "points_cles": [
-    "Thanos récupère les six Pierres d’Infinité pour déclencher le Snap.",
-    "Les Avengers se divisent en quatre groupes pour l’arrêter.",
-    "Wanda détruit la pierre de l’Esprit mais Thanos la récupère grâce au Temps.",
-    "Le Snap élimine la moitié de l’univers, y compris plusieurs héros.",
-    "Le film se termine sur la victoire de Thanos et la disparition de Nick Fury."
-   ],
-   "mots_cles": [
-    "Thanos",
-    "Pierres d’Infinité",
-    "Snap",
-    "Avengers: Infinity War",
-    "Wanda",
-    "Stormbreaker"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "fbbcacaa919539f323187952d6e20167",
-   "titre": "Le SUV électrique de luxe Jaguar Type 02 se profile déjà à l'horizon",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354947-le-suv-electrique-de-luxe-jaguar-type-02-se-profile-deja-a-lhorizon/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-05T14:09",
-   "recap": "Jaguar Land Rover prévoit de relancer sa gamme électrique avec trois modèles distincts. Le premier, la Type 01, est une berline électrique qui a posé les bases de la nouvelle marque mais ne suffira pas aux volumes attendus. Le second, la Type 02, sera un SUV de luxe destiné à rivaliser avec le Bentley Bentayga, tout en évitant de cannibaliser le Range Rover. Il conservera la configuration à trois moteurs de la Type 01, offrant une conduite plus sportive. Le troisième modèle, la Type 03, sera une grande berline électrique qui concurrencera la Bentley Flying Spur. Ce plan vise à diversifier l’offre Jaguar tout en restant compétitif dans le segment premium.",
-   "points_cles": [
-    "Jaguar lance trois modèles électriques (Type 01, 02, 03).",
-    "Type 02 sera un SUV de luxe rivalisant avec Bentley Bentayga.",
-    "Il conservera la configuration à trois moteurs de la Type 01.",
-    "Le plan évite de cannibaliser le Range Rover.",
-    "Type 03 sera une berline électrique rivale de la Flying Spur."
-   ],
-   "mots_cles": [
-    "Jaguar",
-    "Type 02",
-    "SUV de luxe",
-    "Bentley Bentayga",
-    "configuration à trois moteurs"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "53dead2364044db6d9a727d77578d7de",
-   "titre": "Bornes pour camions électriques : les aides Advenir changent au 1er février 2027",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/camions-electriques/355503-bornes-pour-camions-electriques-les-aides-advenir-changent-au-1er-fevrier-2027/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-05T14:09",
-   "recap": "Le programme Advenir, financé par les certificats d'économies d'énergie et porté par l'Avere-France, simplifie ses primes pour la recharge des poids lourds à partir du 1er février 2027. Deux nouvelles aides remplaceront les dispositifs actuels : une pour les projets de moins de 500 kVA (Point de recharge dédié à la mobilité lourde) et une autre pour les projets de 500 kVA et plus (Station de recharge dédiée à la mobilité lourde). Le niveau des aides reste inchangé : 50 % du coût HT de fourniture et d'installation, avec des plafonds spécifiques selon la puissance. Les plafonds varient de 2 200 € à 15 000 € par point de charge pour les projets inférieurs à 500 kVA, et de 100 000 € à 960 000 € par site pour les projets supérieurs à 500 kVA. Un nouveau dispositif permet désormais d'accueillir à la fois des bornes privées et publiques sur un même site, avec des obligations de publication en open data. Les primes actuelles ferment le 31 janvier 2027 ; les demandes non signées avant cette date seront annulées. Les installateurs et fournisseurs doivent labelliser leurs offres par Advenir, avec des démarches distinctes pour la métropole et les territoires d'outre-mer et la Corse, jusqu'au 30 avril 2027.",
-   "points_cles": [
-    "Deux nouvelles aides à partir du 1er février 2027",
-    "Aides couvrent 50 % du coût HT avec plafonds spécifiques",
-    "Mixte privé/public désormais possible sur un même site",
-    "Demandes non signées avant le 31 janvier 2027 annulées",
-    "Installateurs doivent labelliser leurs offres"
-   ],
-   "mots_cles": [
-    "Advenir",
-    "bornes de recharge",
-    "poids lourds",
-    "primes",
-    "certificats d'économies d'énergie"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d36e9b1784e097e454030a0396f9ff37",
-   "titre": "2027: le jeu trouble de François Hollande",
-   "lien": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261205-2027-le-jeu-trouble-de-fran%C3%A7ois-hollande",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-05T14:08",
-   "recap": "François Hollande, ancien président, n’a pas officiellement annoncé sa candidature à l’élection présidentielle de 2027, mais il fait campagne de façon ambiguë depuis septembre 2023, laissant entendre qu’il pourrait revenir si la situation l’exige. Le Parti socialiste a déjà désigné Raphaël Glucksmann comme candidat après une primaire où ce dernier a obtenu 66 % des voix. Hollande, qui a déclaré son regret de ne pas se présenter en 2017, maintient le doute, ce qui fragilise la position de Glucksmann et crée des tensions internes, notamment avec le secrétaire général Olivier Faure. Ses partisans soulignent son expérience et son potentiel à rassembler une gauche fragmentée, tandis que ses détracteurs craignent qu’il ne transforme la campagne en guerre des prétendants. Le parti se retrouve ainsi à devoir décider rapidement de son avenir politique avant la fin janvier ou début février 2024.",
-   "points_cles": [
-    "Hollande reste ambigu sur sa candidature 2027",
-    "Glucksmann a gagné la primaire 66 %",
-    "Tensions internes au PS, notamment avec Faure",
-    "Hollande est vu comme un candidat rassembleur",
-    "Le parti doit clarifier ses intentions avant février"
-   ],
-   "mots_cles": [
-    "François Hollande",
-    "Raphaël Glucksmann",
-    "Parti socialiste",
-    "élection présidentielle 2027",
-    "primaire 2023"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f21fb21cc40cc995463d2a7f0b1c924f",
-   "titre": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
-   "lien": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-05T14:08",
-   "recap": "En mai 2026, OpenAI a permis à une partie de ses abonnés américains de connecter leurs comptes bancaires à ChatGPT, suivi par Anthropic en novembre avec une fonction de finance personnelle en lecture seule, puis par ChatGPT Wallet en collaboration avec Visa, Mastercard et American Express pour régler des achats après validation utilisateur. Ces services restent uniquement aux États-Unis, mais l’IA pourrait bientôt répondre à la question « qu’est‑ce que je fais de mon argent ? » et agir. Les modèles actuels manquent de données complètes et peuvent donner des réponses erronées ; la finance conversationnelle nécessite des modèles spécialisés et des moteurs de calcul auditables. L’utilisateur valide encore chaque action, mais un futur scénario pourrait permettre à l’assistant d’agir dans des limites définies par l’utilisateur. La responsabilité en cas d’erreur ou de fraude reste incertaine, avec des positions divergentes de Citi et PNC. L’IA offre une opportunité de démocratiser le conseil financier, mais exige des systèmes dédiés, vérifiables et sans conflit d’intérêts.",
-   "points_cles": [
-    "OpenAI et Anthropic introduisent la connexion bancaire à l’IA en 2026",
-    "Les modèles actuels manquent de données complètes et peuvent être erronés",
-    "La finance conversationnelle nécessite des moteurs de calcul auditables",
-    "La responsabilité en cas d’erreur reste incertaine",
-    "L’IA pourrait démocratiser le conseil financier si elle est fiable"
-   ],
-   "mots_cles": [
-    "OpenAI",
-    "Anthropic",
-    "ChatGPT Wallet",
-    "finance conversationnelle",
-    "responsabilité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "43e03f8a9b18ba2df73d3a5c15f64f8d",
-   "titre": "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
-   "lien": "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-05T14:08",
-   "recap": "La saison 3 des Anneaux de pouvoir, diffusée le 11 novembre 2026, conclut par la création de l’Anneau unique et la capture de Sauron par Ar‑Pharazôn, laissant la série en suspens. Les appendices de Tolkien indiquent que Sauron, en otage à Númenor, devient conseiller du roi et l’incite à attaquer les Terres immortelles, ce qui entraîne l’engloutissement de l’île. Elendil, Isildur et Anárion quittent Númenor au moment du naufrage et fondent les royaumes d’Arnor et de Gondor. Le Roi‑Sorcier d’Angmar reste mystérieux, avec Pallando ayant brièvement reçu un anneau avant de mourir. Les Nains, Gandalf, Galadriel, Celeborn et Tom Bombadil sont mentionnés mais leurs rôles restent à éclaircir. La saison 4 est en préproduction, avec un tournage prévu au printemps 2027, mais aucune date de sortie ni nombre d’épisodes n’a encore été annoncé.",
-   "points_cles": [
-    "Sauron est capturé par Ar‑Pharazôn et devient conseiller de Númenor.",
-    "Númenor est englouti après l’attaque des Terres immortelles.",
-    "Elendil, Isildur et Anárion fondent Arnor et Gondor.",
-    "Le Roi‑Sorcier d’Angmar reste inconnu.",
-    "La saison 4 est en préproduction sans date de sortie annoncée."
-   ],
-   "mots_cles": [
-    "Sauron",
-    "Númenor",
-    "Elendil",
-    "Roi‑Sorcier",
-    "Gandalf",
-    "Galadriel"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b1180fc0dbcb5815c73fd47aa1cd5d7f",
-   "titre": "Présidentielle 2027 : la discrète campagne des lobbys auprès des candidats",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-la-discrete-campagne-des-lobbys-aupres-des-candidats_8293157.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-05T14:07",
-   "recap": "Le texte décrit la campagne de lobbying discrète des organisations professionnelles, associations, groupements économiques et grandes entreprises auprès des candidats à la présidentielle de 2027. Ces acteurs organisent de nombreux déjeuners, débats et grands oraux pour influencer les programmes et les premières décisions du futur président. Les équipes de campagne, notamment celles de Raphaël Glucksmann, Marine Le Pen et du RN, reçoivent entre 30 et 100 sollicitations par jour, ce qui nécessite une gestion dédiée. Les lobbyistes cherchent à tisser des liens forts en amont afin d’être écoutés et d’obtenir des avantages pour leur business, notamment en influençant les premières mesures et l’agenda du président élu. Le texte souligne que le RN, autrefois exclu, est désormais sollicité à mesure qu’il se rapproche du pouvoir, et que les promesses faites aux milieux économiques sont souvent des promesses de suppression de normes ou de réformes favorables aux entreprises.",
-   "points_cles": [
-    "Lobbying discret des entreprises auprès des candidats",
-    "Environ 30‑100 sollicitations par jour",
-    "Gestion dédiée dans les équipes de campagne",
-    "Objectif d’influencer programmes et premières mesures",
-    "Le RN devient de plus en plus sollicité"
-   ],
-   "mots_cles": [
-    "lobbying",
-    "présidentielle 2027",
-    "déjeuners",
-    "RN",
-    "Marine Le Pen"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "70725b74b42c6340f8c62d03e777c619",
-   "titre": "Japon: alcool, sorties... les militaires américains à Okinawa soumis à un régime drastique",
-   "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-japon-alcool-sorties-les-militaires-am%C3%A9ricains-%C3%A0-okinawa-soumis-%C3%A0-un-r%C3%A9gime-drastique",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-05T14:07",
-   "recap": "En octobre 2026, un marine américain a été arrêté à Okinawa pour meurtre, ce qui a déclenché une indignation nationale et relancé la controverse sur la présence militaire américaine. En réponse, le Japon et les États-Unis ont instauré un régime strict pour les 54 000 soldats américains au Japon : interdiction de consommer de l’alcool hors des bases, couvre-feu de minuit à cinq heures, interdiction totale d’alcool pour les soldats inculpés, et cours de sensibilisation aux lois et à la culture japonaises pour les nouvelles arrivées. Ces mesures visent à réduire les incidents tels que les agressions, les viols et les conduites en état d’ivresse qui ont longtemps suscité des protestations. Le gouverneur d’Okinawa, Denny Tamaki, a été battu aux élections, mais reste opposé aux bases américaines, tandis que le gouvernement japonais cherche à maintenir le soutien local pour renforcer la défense face à la menace chinoise.",
-   "points_cles": [
-    "Arrestation d’un marine en octobre 2026",
-    "Régime strict : couvre-feu et interdiction d’alcool hors bases",
-    "Cours de sensibilisation pour nouvelles recrues",
-    "Réaction du gouvernement japonais et opposition locale"
-   ],
-   "mots_cles": [
-    "Okinawa",
-    "militaires américains",
-    "alcool",
-    "couvre-feu",
-    "sensibilisation",
-    "présence militaire"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ef535bd7cf21bb37ef942de35d29bbeb",
-   "titre": "La Suisse à nouveau épinglée par le Conseil de l'Europe pour son inaction climatique",
-   "lien": "https://www.rfi.fr/fr/europe/20261205-la-suisse-%C3%A0-nouveau-%C3%A9pingl%C3%A9e-par-le-conseil-de-l-europe-pour-son-inaction-climatique",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-05T14:07",
-   "recap": "Le Conseil de l'Europe a demandé à la Suisse de clarifier ses intentions climatiques d'ici un an, après que la Cour européenne des droits de l'homme (CEDH) ait jugé en 2024 que le pays n’avait pas pris de mesures suffisantes pour protéger ses citoyens, notamment une association de 2 500 femmes âgées de 73 ans en moyenne. En avril 2024, la Suisse est devenue le premier pays condamné par un tribunal international pour inaction climatique. La CEDH a constaté des « graves lacunes » dans les politiques climatiques, entraînant une atteinte aux droits fondamentaux. Le Conseil de l'Europe rappelle que la protection contre les effets graves du changement climatique est une obligation juridique et invite la Suisse à fournir des informations actualisées sur ses progrès, notamment concernant les objectifs de réduction des émissions d’ici 2030. Un réexamen est prévu d’ici décembre 2027. Le gouvernement suisse a reconnu la décision et l’analysera en détail pour déterminer la suite à donner.",
-   "points_cles": [
-    "La Suisse condamnée pour inaction climatique en 2024",
-    "La CEDH a jugé que les mesures étaient insuffisantes",
-    "Le Conseil de l'Europe exige des informations d'ici un an",
-    "Un réexamen est prévu pour 2027",
-    "Le gouvernement suisse se prépare à analyser la décision"
-   ],
-   "mots_cles": [
-    "Suisse",
-    "Conseil de l'Europe",
-    "CEDH",
-    "inaction climatique",
-    "Réexamen 2027"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "59413a9888be85e4da4cc1b55cc205e0",
-   "titre": "À Vannes, le banquet du Canon français placé sous haute sécurité",
-   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-05T14:06",
-   "recap": "Le banquet du Canon français a eu lieu à Vannes le 5 décembre, avec 3 000 convives attendus. L’événement, cofinancé par le milliardaire d’extrême droite Pierre‑Édouard Stérin, a suscité une forte tension après les violences à Biarritz. Plus d’un millier de véhicules ont été fouillés, une hache et des couteaux saisis, deux personnes interpellées et une trentaine verbalisées. Des contrôles intensifs et la présence de 650 policiers et gendarmes ont rassuré certains participants. Une contre‑manifestation a été autorisée à quelques centaines de mètres, avec des tirs de gaz lacrymogène et une charge des CRS. L’événement est présenté comme campagnard et apolitique, mais reste controversé.",
-   "points_cles": [
-    "Banquet cofinancé par un milliardaire d’extrême droite",
-    "Plus d’un millier de véhicules fouillés",
-    "650 policiers et gendarmes mobilisés",
-    "Contre‑manifestation avec gaz lacrymogène",
-    "3 000 convives attendus"
-   ],
-   "mots_cles": [
-    "Canon français",
-    "Vannes",
-    "Pierre‑Édouard Stérin",
-    "violences",
-    "contrôle"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c7ebadf1dd67620115aba4673d281813",
-   "titre": "Noël se prépare… avec le traditionnel sapin",
-   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/noel-se-prepare-avec-le-traditionnel-sapin_8293178.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-05T14:06",
-   "recap": "Le texte explique que les sapins de Noël sont disponibles dans les grandes surfaces, les jardineries et les supermarchés, avec des prix variant selon les promotions et les conditions d'achat. Les grandes surfaces offrent les prix les plus bas, notamment Intermarché à 20 € et Ikea à 30 € (avec un bon d'achat pour les membres). Les magasins de bricolage proposent également des offres intéressantes, tandis que les producteurs directs garantissent des arbres frais mais plus chers. Le Nordmann est présenté comme le sapin le plus résistant, coûtant entre 30 et 45 € pour un arbre de 1,5 m, et est plus cher qu'un épicéa. L'inflation et les effets de la canicule ont fait augmenter les prix de 5 à 10 % et ont réduit la taille et la vigueur des sapins. Le texte conseille de choisir un sapin bien feuillu, sans branches cassées, et de vérifier le socle. Il recommande d'acheter le sapin dès maintenant pour profiter du choix, tout en rappelant que l'épicéa se conserve moins longtemps que le Nordmann. Enfin, il rappelle d'éviter de placer le sapin près d'une source de chaleur pour préserver sa fraîcheur.",
-   "points_cles": [
-    "Les grandes surfaces offrent les prix les plus bas grâce aux promotions conditionnées aux achats.",
-    "Le Nordmann est le sapin le plus résistant mais le plus cher.",
-    "L'inflation et la canicule ont augmenté les prix et réduit la qualité des sapins.",
-    "Il faut vérifier l'état du sapin et le socle avant l'achat.",
-    "Acheter tôt permet de choisir parmi une plus grande sélection.",
-    ""
-   ],
-   "mots_cles": [
-    "sapin de Noël",
-    "Nordmann",
-    "prix",
-    "inflation",
-    "canicule"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "8e84e0a58b3dbee6ca155aca23a2d09e",
-   "titre": "Les milliers de naufragés du dispositif de démission-reconversion",
-   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-milliers-de-naufrages-du-dispositif-de-demission-reconversion_8293175.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-05T14:06",
-   "recap": "Le dispositif de démission‑reconversion, en place depuis six ans, permet aux salariés en CDI de démissionner pour se reconvertir tout en bénéficiant d’une allocation chômage, sous conditions strictes. En 2023, 26 000 salariés ont été indemnisés. Un rapport d’évaluation indique que 7 % des salariés ayant démissionné après validation de leur projet n’ont pas pu ouvrir de droits, soit 3 695 personnes entre 2021 et septembre 2024. La majorité (80 %) de ces cas est due à l’absence de cinq années de travail continu, condition indispensable, faute d’un simulateur fiable et d’un accompagnement pré‑départ. Environ 10 % ne pouvaient pas s’inscrire à France Travail car leur employeur ne cotise pas à l’assurance chômage, notamment dans de grandes entreprises. Les médiateurs de France Compétences et France Travail ont alerté sans succès, laissant ces salariés dans des situations catastrophiques. Le dispositif reste donc vulnérable et nécessite une évolution des règles pour sécuriser les reconversions.",
-   "points_cles": [
-    "Dispositif de démission‑reconversion : 26 000 indemnisés en 2023",
-    "7 % des démissionnaires n’ont pas pu ouvrir de droits (3 695 personnes)",
-    "80 % des refus dus à l’absence de 5 ans de travail continu",
-    "10 % refusés faute de cotisation à l’assurance chômage",
-    "Médiateurs ont alerté sans succès"
-   ],
-   "mots_cles": [
-    "démission‑reconversion",
-    "allocation chômage",
-    "France Travail",
-    "5 ans de travail",
-    "médiateurs"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "a0442b994d4e48ccb5ec811824355f11",
-   "titre": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-05T14:05",
-   "recap": "L’article annonce que l’intelligence artificielle générative pourrait résoudre l’hypothèse de Riemann, marquant un tournant majeur. Andre Loesekrug‑Pietri, président de la Joint European Disruptive Initiative, souligne dans une tribune au « Monde » que même si la machine peut démontrer, il reste à réfléchir sur les implications. Le texte ne précise pas les détails techniques ni les conséquences concrètes de cette résolution.",
-   "points_cles": [
-    "IA générative potentiellement capable de résoudre l’hypothèse de Riemann",
-    "Andre Loesekrug‑Pietri met en avant la nécessité de réfléchir après la démonstration",
-    "La résolution serait un seuil majeur dans les mathématiques"
-   ],
-   "mots_cles": [
-    "intelligence artificielle",
-    "hypothèse de Riemann",
-    "Joint European Disruptive Initiative",
-    "détermination",
-    "réflexion"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "3434103052d431eeb76861fa0a8d4a49",
-   "titre": "Présidentielle 2027 : le candidat LFI Jean-Luc Mélenchon, renforcé par l'accord trouvé avec les Ecologistes, tient un meeting au Havre",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-05T14:05",
-   "recap": "Le candidat de la France Insoumise, Jean‑Luc Mélenchon, a tenu un meeting au Havre le 5 décembre, renforcé par un accord avec les écologistes de Marine Tondelier. Il vise à consolider sa domination à gauche face à la campagne présidentielle de 2027. Les autres candidats de gauche, Raphaël Glucksmann et Fabien Roussel, ont également organisé leurs premiers grands meetings le dimanche suivant, à Avion et ailleurs. Le meeting de Mélenchon a attiré une foule importante, avec une capacité de 4 500 personnes mais plus d’inscrits. Le maire du Havre, Édouard Philippe, est mentionné comme un challenger potentiel, mais son soutien a diminué dans les sondages. Les débats autour de la campagne incluent des accusations politiques et des questions de sécurité publique.",
-   "points_cles": [
-    "Mélenchon tient un meeting au Havre avec soutien des écologistes",
-    "Glucksmann et Roussel organisent leurs premiers meetings",
-    "Philippe est un challenger mais son soutien baisse",
-    "Le meeting attire plus de 4 500 participants",
-    "La campagne est marquée par des accusations politiques"
-   ],
-   "mots_cles": [
-    "Mélenchon",
-    "écologistes",
-    "meeting",
-    "Havre",
-    "campagne présidentielle"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5ff8a3cd8069f79c592fc0540764a0a2",
-   "titre": "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
-   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-05T14:05",
-   "recap": "Léon Marchand a remporté son troisième titre mondial en 400 m 4 nages lors des Mondiaux de natation en petit bassin à Pékin, établissant un nouveau record du monde de 3 min 52,23 s, surpassant la marque précédente de plus de deux secondes. Il a dominé chaque longueur, créant un écart de plus de quatre secondes sur le vainqueur russe Ilia Borodin et l’italien Alberto Razzetti. Ce succès s’ajoute à ses deux autres médailles d’or individuelles de la même compétition, faisant de lui le quadruple champion olympique. Le Français, âgé de 24 ans, a déclaré qu’il ne se préparait pas à la victoire, mais qu’il était simplement bien entraîné et en forme. Ce triomphe marque la cinquième médaille de la France aux championnats pékinois, après le sacre de Maxime Grousset sur 100 m papillon.",
-   "points_cles": [
-    "Léon Marchand remporte son troisième titre mondial en 400 m 4 nages.",
-    "Il bat son propre record du monde de 3 min 52,23 s.",
-    "Il dépasse de plus de quatre secondes ses concurrents russes et italiens.",
-    "Il s’agit de la cinquième médaille française aux championnats pékinois.",
-    "Il affirme que la victoire n’était pas préméditée, mais le résultat d’un entraînement solide."
-   ],
-   "mots_cles": [
-    "Léon Marchand",
-    "400 m 4 nages",
-    "record du monde",
-    "Mondiaux de natation en petit bassin",
-    "Pékin"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7abda1b90da7d2a7677e1043877de423",
-   "titre": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la transforment en profondeur »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/isabelle-gallagher-chercheuse-une-partie-de-l-activite-mathematique-est-captee-par-des-entreprises-privees-qui-la-transforment-en-profondeur_6818517_3232.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-05T14:04",
-   "recap": "Isabelle Gallagher, présidente de la Société mathématique de France, avertit que la résolution probable de l’hypothèse de Riemann par une IA générative serait un bouleversement majeur pour la communauté mathématique et la société. Elle souligne que l’activité mathématique est partiellement captée par des entreprises privées qui la transforment profondément. Le texte provient d’une tribune publiée dans le journal « Monde ».",
-   "points_cles": [
-    "Résolution probable de l’hypothèse de Riemann par IA générative",
-    "Impact majeur sur mathématiques et société",
-    "Activité mathématique captée par entreprises privées",
-    "Transformation profonde de la recherche mathématique"
-   ],
-   "mots_cles": [
-    "Isabelle Gallagher",
-    "hypothèse de Riemann",
-    "IA générative",
-    "Société mathématique de France",
-    "entreprises privées"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bf4e7a01de238e2d74c8bdece16ee29d",
-   "titre": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-05T14:04",
-   "recap": "En Finlande, Alexander Stubb a fait polémique en défendant les data centers, ce qui a suscité une réaction de militants d’une organisation environnementale. Ces militants ont appelé à manifester le 6 décembre devant le palais présidentiel, où se tiennent les célébrations de l’indépendance. Le contexte est un scandale impliquant la filiale finlandaise de Google.",
-   "points_cles": [
-    "Alexander Stubb défend les data centers",
-    "Militants organisent manifestation le 6 décembre",
-    "Manifestation devant le palais présidentiel",
-    "Célébrations de l’indépendance en cours"
-   ],
-   "mots_cles": [
-    "Finlande",
-    "Alexander Stubb",
-    "data centers",
-    "manifestation",
-    "Google",
-    "indépendance"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "97affd59987497ebd973a339190b75db",
-   "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-05T14:03",
-   "recap": "Au Pakistan, un site minier de Barrick Mining Corporation à Chagai a été attaqué, faisant 5 morts et 14 blessés. Les autorités affirment avoir tué trois assaillants et ont pris environ vingt otages, dont certains étrangers. L’incident menace les ambitions du pays en matière de développement minier au Balouchistan.",
-   "points_cles": [
-    "5 morts et 14 blessés",
-    "3 assaillants tués",
-    "≈20 otages, dont étrangers",
-    "attaque ciblée sur site de Barrick",
-    "impact sur ambitions minières du Pakistan"
-   ],
-   "mots_cles": [
-    "Pakistan",
-    "Chagai",
-    "Barrick Mining",
-    "otages",
-    "attaque"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "af375072b2e66ec351f0acc3703f75b2",
-   "titre": "Le report du sommet Turquie-Afrique prévu à Tripoli révèle les limites de la diplomatie d’influence d’Ankara",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-05T14:03",
-   "recap": "Le sommet prévu à Tripoli entre le président turc Erdogan et des dirigeants africains, programmé les 8 et 9 décembre, a été reporté en raison des conflits internes entre factions libyennes. Les tensions persistantes dans le pays ont empêché la tenue de l’événement, malgré l’influence croissante de la Turquie en Libye, à l’ouest comme à l’est. Le report souligne les limites de la diplomatie d’influence d’Ankara dans un contexte libyen instable.",
-   "points_cles": [
-    "Sommet turco-africain reporté à cause des querelles libyennes",
-    "Influence turque croissante en Libye mais limitée par les conflits internes",
-    "Le report met en évidence les défis diplomatiques d’Ankara"
-   ],
-   "mots_cles": [
-    "Sommet Turquie-Afrique",
-    "Libye",
-    "Erdogan",
-    "Influence d’Ankara",
-    "Conflits internes"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ad4dd31cea5ae4d204ed18632a470dae",
-   "titre": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-05T14:02",
-   "recap": "Le tour du monde en avion privé est proposé par plusieurs compagnies et cible des voyageurs très riches. Il s'agit d'un circuit de vingt et un jours qui relie l’Ile de Pâques aux temples d’Angkor. Le voyage est présenté comme une expérience de luxe, mais il est également très polluant. L’impact sur le réchauffement climatique est mentionné comme un problème majeur. Les compagnies continuent de proposer ces périples malgré cette contrainte environnementale. La prochaine étape attendue est de voir si les opérateurs ajustent leur offre ou s’ils maintiennent le même modèle.",
-   "points_cles": [
-    "Tour du monde en avion privé pour riches",
-    "Circuit de 21 jours de l’Ile de Pâques aux temples d’Angkor",
-    "Impact polluant important",
-    "Compagnies persévèrent malgré le climat"
-   ],
-   "mots_cles": [
-    "avion privé",
-    "tourisme de luxe",
-    "pollution",
-    "réchauffement climatique",
-    "Ile de Pâques",
-    "Angkor"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "189dd0ec76bbbc16ae616c62f21aef87",
-   "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-05T14:02",
-   "recap": "Patrick Artus, économiste, avertit d’une double crise financière potentielle dans les pays de l’OCDE, liée à l’emballement des investissements dans l’intelligence artificielle. Selon lui, cette crise pourrait affecter à la fois le marché action et les dettes publiques, qui se nourriraient mutuellement. Il exprime son inquiétude dans une chronique publiée dans le journal Le Monde.",
-   "points_cles": [
-    "Emballement des investissements IA menacera le marché action",
-    "Crise financière potentielle affectant dettes publiques",
-    "Les deux crises se nourriraient mutuellement",
-    "Avertissement adressé aux pays de l’OCDE"
-   ],
-   "mots_cles": [
-    "Patrick Artus",
-    "intelligence artificielle",
-    "crise financière",
-    "marché action",
-    "dettes publiques",
-    "OCDE"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "e3d7e7727f32dcc4e08aca9bf2ed2a7f",
-   "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
-   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-05T14:01",
-   "recap": "Alain Lombard, chef d’orchestre français, est décédé à l’âge de 86 ans. Le président de la République a rendu hommage à son décès samedi, saluant sa direction flamboyante des orchestres et opéras de Paris, Strasbourg et Bordeaux.",
-   "points_cles": [
-    "Décès d’Alain Lombard à 86 ans",
-    "Hommage du président de la République",
-    "Direction flamboyante à Paris, Strasbourg et Bordeaux"
-   ],
-   "mots_cles": [
-    "Alain Lombard",
-    "chef d’orchestre",
-    "Paris",
-    "Strasbourg",
-    "Bordeaux",
-    "hommage"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5f95c3369f16e17d51401fd20fe84b95",
-   "titre": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-05T14:01",
-   "recap": "Jean‑Luc Mélenchon (LFI) organise un meeting au Havre le samedi à partir de 15h, lieu associé à Edouard Philippe (Horizons). Le dimanche, Raphaël Glucksmann (Parti socialiste) se présente à Paris pour rassembler ses soutiens. Fabien Roussel (PCF) prévoit un meeting à Avion, dans le Pas‑de‑Calais, le même jour.",
-   "points_cles": [
-    "Mélenchon à Havre le samedi 15h",
-    "Glucksmann à Paris le dimanche",
-    "Roussel à Avion le dimanche",
-    "Tous trois organisent des meetings pour la présidentielle 2027"
-   ],
-   "mots_cles": [
-    "Mélenchon",
-    "Glucksmann",
-    "Roussel",
-    "meeting",
-    "présidentielle 2027"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "145f814190b8ee1959390a567e5dd8a8",
-   "titre": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-05T14:01",
-   "recap": "Dans l’Essonne, l’opérateur Data4 a versé plus de 2 millions d’euros depuis 2020 pour financer des équipements publics, des projets municipaux et un festival à Marcoussis. Ce soutien est considéré comme précieux par la commune, mais il n’a pas suffi à calmer les critiques des riverains qui se plaignent des nuisances sonores générées par le campus.",
-   "points_cles": [
-    "Data4 a investi plus de 2 m€ depuis 2020",
-    "Financement d’équipements publics, projets municipaux et festival",
-    "Les riverains protestent contre les nuisances sonores",
-    "Le soutien est jugé précieux par la commune",
-    "Les critiques restent persistantes"
-   ],
-   "mots_cles": [
-    "Data4",
-    "Marcoussis",
-    "nuisances sonores",
-    "investissement",
-    "communauté"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c6fab0fe09ee06aeb90c2f4b8cc858ac",
-   "titre": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-05T14:00",
-   "recap": "Cédric Villani, médaillé Fields, a publié une tribune au \"Monde\" dans laquelle il affirme que l’intelligence artificielle a, en six mois, résolu de nombreux problèmes mathématiques, provoquant un changement d’ère irréversible dans la discipline. Il compare cette évolution à la nécessité de retaper le grand édifice mathématique, évoquant l’idée de reconstruire ou de réorganiser les fondations de la mathématique traditionnelle.",
-   "points_cles": [
-    "Villani est médaillé Fields.",
-    "IA a résolu plusieurs problèmes mathématiques en six mois.",
-    "Il décrit cela comme un changement d’ère irréversible.",
-    "Il appelle à retaper le grand édifice mathématique.",
-    "La tribune a été publiée dans le \"Monde\"."
-   ],
-   "mots_cles": [
-    "Cédric Villani",
-    "médaillé Fields",
-    "intelligence artificielle",
-    "mathématiques",
-    "changement d’ère"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ea73432b07cbbc383e2bfeff1f2fa0a0",
-   "titre": "EN DIRECT, guerre en Ukraine : le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-05T14:00",
-   "recap": "Le ministre des affaires étrangères français, Jean-Noël Barrot, a annoncé que le nombre de visas de touristes délivrés par la France aux ressortissants russes sera réduit de 50 % en 2027 par rapport à 2025. Cette décision a été faite lors d’une visite en Estonie. En parallèle, la France prévoit de renforcer le contrôle des déplacements des diplomates russes au sein de l’espace Schengen.",
-   "points_cles": [
-    "Réduction de 50 % des visas touristiques russes en 2027",
-    "Annoncée par le ministre Jean-Noël Barrot",
-    "Visite en Estonie comme contexte de l’annonce",
-    "Renforcement du contrôle des diplomates russes dans Schengen"
-   ],
-   "mots_cles": [
-    "France",
-    "Visas touristiques",
-    "Ressortissants russes",
-    "Schengen",
-    "Contrôle des diplomates"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "500834ceec120330f0d881d19fde42f5",
-   "titre": "« En ces temps de crise démocratique, la transparence du lobbying devrait aussi engager les décideurs publics »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/en-ces-temps-de-crise-democratique-la-transparence-du-lobbying-devrait-aussi-engager-les-decideurs-publics_6818563_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-05T14:00",
-   "recap": "Le 10 novembre, le gouvernement a présenté un projet de loi sur l’intégrité publique. Un collectif d’universitaires et de chercheurs a publié une tribune dans le journal « Monde » critiquant le texte. Ils estiment que le projet ne donne pas suffisamment de moyens à la Haute Autorité pour la transparence de la vie publique. La critique souligne un manque de dispositifs efficaces pour contrôler le lobbying et garantir la transparence des décisions publiques. Le débat s’inscrit dans un contexte de crise démocratique où la transparence est jugée essentielle.",
-   "points_cles": [
-    "Projet de loi présenté le 10 novembre",
-    "Collectif universitaire critique le texte",
-    "Manque de moyens pour la Haute Autorité",
-    "Crise démocratique soulignée",
-    "Appel à une meilleure transparence"
-   ],
-   "mots_cles": [
-    "intégrité publique",
-    "Haute Autorité",
-    "transparence",
-    "lobbying",
-    "crise démocratique"
-   ],
-   "nature": "analyse"
-  },
-  {
-   "id": "91f5d8e6707f2e21b36cb65e904ea56e",
-   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-05T13:59",
-   "recap": "La présidentielle de 2027 voit les candidats de gauche, dont Jean-Luc Mélenchon et Raphaël Glucksmann, se livrer à deux meetings distincts, chacun avec sa propre dynamique. Mélenchon, représentant La France insoumise, affiche une forme d’assurance lors de son meeting. Glucksmann, candidat du Parti socialiste et de Place publique, cherche à franchir un cap pour s’imposer comme le troisième homme de la campagne. Les deux candidats se confrontent également à d’autres figures de gauche, notamment le communiste Fabien Roussel. Le match se déroule à distance, avec des rencontres à Le Havre, Paris et Avion. Les enjeux sont de consolider les forces de gauche et de déterminer la hiérarchie des candidats dans la course.",
-   "points_cles": [
-    "Mélenchon affiche assurance",
-    "Glucksmann vise troisième place",
-    "Roussel parmi les concurrents"
-   ],
-   "mots_cles": [
-    "présidentielle 2027",
-    "Mélenchon",
-    "Glucksmann",
-    "La France insoumise",
-    "Parti socialiste"
    ],
    "nature": "fait"
   }
