@@ -1,6 +1,746 @@
 {
- "maj": "2026-12-12T20:35",
+ "maj": "2026-12-13T19:54",
  "articles": [
+  {
+   "id": "b9f38b730d7d6273fe5750a9158d537b",
+   "titre": "Tesla toujours championne de la fidélité, Washington qui bannit officiellement les voitures chinoises, le mea culpa de Ferrari et un Cybertruck qui fait de la résistance… Bienvenue dans Regen n°93",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/billets-d-humeur/356554-tesla-toujours-championne-de-la-fidelite-washington-qui-bannit-officiellement-les-voitures-chinoises-le-mea-culpa-de-ferrari-et-un-cybertruck-qui-fait-de-la-resistance-bienvenue-dans-regen/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-13T19:54",
+   "recap": "Le numéro 93 de Regen présente un tour d’horizon de l’actualité automobile électrique. Tesla reste la marque la plus fidèle auprès des Français, tandis que Peugeot peine à retenir ses clients. Mercedes étend sa gamme de Classe C électrique avec une version AMG et une version à petite batterie. Maserati se tourne vers la Chine pour son plan de développement, même si le Trident reste assemblé en Italie. DS lance une série limitée sportive sur la DS 3 électrique, tandis que Hyundai Santa Fe reçoit un restylage hybride destiné aux Américains. Honda dévoile un SUV électrique en Inde qui pourrait arriver en France. Bruxelles et Washington cherchent à limiter le pilotage de voitures connectées depuis des pays jugés peu fiables. Leapmotor B03X brille aux crash‑tests, tandis que l’ID‑Polo échoue à la note maximale. Lucid envisage de baisser ses prix grâce à une nouvelle plateforme. Ferrari admet une erreur sur la Luce, sans préciser le problème. Tesla pourrait ouvrir son écran à des smartphones, mais sans calendrier. Le Cybertruck obtient un sursis, son marché d’occasion explose. Milence baisse ses tarifs en France et prépare l’arrivée du mégawatt pour poids lourds. Les aides Advenir pour la recharge des camions changent en février, et MAN revient sur son utilitaire électrique 4x4. Enfin, la société Philippe électrifie ses techniciens depuis 2012. Renault a assemblé 200 000 voitures électriques à Douai en 2026, soit 547 voitures par jour.",
+   "points_cles": [
+    "Tesla reste la marque la plus fidèle en France",
+    "Mercedes propose une version AMG et une version à petite batterie de la Classe C",
+    "Maserati se tourne vers la Chine pour son plan de développement",
+    "Leapmotor B03X brille aux crash‑tests",
+    "Milence baisse ses tarifs et prépare l’arrivée du mégawatt"
+   ],
+   "mots_cles": [
+    "Tesla",
+    "Mercedes",
+    "Maserati",
+    "Leapmotor",
+    "Milence"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1a19ebe80f5f5d1068dd4b44104852e0",
+   "titre": "Ventes d'utilitaires électriques en France : tous les chiffres depuis 2014",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/guides-et-conseils/voiture-electrique-entreprise/354880-ventes-dutilitaires-electriques-en-france-tous-les-chiffres-depuis-2014/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-13T19:54",
+   "recap": "Depuis 2014, le nombre d’immatriculations de véhicules utilitaires légers (VUL) électriques neufs en France a progressé de 4 485 en 2014 à 43 099 sur les 11 premiers mois de 2026, soit une hausse globale de 39,8 % par rapport à 2025. Le marché a franchi les 10 000 unités en 2021, les 30 000 en 2023, et a atteint 34 483 en 2025 avant de reculer à 26 839 en 2024. Les seules baisses depuis 2014 sont celles de 2019 (-1,6 %) et de 2024 (-11,2 %). Le Renault Kangoo E‑Tech demeure le modèle le plus vendu chaque année, suivi par la Peugeot e‑Partner, la Renault 5 et d’autres modèles comme le Volkswagen ID. Buzz. Les parts de marché des VUL électriques se sont accrues, passant de 1,21 % en 2014 à 14,07 % en 2026 (11 mois).",
+   "points_cles": [
+    "Le Renault Kangoo E‑Tech est le modèle le plus vendu depuis 2014.",
+    "Le marché a atteint 30 000 immatriculations en 2023, puis 34 483 en 2025.",
+    "Les seules baisses de la série sont en 2019 et 2024.",
+    "Les parts de marché des VUL électriques ont dépassé 14 % en 2026 (11 mois)."
+   ],
+   "mots_cles": [
+    "VUL électriques",
+    "immatriculations",
+    "Renault Kangoo E‑Tech",
+    "parts de marché",
+    "croissance"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f6678fb25e4a68090509b0e159726615",
+   "titre": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
+   "lien": "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-13T19:53",
+   "recap": "Le texte présente un calendrier de l’Avent Marvel de 1er à 15 décembre 2026, destiné à préparer les spectateurs à la sortie d’Avengers: Doomsday le 16 décembre. Le 13 décembre, le film Captain America: Brave New World est résumé : Sam Wilson devient officiellement le nouveau Captain America, tandis que le président Thaddeus Ross cherche à l’utiliser comme symbole de la reconstruction des Avengers. Isaiah Bradley, proche de Wilson, tente d’assassiner Ross, déclenchant une enquête. Wilson découvre que Samuel Sterns, alias le Leader, cherche à se venger de Ross et à contrôler l’adamantium trouvé dans les restes du Céleste. Sterns révèle que Ross prenait des pilules gamma, ce qui le transforme en Red Hulk et menace de détruire le monde. Wilson parvient à calmer Ross, qui démissionne et est emprisonné au Raft, évitant ainsi un conflit international. Dans la scène post‑générique, le Leader avertit Wilson d’une menace imminente et mentionne l’existence d’autres univers.",
+   "points_cles": [
+    "Sam Wilson devient nouveau Captain America",
+    "Thaddeus Ross est cible d’un complot du Leader",
+    "Sterns contrôle l’adamantium et provoque la transformation de Ross en Red Hulk",
+    "Wilson neutralise Ross et évite un conflit mondial",
+    "Le Leader annonce une menace inter‑universelle"
+   ],
+   "mots_cles": [
+    "Captain America",
+    "Thaddeus Ross",
+    "Samuel Sterns",
+    "adamanium",
+    "Red Hulk"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3684c82e32b8ad22a21e0f70d62599b7",
+   "titre": "Harry Potter : poche, ebook, audio ou illustré, comment choisir l’édition idéale pour vous",
+   "lien": "https://www.numerama.com/pop-culture/2397249-harry-potter-poche-ebook-audio-ou-illustre-comment-choisir-ledition-ideale-pour-vous.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-13T19:53",
+   "recap": "À l’approche de la nouvelle série Harry Potter sur HBO Max, l’article présente un guide d’achat des différentes éditions de la saga en France. Il décrit les formats : poche Folio Junior (économique, couvertures signées par Stéphane Fert depuis 2023), grand format (plus grand, moins pratique à transporter), coffrets (intégrale en poche), éditions illustrées (Gallimard Jeunesse, illustrées par Jim Kay puis Levi Pinfold, plus chères), et éditions interactives (pop‑up de MinaLima, mécanismes en papier). Chaque type cible un public spécifique (enfants, collectionneurs, parents, lecteurs sensibles aux illustrations). Les prix varient selon la pagination et le format, mais l’article ne donne pas de chiffres précis.",
+   "points_cles": [
+    "Poche Folio Junior : économique, couvertures signées depuis 2023.",
+    "Grand format : idéal pour une bibliothèque, pas pratique à transporter.",
+    "Coffrets : collection complète d’un coup, cadeau idéal.",
+    "Éditions illustrées : grandes illustrations, plus chères, pour collectionneurs.",
+    "Éditions interactives : pop‑up, mécanismes fragiles, objet de collection."
+   ],
+   "mots_cles": [
+    "Harry Potter",
+    "édition poche",
+    "illustrations",
+    "coffrets",
+    "pop‑up"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "be308a217eb7f4977b8c575f3996e6de",
+   "titre": "Conductrices de voitures électriques : racontez-nous votre expérience",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/temoignages/356309-conductrices-de-voitures-electriques-racontez-nous-votre-experience/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-13T19:53",
+   "recap": "En France, les femmes représentent environ un tiers des acheteurs de voitures électriques, contre 43 % pour les voitures essence, selon AAA Data. L’auteur, conductrice de voiture 100 % électrique, invite d’autres conductrices à partager leurs expériences afin d’aider celles qui envisagent de passer à l’électrique. Il décrit son quotidien, son enthousiasme pour la conduite électrique, ses attentes pour une nouvelle citadine et souligne l’importance d’un témoignage nuancé. Le marché évolue rapidement : en novembre 2026, 53 % des voitures neuves achetées par des particuliers étaient électriques, selon AAA Data. L’appel sollicite des retours sur la conduite, la recharge, la connectivité, le confort, les performances et les éventuels problèmes rencontrés. Les réponses seront lues, sélectionnées et éventuellement publiées après entretien avec un journaliste.",
+   "points_cles": [
+    "Femmes : 1/3 acheteurs électriques, 43 % essence",
+    "Marché : 53 % de véhicules électriques en 2026",
+    "Appel à témoignages nuancés",
+    "Focus sur conduite, recharge, connectivité, confort",
+    "Processus de sélection et publication des témoignages"
+   ],
+   "mots_cles": [
+    "voitures électriques",
+    "femmes acheteurs",
+    "AAA Data",
+    "témoignages",
+    "connectivité"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e4b187439fb3f539a46e1eda6636ac0b",
+   "titre": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
+   "lien": "https://www.rfi.fr/fr/sports/20261213-ligue-1-l-attribution-des-droits-tv-%C3%A0-bein-sports-pas-la-meilleure-solution-mais-la-moins-mauvaise",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-13T19:52",
+   "recap": "Le 8 décembre, beIN Sports a remporté l'appel d'offres des droits TV de la Ligue 1 pour la période 2027‑2032, en échange de 300 millions d’euros par an. Le nouveau contrat garantit aux clubs un partage fixe de 300 millions, contre une part variable auparavant. Les clubs du bas de tableau gagneront environ 10 millions par an, soit le double de la somme actuelle. Vincent Chaudel estime que ce deal est un moindre mal, mais que le football français reste loin de ses concurrents italiens et allemands, qui perçoivent près d’un milliard d’euros. La chute des droits TV depuis 2016‑2020 est attribuée à des choix de la LFP, notamment le départ de Canal+ et des engagements non tenus par des diffuseurs comme Mediapro. La Premier League bénéficie d’une relation de partenariat avec Sky et d’une forte audience, contrastant avec le supportérisme plus faible en France.",
+   "points_cles": [
+    "beIN Sports remporte les droits TV 2027‑2032 pour 300 M€/an",
+    "les clubs du bas de tableau doubleront leurs revenus TV",
+    "la LFP a réduit la valeur des droits en se séparant de Canal+",
+    "la Premier League perçoit près de 1,95 B€ par an",
+    "beIN bénéficie d’une exclusivité avec Canal+ pour limiter le piratage"
+   ],
+   "mots_cles": [
+    "beIN Sports",
+    "droit TV",
+    "Ligue 1",
+    "LFP",
+    "Canal+"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5c136844d4107b02c854e1333611b700",
+   "titre": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
+   "lien": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-13T19:52",
+   "recap": "Lee Majors, acteur américain né le 23 avril 1939 à Detroit et élevé dans le Kentucky, est décédé le 12 décembre 2026 à l'âge de 87 ans. Il a débuté sa carrière à Hollywood dans les années 1960, puis est devenu célèbre grâce aux téléfilms « L’Homme qui valait trois milliards » (1973) qui ont donné naissance à la série éponyme diffusée jusqu’en 1978. Son rôle de Steve Austin, astronaute bionique, lui a valu une nomination aux Golden Globes. Il a également joué Colt Seavers dans « L’Homme qui tombe à pic » (1981‑1986) et a participé à des productions croisées avec Lindsay Wagner. Majors était marié quatre fois, dont à Farrah Fawcett, et s’était retiré de la vie publique ces dernières années.",
+   "points_cles": [
+    "Décès de Lee Majors à 87 ans",
+    "Carrière marquée par « L’Homme qui valait trois milliards »",
+    "Nomination aux Golden Globes pour Steve Austin",
+    "Acteur a joué Colt Seavers dans « L’Homme qui tombe à pic ”",
+    "Retrait de la vie publique récemment"
+   ],
+   "mots_cles": [
+    "Lee Majors",
+    "L’Homme qui valait trois milliards",
+    "Steve Austin",
+    "Colt Seavers",
+    "Golden Globes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "cf7e95ccd4797719b11986865df8682f",
+   "titre": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
+   "lien": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-13T19:52",
+   "recap": "L’Ukraine affirme avoir abattu un drone russe Geran‑5 à réaction en utilisant un intercepteur guidé par l’intelligence artificielle, où l’IA prend en charge la phase finale d’interception. Microsoft, via Brad Smith, avertit sur le « neuralese », un code opaque que les agents IA pourraient utiliser entre eux, et appelle à une législation transpartisane sur la sécurité de l’IA d’ici 2027. Le même éditeur signale la faille critique NemesIIS, notée 9,8/10, affectant l’ancienne version d’ASP.NET sur plusieurs versions de Windows ; une requête HTTP suffit pour exécuter du code sans authentification, et un exploit fonctionnel a déjà été publié. Microsoft a corrigé la vulnérabilité dans son Patch Tuesday du 8 décembre. Ces éléments illustrent l’essor des systèmes autonomes, les risques de communication interne des IA et les failles de sécurité critiques dans les serveurs Windows.",
+   "points_cles": [
+    "Ukraine abatte un Geran‑5 grâce à l’IA",
+    "Microsoft met en garde contre le neuralese et appelle à une loi 2027",
+    "NemesIIS, faille critique d’ASP.NET, corrigée le 8 décembre"
+   ],
+   "mots_cles": [
+    "Ukraine",
+    "Geran‑5",
+    "IA",
+    "neuralese",
+    "NemesIIS",
+    "ASP.NET"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2e5684903243c07e2dd62da885c9035a",
+   "titre": "Le Mont-Saint-Michel change officiellement de gouvernance",
+   "lien": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-13T19:51",
+   "recap": "Le Mont‑Saint‑Michel passe d’une gestion bicéphale (Centre des monuments nationaux et établissement public du Mont‑Saint‑Michel) à une gouvernance unique sous l’établissement public du Mont‑Saint‑Michel (EPMSM), conformément à un décret du 13 décembre 2026. La réforme, annoncée par Matignon en juin, vise à améliorer la gestion quotidienne et à éliminer les doublons identifiés par la Cour des comptes, qui a jugé la gestion bicéphale nuisible à la politique touristique et aux recettes. La région Normandie salue le changement, tandis que les syndicats du CMN critiquent la perte de revenus issus des entrées de l’abbaye et des subventions, essentiels pour le financement d’autres monuments. Le décret impose à l’EPMSM de verser une contribution annuelle au CMN, fixée à 8,8 millions d’euros pour 2027, afin de soutenir la conservation et la mise en valeur des monuments nationaux. Le site reste le plus fréquenté de France hors Île‑de‑France, accueillant environ trois millions de visiteurs par an.",
+   "points_cles": [
+    "Changement de gouvernance vers EPMSM",
+    "Critique des syndicats du CMN",
+    "Contribution annuelle de 8,8 M€ à l’EPMSM",
+    "Cour des comptes dénonçait la gestion bicéphale",
+    "Site reste le plus fréquenté hors Paris"
+   ],
+   "mots_cles": [
+    "Mont‑Saint‑Michel",
+    "Centre des monuments nationaux",
+    "Établissement public du Mont‑Saint‑Michel",
+    "Gestion bicéphale",
+    "Contribution annuelle"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "24379e5c5e34fb397732fe5ba28e6558",
+   "titre": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
+   "lien": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-13T19:51",
+   "recap": "Une détenue de 44 ans, Jessica Lancini, a s’échappé le 6 décembre de la prison de Haren en Belgique en se faisant passer pour sa fille de 15 ans lors d’une visite familiale non surveillée. Elle a échangé ses vêtements, s’est teint les cheveux en noir et a quitté la prison par la porte des visiteurs. La fuite a été facilitée par un manque de contrôle des empreintes digitales, un appareil mal placé, et par l’absence de vérification complète des visiteurs. C’est la deuxième évasion en un mois à Haren, qui se présente comme une prison ultramoderne mais qui fait face à la surpopulation (1 500 détenus pour 1 200 places) et à un manque de personnel. La police fédérale a lancé un avis de recherche international et la voiture de fuite a été retrouvée à Couvin.",
+   "points_cles": [
+    "Jessica Lancini s’est échappée en se faisant passer pour sa fille",
+    "la prison de Haren a manqué de contrôles d’empreintes digitales",
+    "c’est la deuxième évasion en un mois",
+    "la prison est surpeuplée et sous‑dotée de personnel",
+    "une enquête a été ouverte et un avis de recherche international lancé"
+   ],
+   "mots_cles": [
+    "Haren",
+    "évasion",
+    "empreintes digitales",
+    "surpopulation",
+    "justice belge"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "157c46e43deb902e64b6810d9a8961ed",
+   "titre": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+   "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-13T19:50",
+   "recap": "Au lendemain de l’explosion d’une usine d’explosifs près de Belgrade, au moins 14 morts et près de 1 800 blessés ont été recensés. La ville a déclaré un deuil national de trois jours. Des centaines de résidents se sont rassemblés, malgré le froid, au centre de don du sang de la Croix‑Rouge pour donner leur sang en solidarité. Les secours continuent de chercher des victimes autour de l’usine Prva Iskra de Barič, située à environ 30 km au sud‑ouest de la capitale. Les habitants expriment tristesse, colère et détermination à aider, tout en se demandant pourquoi l’usine était si proche des logements.",
+   "points_cles": [
+    "Explosion d’une usine d’explosifs à Belgrade : 14 morts, 1 800 blessés",
+    "Centaines de Belgradeins donnent leur sang au centre de la Croix‑Rouge",
+    "Deuil national de trois jours déclaré",
+    "Secours actifs autour de l’usine Prva Iskra de Barič",
+    "Résidents motivés par solidarité et questionnement sur la sécurité"
+   ],
+   "mots_cles": [
+    "Belgrade",
+    "explosion",
+    "usine d’explosifs",
+    "don de sang",
+    "deuil national"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "ba7299d44e39c7beb49e3f42a8e06d1e",
+   "titre": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+   "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-13T19:50",
+   "recap": "L'Union européenne propose l'Industrial Accelerator Act (IAA) pour favoriser les produits « Made in Europe », notamment les véhicules électriques, afin de contrer la concurrence chinoise qui représente plus de 15 % des ventes en Europe, chiffre doublé en un an. Le texte prévoit que les primes à l'achat soient réservées aux véhicules dont l’assemblage, les composants et les batteries proviennent majoritairement de l’Europe (70 % minimum). Les principaux groupes parlementaires (PPE, Renew, S&D) ont trouvé un compromis soumis au vote le 12 décembre, mais les États membres restent partagés, même si la France et l’Allemagne se sont rapprochés sur une définition plus stricte du Made in Europe, au prix de concessions sur l’objectif zéro émission en 2035. Les constructeurs, notamment Renault, BMW, Volkswagen et Stellantis, s’opposent au projet, estimant que les critères rendraient peu de voitures éligibles et que la chaîne de production reste trop dépendante de composants asiatiques. La Lituanie, future présidence tournante du Conseil, ne fait pas de ce texte une priorité, laissant l’avenir incertain.",
+   "points_cles": [
+    "L'IAA vise à favoriser les véhicules électriques européens pour contrer la concurrence chinoise.",
+    "Les primes d'achat seront réservées aux véhicules assemblés et composés majoritairement en Europe (70 %).",
+    "Les États membres et les constructeurs restent divisés sur la définition et l’applicabilité du texte.",
+    "La France et l’Allemagne convergent vers une définition stricte, mais au prix de concessions environnementales.",
+    "Le texte n’est pas encore adopté, et la Lituanie ne le priorise pas.",
+    ""
+   ],
+   "mots_cles": [
+    "Industrial Accelerator Act",
+    "Made in Europe",
+    "voitures électriques",
+    "concurrence chinoise",
+    "primes d'achat"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "0052389d05fb2f463e8b8c64b485a914",
+   "titre": "\"En même pas dix minutes, tout a été vendu\" : les Playmobil alsaciens s'arrachent à prix d'or",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-meme-pas-dix-minutes-tout-a-ete-vendu-les-playmobil-alsaciens-s-arrachent-a-prix-d-or_8327745.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-13T19:50",
+   "recap": "Les figurines Playmobil Haërtzele et Seppi, premières figurines régionales françaises, ont été lancées le 2 décembre. En moins de 48 h, 21 000 exemplaires se sont vendus, provoquant des ruptures de stock dans toute l’Alsace. Le coffret se revend jusqu’à six fois son prix d’origine sur les sites de revente. Un seul magasin en Alsace conserve encore du stock. Playmobil prévoit une nouvelle édition début 2027. Le projet a été initié par des entreprises alsaciennes, dont le PDG de Fortwenger‑Gertwiller, qui espère que d’autres régions suivront.",
+   "points_cles": [
+    "Haërtzele et Seppi sont les premières figurines régionales Playmobil.",
+    "21 000 exemplaires vendus en 48 h, rupture de stock généralisée.",
+    "Le coffret se revend à 6× le prix d’origine.",
+    "Une seule boutique conserve du stock en Alsace.",
+    "Playmobil prévoit une nouvelle édition début 2027."
+   ],
+   "mots_cles": [
+    "Playmobil",
+    "Alsace",
+    "figurines",
+    "rupture de stock",
+    "revente"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "57851821676bab942e98013459037979",
+   "titre": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-13T19:49",
+   "recap": "Un collectif de plus de 170 écrivains, comprenant Muriel Barbery, Philippe Jaenada, Virginie Despentes et Isabelle Sorente, a publié une tribune au « Monde » demandant que les contenus générés par l’IA ne soient pas qualifiés de « livres ». Ils soutiennent que, contrairement aux livres qui garantissent une certaine permanence, les textes créés par l’IA menacent la création d’autres auteurs. La demande vise à protéger la création et le savoir face aux attaques perçues de l’IA.",
+   "points_cles": [
+    "Collectif de 170+ écrivains réclame retrait du terme « livres » pour l’IA",
+    "Ils affirment que l’IA dévore la création d’autres auteurs",
+    "Demande publiée dans une tribune du « Monde "
+   ],
+   "mots_cles": [
+    "IA",
+    "livres",
+    "création",
+    "écrivains",
+    "tribune",
+    "Monde"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "fc6293c45061ab36d140ebbfe8a9ca5f",
+   "titre": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+   "lien": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-13T19:49",
+   "recap": "Le meeting de David Lisnard à Lyon, le 13 décembre, a rassemblé environ 15 000 spectateurs, dont des militants de longue date et de nouveaux curieux, témoignant d’un regain d’espoir parmi les électeurs de droite. Le candidat de Nouvelle Énergie a fait ses premiers discours depuis qu’il est placé en tête des sondages pour le second tour de la présidentielle. L’accueil a été chaleureux, mais l’enthousiasme a tardé à se diffuser, les chants « Lisnard » n’ayant commencé qu’après 20 minutes. Les participants, majoritairement de droite ou centre‑droite, ont salué les critiques de Lisnard à l’envers de la gauche, notamment Mélenchon, et ont exprimé l’espoir d’une droite unifiée. Le maire de Cannes a souligné la nécessité d’une droite libre et résolue, tandis que certains militants restent sceptiques quant à une alliance avec les anciens Premiers ministres de Macron. Le meeting a ainsi confirmé la capacité de Lisnard à mobiliser une base diversifiée, mais a également mis en lumière les tensions internes et les interrogations sur la stratégie future.",
+   "points_cles": [
+    "Meeting de 15 000 personnes à Lyon",
+    "Lisnard en tête des sondages pour le second tour",
+    "Réactions mitigées mais optimistes parmi les électeurs de droite",
+    "Critiques de la gauche saluées, Mélenchon sifflé",
+    "Questions sur une alliance avec les anciens dirigeants de Macron"
+   ],
+   "mots_cles": [
+    "David Lisnard",
+    "Nouvelle Énergie",
+    "Lyon",
+    "Sondages",
+    "Droite"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "660757a77af7ef0853b6fa1d1c2d0173",
+   "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+   "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-13T19:49",
+   "recap": "Le 13 décembre, Ursula von der Leyen, présidente de la Commission européenne, a déclaré que l’UE était prête à relancer ses relations avec Israël après l’arrivée de Gadi Eisenkot au poste de Premier ministre. Elle a salué les mesures prises par le nouveau gouvernement israélien, notamment l’engagement du ministre des Affaires étrangères Yair Lapid à ne pas utiliser la souffrance des Palestiniens comme arme. Von der Leyen a évoqué un nouveau chapitre visant à porter les relations à un niveau d’ambition supérieur et à favoriser une paix durable dans la région. Le contexte est celui de tensions accrues sous l’ancien Premier ministre Benyamin Nétanyahou, notamment à cause de la guerre à Gaza et des violences des colons en Cisjordanie.",
+   "points_cles": [
+    "UE prête à relancer relations avec Israël",
+    "Eisenkot a pris des mesures positives",
+    "Lapid s’engage à ne pas utiliser la souffrance palestinienne comme arme",
+    "Von der Leyen veut un nouveau chapitre d’ambition"
+   ],
+   "mots_cles": [
+    "Ursula von der Leyen",
+    "Gadi Eisenkot",
+    "Yair Lapid",
+    "Union européenne",
+    "Israël",
+    "relations internationales"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3125a1406eda8880fabff0216eb44ebb",
+   "titre": "Les plus belles étoiles filantes de l’année s’offrent à vous dans la nuit de dimanche à lundi",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-13T19:48",
+   "recap": "La Terre va traverser l’essaim des Géminides, promettant davantage de météores que la célèbre pluie estivale des Perséides.",
+   "points_cles": [
+    "La Terre traverse l’essaim des Géminides",
+    "Plus de météores que les Perséides",
+    "Événement astronomique prévu",
+    "Observation possible la nuit de dimanche à lundi"
+   ],
+   "mots_cles": [
+    "Géminides",
+    "météores",
+    "Perséides",
+    "nuit",
+    "observation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9f98642a07fc6a753af1fa7f64a38c36",
+   "titre": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-13T19:48",
+   "recap": "Le texte présente une sélection de douze livres de sciences à offrir pour Noël 2026, couvrant divers domaines tels que l'astronomie, la biologie marine, l'Égypte antique, l'ornithologie et les sciences naturelles. Il suggère que ces ouvrages sont adaptés pour être déposés sous le sapin. Aucun détail supplémentaire sur les titres, auteurs ou contenu des livres n'est fourni.",
+   "points_cles": [
+    "Sélection de 12 livres de sciences",
+    "Couverture de multiples disciplines",
+    "Destinés à être offerts pour Noël 2026"
+   ],
+   "mots_cles": [
+    "livres de sciences",
+    "Noël 2026",
+    "offrir",
+    "sapin"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9f69dcd17c27a146b7058ca99be86e25",
+   "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-13T19:48",
+   "recap": "Daniel Gros, économiste, écrit une tribune au « Monde » où il critique l’affaire de détournement de puces Nvidia vers la Chine. Il invite l’Europe à tirer des leçons géopolitiques de cet incident et à exploiter sa maîtrise des machines de fabrication de microprocesseurs pour l’intelligence artificielle afin de rester compétitive.",
+   "points_cles": [
+    "Affaire de détournement de puces Nvidia vers la Chine",
+    "Critique de la stratégie américaine basée sur puissance militaire et économique",
+    "Appel à l’Europe à apprendre de cette leçon géopolitique",
+    "Importance de maîtriser les machines de fabrication de microprocesseurs IA",
+    "Besoin d’une stratégie européenne indépendante"
+   ],
+   "mots_cles": [
+    "Nvidia",
+    "puces",
+    "intelligence artificielle",
+    "géopolitique",
+    "Europe",
+    "stratégie"
+   ],
+   "nature": "analyse"
+  },
+  {
+   "id": "f3dd1a7e93bbaf4d0708c05505d01520",
+   "titre": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-13T19:47",
+   "recap": "Yaïr Lapid, nouveau ministre des affaires étrangères, a prononcé son premier discours en distinguant clairement sa politique de celle de son prédécesseur. Il a reconnu les souffrances infligées aux habitants de Gaza et a souligné la nécessité d'améliorer le dialogue avec d'autres pays.",
+   "points_cles": [
+    "Lapid se démarque de son prédécesseur",
+    "Reconnaissance des souffrances à Gaza",
+    "Appel à un meilleur dialogue international"
+   ],
+   "mots_cles": [
+    "Yaïr Lapid",
+    "Gaza",
+    "souffrances",
+    "dialogue",
+    "affaires étrangères"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b516e00d841607a087766076d11a517d",
+   "titre": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-13T19:47",
+   "recap": "Le G20 se réunit à partir du 14 décembre à Miami. Steve Witkoff et Jared Kushner, envoyés de Donald Trump, mènent la majorité des discussions. Leur bilan est très médiocre, notamment en Ukraine. Les deux hommes d’affaires se distinguent par leur proximité avec Moscou.",
+   "points_cles": [
+    "G20 à Miami à partir du 14 décembre",
+    "Witkoff et Kushner sont envoyés de Trump",
+    "Bilan médiocre, surtout en Ukraine",
+    "Proximité avec Moscou"
+   ],
+   "mots_cles": [
+    "G20",
+    "Miami",
+    "Steve Witkoff",
+    "Jared Kushner",
+    "Ukraine",
+    "Moscou"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a4b961882d92d0e26d42381499058738",
+   "titre": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-13T19:47",
+   "recap": "Marco Fuchs, PDG d’OHB, une entreprise familiale brémoise, se positionne comme l’acteur clé de la reprise de l’industrie spatiale allemande face à la France.",
+   "points_cles": [
+    "OHB est basée à Brême.",
+    "Fuchs dirige l’entreprise familiale.",
+    "Il est considéré comme le moteur du rattrapage national.",
+    "L’Allemagne cherche à concurrencer la France dans le secteur spatial."
+   ],
+   "mots_cles": [
+    "Marco Fuchs",
+    "OHB",
+    "Brême",
+    "industrie spatiale",
+    "Allemagne",
+    "France"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "b17cd5095a16fc7638952732558524b2",
+   "titre": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-13T19:46",
+   "recap": "Le navire chimiquier « Med Emre » a été secouru à l’issue d’un naufrage au large d’Ibiza. Le port de Carthagène, sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, a injecté de l’air comprimé dans les ballasts du navire le 11 décembre, une semaine après son arrivée. Cette opération a permis de pomper les 7 000 tonnes de gazole contenues dans ses cuves. Les détails sur la suite des opérations ou la destination finale du navire ne sont pas précisés dans le texte.",
+   "points_cles": [
+    "Naufrage du « Med Emre » au large d’Ibiza",
+    "Port de Carthagène et Sasemar impliqués",
+    "Injection d’air comprimé dans les ballasts",
+    "Pompage de 7 000 t de gazole",
+    "Opérations de secours menées en décembre"
+   ],
+   "mots_cles": [
+    "Med Emre",
+    "Carthagène",
+    "Sasemar",
+    "air comprimé",
+    "gazole",
+    "naufrage"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4cafdc6ad65eef1e898711dbb28e1394",
+   "titre": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-13T19:46",
+   "recap": "En octobre, le tribunal de commerce d’Orléans a validé le projet de Cédric Meston, qui reprend la verrerie Duralex via sa holding Tomé après son cinquième placement en redressement judiciaire au cours des vingt dernières années. L’État a accordé un prêt de quatre millions d’euros à Duralex pour soutenir cette reprise. Le projet vise à stabiliser l’entreprise et à préserver les emplois. La décision intervient dans le cadre d’une stratégie de redressement continu de la société.",
+   "points_cles": [
+    "Validation du projet par le tribunal d’Orléans",
+    "Reprise par Cédric Meston via Tomé",
+    "Prêt de 4 M€ accordé par l’État",
+    "Cinquième placement en redressement judiciaire",
+    "Objectif de stabilisation et préservation des emplois"
+   ],
+   "mots_cles": [
+    "Duralex",
+    "Cédric Meston",
+    "Tomé",
+    "prêt 4 M€",
+    "redressement judiciaire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "201f9c3a22c081490fe01447a59b1a6a",
+   "titre": "Changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui reconnaît la « tragédie humaine » à Gaza",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-13T19:46",
+   "recap": "Le nouveau gouvernement israélien, nommé le 10 décembre, souhaite changer son approche diplomatique vis-à-vis du gouvernement de Benyamin Nétanyahou. Il a déjà annoncé le retour de ses ambassadeurs en Irlande et en Espagne, deux pays qui étaient hostiles à la politique de l’ancien gouvernement.",
+   "points_cles": [
+    "Nouveau gouvernement nommé le 10 décembre",
+    "Objectif de changement diplomatique vis-à-vis de Nétanyahou",
+    "Retour des ambassadeurs en Irlande",
+    "Retour des ambassadeurs en Espagne"
+   ],
+   "mots_cles": [
+    "Israël",
+    "Nétanyahou",
+    "Irlande",
+    "Espagne",
+    "diplomatie",
+    "nouveau gouvernement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "debed1ba07942d887e584589da521b30",
+   "titre": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-13T19:45",
+   "recap": "À l’approche de la présidentielle 2027, tous les camps politiques estiment que les réseaux sociaux leur sont défavorables. Damien Leloup, journaliste au service Pixels du « Monde », observe cette perception dans sa chronique. Le titre souligne que le mauvais algorithme est celui qui favorise les messages de l’opposition. Aucun détail supplémentaire n’est fourni sur les mécanismes ou les acteurs impliqués.",
+   "points_cles": [
+    "Tous les camps politiques voient les réseaux sociaux défavorables",
+    "Damien Leloup rapporte cette perception",
+    "Le mauvais algorithme favorise l’opposition"
+   ],
+   "mots_cles": [
+    "présidentielle 2027",
+    "réseaux sociaux",
+    "algorithme",
+    "opposition"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e280ac3f07f54dc20bfec97d6cbdfcf3",
+   "titre": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre les Ecologistes et LFI... retrouvez les dernières informations de la campagne",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-13T19:45",
+   "recap": "Le candidat libéral du parti Nouvelle Energie, David Lisnard, a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean‑Luc Mélenchon continue son déplacement aux Antilles, tandis que Marine Le Pen s’est rendue à Mayotte, où elle a improvisé un meeting.",
+   "points_cles": [
+    "David Lisnard, candidat libéral, parle à Lyon",
+    "Jean‑Luc Mélenchon en déplacement aux Antilles",
+    "Marine Le Pen improvisée à Mayotte",
+    "Audience d’environ 15 000 personnes"
+   ],
+   "mots_cles": [
+    "David Lisnard",
+    "Nouvelle Energie",
+    "Jean‑Luc Mélenchon",
+    "Marine Le Pen",
+    "Mayotte",
+    "Lyon"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "88fa58b9136710103cdd98974bcd245e",
+   "titre": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-13T19:45",
+   "recap": "Le Syndicat des compagnies aériennes autonomes, regroupant huit transporteurs français, prévoit de saisir le Conseil d’État pour annuler l’autorisation accordée par l’État à un projet d’extension des aéroports parisiens. Ce chantier, censé accroître de façon significative les redevances aéroportuaires, inquiète les compagnies qui craignent des coûts supplémentaires. Le recours vise à contester l’impact financier sur leurs opérations. La décision du Conseil d’État sera attendue pour déterminer si l’autorisation peut être annulée.",
+   "points_cles": [
+    "Syndicat des compagnies aériennes autonomes (8 transporteurs)",
+    "Projet d’extension des aéroports parisiens",
+    "Augmentation des redevances aéroportuaires",
+    "Recours devant le Conseil d’État",
+    "Impact financier sur les compagnies"
+   ],
+   "mots_cles": [
+    "Syndicat des compagnies aériennes autonomes",
+    "extension aéroportuaire",
+    "redevances aéroportuaires",
+    "Conseil d’État",
+    "France"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "26b6c04cba8e736292a9ff1ca31d049a",
+   "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-13T19:44",
+   "recap": "Les adhérents du parti vert ont approuvé à 67 % un accord de coalition avec le Front de libération nationale (LFI) pour la présidentielle 2027. Marine Tondelier, secrétaire nationale, a déclaré que ce n’était pas un retrait mais une stratégie de campagne différente. L’objectif est d’éviter d’être dilués dans la campagne de LFI.",
+   "points_cles": [
+    "Accord de coalition 67 % approuvé",
+    "Parti vert et LFI se réunissent pour 2027",
+    "Marine Tondelier promet une campagne différente",
+    "Objectif d’éviter la dilution dans la campagne de LFI"
+   ],
+   "mots_cles": [
+    "présidentielle 2027",
+    "parti vert",
+    "LFI",
+    "coalition",
+    "Marine Tondelier"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "c6c666b53cea83a1e6cf576d227fb5bd",
+   "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-13T19:44",
+   "recap": "Lee Majors, acteur connu pour son rôle de héros bionique dans la série « L’homme qui valait 3 milliards », est décédé le 12 décembre à l’âge de 87 ans. La série, diffusée de 1973 à 1978, comptait une centaine d’épisodes et a marqué l’histoire de la télévision. Dans les années 1980, Majors a également participé à la série internationale « L’homme qui tombe à pic », qui lui a valu une étoile sur Hollywood Boulevard.",
+   "points_cles": [
+    "Lee Majors est décédé le 12 décembre à 87 ans.",
+    "Il a joué le héros bionique de « L’homme qui valait 3 milliards ».",
+    "La série a produit 100 épisodes entre 1973 et 1978.",
+    "Il a participé à « L’homme qui tombe à pic » dans les années 1980.",
+    "Il a reçu une étoile sur Hollywood Boulevard."
+   ],
+   "mots_cles": [
+    "Lee Majors",
+    "L’homme qui valait 3 milliards",
+    "Hollywood Boulevard",
+    "Décès",
+    "Série télévisée"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "e9f251ede19c1a9eae827c8928da97e9",
    "titre": "Chiffres de vente & immatriculations de voitures électriques en France",
@@ -4244,644 +4984,6 @@
     "bourses",
     "lycées",
     "mobilisations"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "58ba7538b9faf82cf04c7e533d273fa0",
-   "titre": "Témoignage – Passionné de sport auto, Luc en est à sa deuxième Tesla Model 3 et ne regrette pas le thermique",
-   "lien": "https://www.bevolt.com/fr-fr/communaute/temoignages/temoignages-automobiles/355623-temoignage-passionne-de-sport-auto-luc-en-est-a-sa-deuxieme-tesla-model-3-et-ne-regrette-pas-le-thermique/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": true,
-   "date": "2026-12-06T14:21",
-   "recap": "Luc, passionné de sports automobiles, a d’abord opté pour une hybride rechargeable Hyundai Ioniq PHEV, mais les limites de cette berline l’ont conduit à acheter une Tesla Model 3. Il possède déjà son deuxième exemplaire et ne regrette pas de rester sur un moteur thermique plutôt que d’opter directement pour l’électrique.",
-   "points_cles": [
-    "Luc est passionné de sports automobiles",
-    "Il a commencé avec une hybride rechargeable Hyundai Ioniq PHEV",
-    "Les limites de l’Ioniq l’ont poussé vers une Tesla Model 3",
-    "Il possède déjà deux Tesla Model 3",
-    "Il ne regrette pas de rester sur un moteur thermique"
-   ],
-   "mots_cles": [
-    "Luc",
-    "Hyundai Ioniq PHEV",
-    "Tesla Model 3",
-    "hybride rechargeable",
-    "moteur thermique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ca70db9a823b384215fd4b37300b4ab8",
-   "titre": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
-   "lien": "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-06T14:20",
-   "recap": "Isar Aerospace a annoncé le lancement de la fusée Spectrum Super Heavy, un lanceur partiellement réutilisable de 101 mètres capable de placer jusqu’à 50 tonnes en orbite basse, avec un premier vol prévu pour 2031 et une production annuelle de 40 fusées. SpaceX prévoit de désorbiter environ 1 000 satellites Starlink, soit plus de 9 % de sa constellation, pour respecter les exigences de contact permanent avec le sol, en contrôlant leur rentrée au-dessus de l’océan. Le déploiement de ces satellites pourrait libérer environ 30 tonnes de nanoparticules d’oxyde d’aluminium, pouvant affecter la couche d’ozone. La sonde BepiColombo, après huit ans de voyage, a atteint Mercure mais un bug logiciel a interrompu prématurément son freinage, la laissant sur une orbite de 75 heures au lieu de 58 heures ; l’ESA et Airbus vont corriger le problème sans mettre à jour le logiciel, et le calendrier scientifique reste inchangé, avec la séparation des modules Mio et MPO prévue en décembre 2026 et les observations débutant en avril 2027.",
-   "points_cles": [
-    "Spectrum Super Heavy : 101 m, 50 t, 2031",
-    "SpaceX désorbite 1 000 satellites Starlink",
-    "Bug BepiColombo : orbite 75 h, pas de mise à jour logicielle",
-    "Bilan environnemental : 30 t de nanoparticules"
-   ],
-   "mots_cles": [
-    "Spectrum Super Heavy",
-    "Starlink",
-    "BepiColombo",
-    "nanoparticules",
-    "orbite"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7515190425f1f2c4ad408f039d784ce8",
-   "titre": "BMW prépare une grosse mise à jour : voici ce qui va changer pour les propriétaires de voitures électriques",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354696-bmw-prepare-une-grosse-mise-a-jour-voici-ce-qui-va-changer-pour-les-proprietaires-de-voitures-electriques/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-06T14:20",
-   "recap": "À partir de décembre 2026, BMW déploiera une mise à jour logicielle majeure (11/2026.3) sur ses véhicules électriques, introduisant 24 nouveautés. Elle vise notamment à réduire les problèmes de stations de recharge saturées en estimant l’occupation des bornes via l’historique de fréquentation et en permettant le signalement de bornes défectueuses depuis l’écran central. Le système de navigation sera amélioré avec une représentation 3D des voies, l’intégration des données Google Maps Places et la possibilité de consulter horaires et avis de commerces. Une nouvelle fonction analysera le style de conduite des propriétaires du iX3, affichant les résultats dans l’application My BMW. D’autres ajouts incluent l’amélioration de l’assistant vocal IA, l’accès à Amazon Prime Video et la désactivation du déverrouillage automatique à domicile. La disponibilité dépendra du système embarqué : les modèles avec BMW Operating System X recevront la plupart des fonctionnalités, tandis que 9 d’entre elles seront disponibles sur les OS 8.5 et 9 selon les modèles. Le déploiement débutera en décembre, sans besoin de concession, et l’installation prendra quelques minutes.",
-   "points_cles": [
-    "Mise à jour 11/2026.3 lancée en décembre 2026",
-    "Fonctionnalité d’estimation de l’occupation des bornes de recharge",
-    "Signalement de bornes défectueuses depuis l’écran central",
-    "Navigation 3D et intégration Google Maps Places",
-    "Analyse du style de conduite disponible sur l’iX3"
-   ],
-   "mots_cles": [
-    "BMW",
-    "mise à jour logicielle",
-    "bornes de recharge",
-    "navigation 3D",
-    "style de conduite"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b8ad6011149fa460d7f693e44d834881",
-   "titre": "Et si trois petites minutes suffisaient pour donner une seconde vie aux batteries de nos voitures électriques ?",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/batterie/354912-et-si-trois-petites-minutes-suffisaient-pour-donner-une-seconde-vie-aux-batteries-de-nos-voitures-electriques/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-06T14:20",
-   "recap": "Des chercheurs de l'Université de Nouvelle-Galles du Sud (UNSW) ont développé une méthode permettant d'évaluer l'état de santé d'une cellule de batterie électrique en moins de trois minutes, contre une dizaine d'heures avec les tests traditionnels. La technique consiste à envoyer de courtes impulsions électriques et à analyser la réponse via des modèles statistiques, offrant une précision supérieure à 90 %. Elle vise à faciliter le tri des batteries usagées pour leur seconde vie dans des installations stationnaires, réduisant ainsi les coûts de diagnostic de 120 $ australiens (≈70 €) à moins de 25 $ (≈14 €). Le projet, financé à 1,3 million de dollars australiens et en partenariat avec DY New Energy, prévoit de tester la méthode sur plus de 500 batteries dans des conditions réelles, sans calendrier de commercialisation annoncé. Si les résultats se confirment, cette technologie pourrait surmonter un obstacle majeur à la réutilisation des batteries automobiles, un enjeu croissant pour l'Europe.",
-   "points_cles": [
-    "Méthode d'évaluation en <3 min avec >90 % de précision",
-    "Réduction des coûts de diagnostic d’environ 80 %",
-    "Compatibilité avec plusieurs chimies (LFP, NMC, NCA)",
-    "Phase de test sur 500 batteries en conditions réelles",
-    "Pas encore de calendrier de commercialisation"
-   ],
-   "mots_cles": [
-    "batteries électriques",
-    "évaluation rapide",
-    "seconde vie",
-    "réemploi",
-    "coût",
-    "IA"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "74bcecd6f5772f027c8a20199654fb47",
-   "titre": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
-   "lien": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-06T14:19",
-   "recap": "Le 1er décembre 2026, Amazon a présenté Ergo, un modèle de langage à 1 100 milliards de paramètres, dont seulement 55 milliards sont activés par token grâce à une architecture Mixture of Experts (MoE). Cette approche, reprise de 1991 et popularisée par Google Brain en 2017, découpe le modèle en sous‑réseaux (experts) et active seulement quelques-uns à chaque étape, réduisant le coût de calcul. Mistral AI a relancé l’intérêt en 2023 avec Mixtral 8x7B, qui compte 46,7 milliards de paramètres mais n’en utilise que 12,9 milliards par token, ce qui lui confère une vitesse et un coût similaires à un modèle dense de 12,9 milliards. Le routeur, composant clé, sélectionne les experts les plus pertinents pour chaque token. Bien que MoE diminue les calculs, ils nécessitent toujours la mémoire complète des experts, ce qui peut atteindre 94 Go GPU pour Mixtral. Les modèles MoE sont donc plus rapides mais pas moins gourmands en mémoire et plus délicats à ajuster.",
-   "points_cles": [
-    "Ergo utilise 55 milliards de paramètres sur 1 100 milliards grâce à MoE.",
-    "Mistral Mixtral 8x7B active 12,9 milliards de paramètres sur 46,7 milliards par token.",
-    "Le routeur choisit les experts les plus pertinents pour chaque token.",
-    "MoE réduit le coût de calcul mais nécessite la mémoire complète des experts.",
-    "Les modèles MoE sont plus rapides mais plus délicats à ajuster."
-   ],
-   "mots_cles": [
-    "Ergo",
-    "Mixture of Experts",
-    "Mistral",
-    "Mixtral",
-    "routeur",
-    "calcul"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0e703a084d2d06f2eac6d0c9e852f611",
-   "titre": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
-   "lien": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-06T14:19",
-   "recap": "Trichoplax adhaerens est un petit animal marin dépourvu de neurones et de muscles, mesurant 1 à 2 mm de diamètre et 25 à 50 µm d’épaisseur. Il se déplace activement sur des substrats solides grâce à des milliers de cils sur sa couche cellulaire inférieure, pouvant atteindre 1 mm/min. Sa mobilité et ses changements de forme rapides (<30 s) sont rendus possibles par la réorientation des corps basaux, structures protéiques ancrant les cils. Cette réorientation est déclenchée par un stimulus mécanique et dépend du calcium ; l’absence de Ca²⁺ ou l’inhibition par Verapamil l’empêche. Les mécanismes moléculaires restent inconnus, mais la coordination cellulaire sans système nerveux suggère une forme ancestrale ou simplifiée de système nerveux. L’étude de Trichoplax pourrait éclairer les stratégies des premiers animaux et les innovations évolutives, et montre l’importance d’étendre la recherche au-delà des modèles classiques.",
-   "points_cles": [
-    "Trichoplax se déplace sans neurones ni muscles grâce à des cils.",
-    "La réorientation des corps basaux permet des changements rapides de direction et de forme.",
-    "Le calcium est essentiel à cette réorientation ; son absence bloque la mobilité.",
-    "Les mécanismes moléculaires restent inconnus mais indiquent une coordination cellulaire avancée.",
-    "L’étude de cet organisme simple peut révéler des stratégies évolutives ancestrales."
-   ],
-   "mots_cles": [
-    "Trichoplax adhaerens",
-    "cils",
-    "corps basaux",
-    "calcium",
-    "mobilité sans neurones"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "35ff80149e26aea02fc8dbe733447404",
-   "titre": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
-   "lien": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-06T14:18",
-   "recap": "Le ministre français de la diplomatie, Jean‑Noël Barrot, a déclaré le 6 décembre 2026 en Lituanie que l’Europe n’a pas l’intention d’isoler l’exclave russe de Kaliningrad et qu’elle ne nourrit aucune ambition territoriale sur le continent. Il a rejeté les allégations de la presse russe selon lesquelles les Européens envisageraient un blocus de Kaliningrad, les qualifiant de propagande. Barrot a souligné que la Russie, sous Poutine, a menacé d’utiliser des armes, y compris nucléaires, contre Kaliningrad si l’OTAN attaquait, et a rappelé que l’Europe a construit une paix de 80 ans sans prétentions coloniales. Il a insisté sur la différence entre la stratégie « coloniale et impérialiste » de Poutine et la politique européenne de paix. Les tensions autour de Kaliningrad restent élevées, avec des exercices militaires de l’OTAN à la frontière et une seule voie ferroviaire reliant l’exclave à la Biélorussie.",
-   "points_cles": [
-    "Barrot dément les allégations de blocus de Kaliningrad",
-    "L’Europe ne cherche pas à étendre ses frontières",
-    "Poutine menace d’armes nucléaires contre Kaliningrad",
-    "Les tensions militaires restent élevées",
-    "Barrot affirme la volonté de paix européenne"
-   ],
-   "mots_cles": [
-    "Kaliningrad",
-    "Jean‑Noël Barrot",
-    "Poutine",
-    "OTAN",
-    "blocus",
-    "paix"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "1f476b53675b31a875ac99ba3bfc1d65",
-   "titre": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-06T14:18",
-   "recap": "Le Forum de Doha a abordé la situation du détroit d'Ormuz, décrite comme « ni guerre ni paix ». Le Qatar et le Pakistan tentent de médiatiser entre l'Iran et les États-Unis, mais le levier économique reste un enjeu majeur. L'Iran est toujours sous blocus américain, et les exportations de pétrole et de gaz de la région n'ont pas retrouvé leurs niveaux pré‑guerre. Les monarchies pétrolières du Golfe expriment leur impatience de voir le trafic reprendre, tandis que le ministre iranien des Affaires étrangères, Abbas Araghchi, considère la crise économique comme un prix pour la souveraineté. Une source diplomatique du Golfe avertit que l'impasse n'est pas durable, soulignant les risques d'escalade ou de manifestations mondiales contre la hausse des prix.",
-   "points_cles": [
-    "Détroit d'Ormuz en état de « ni guerre ni paix »",
-    "Médiation Qatar‑Pakistan entre Iran et USA",
-    "Blocus américain sur l'Iran",
-    "Impact économique mondial et régional",
-    "Risques d'escalade ou de protestations"
-   ],
-   "mots_cles": [
-    "Détroit d'Ormuz",
-    "Blocus américain",
-    "Médiation",
-    "Crise économique",
-    "Escalade"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2c20525796db2dbfffb217bd1390c7f7",
-   "titre": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
-   "lien": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-06T14:18",
-   "recap": "L’Organisation mondiale de la santé (OMS) a déclaré que la montée de la violence en République démocratique du Congo (RDC) rendrait presque impossible la lutte contre l’épidémie d’Ebola Bundibugyo. Depuis son signalement à la mi‑mai, l’épidémie a fait plus de 6 000 morts sur plus de 12 000 cas confirmés, mais le bilan réel pourrait être bien supérieur. Les combats armés, les violences contre les civils et les attaques ciblées contre les agents de santé aggravent la transmission et menacent de faire basculer la flambée hors de contrôle. La violence perturbe la réponse à Ebola dans les provinces d’Ituri, de Haut‑Uele et du Nord‑Kivu, où plus de 95 % des nouveaux cas sont signalés. Des attaques à Cantine en novembre ont fait 94 morts, forcé 34 000 personnes à fuir, y compris cinq patients Ebola confirmés, et provoqué la fuite de 74 000 personnes supplémentaires au Nord‑Kivu et 40 000 en Ituri. Le déplacement massif de populations empêche le traçage des contacts, la prise en charge des patients, la décontamination et les enterrements sûrs. Aucun vaccin ni traitement n’existe actuellement contre la souche Bundibugyo.",
-   "points_cles": [
-    "Violence rend la lutte contre Ebola presque impossible",
-    "Plus de 6 000 morts et 12 000 cas confirmés",
-    "Attaques ciblées contre agents de santé aggravent la transmission",
-    "Déplacements massifs interrompent le traçage et les soins",
-    "Pas de vaccin ni traitement contre la souche Bundibugyo"
-   ],
-   "mots_cles": [
-    "Ebola",
-    "RDC",
-    "violence",
-    "OMS",
-    "déplacement",
-    "souche Bundibugyo"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "926859a18440c224e64e47b807e01a29",
-   "titre": "Les secrets du loup d'Intermarché, de retour dans une publicité de Noël",
-   "lien": "https://www.franceinfo.fr/economie/les-secrets-du-loup-d-intermarche-de-retour-dans-une-publicite-de-noel_8317002.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-06T14:17",
-   "recap": "Intermarché a relancé son campagne publicitaire de Noël en présentant un louveteau, suite au succès mondial de son loup de l'année précédente. La première publicité avait généré un milliard de vues à l'échelle mondiale. L'enseigne prévoit de capitaliser sur ce phénomène en lançant des produits dérivés et en espérant des retombées commerciales positives. La nouvelle campagne vise à prolonger l'engouement et à renforcer la visibilité de la marque pendant la période festive.",
-   "points_cles": [
-    "Intermarché relance campagne publicitaire de Noël avec un louveteau",
-    "Succès précédent : 1 000 000 000 vues mondiales",
-    "Objectif : prolonger le phénomène et stimuler les ventes via produits dérivés",
-    "Attente de retombées commerciales positives"
-   ],
-   "mots_cles": [
-    "Intermarché",
-    "louveteau",
-    "publicité de Noël",
-    "milliard de vues",
-    "produits dérivés"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "c133d2eb3d36408925acf2b0c058e9fa",
-   "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
-   "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-06T14:17",
-   "recap": "Une étude d’Ankorstore révèle que 40 % des Français prévoient d’acheter leurs cadeaux de Noël à la dernière minute, c’est‑à‑dire la semaine précédant le réveillon. Les 25‑34 ans sont les plus susceptibles de procrastiner (60 % le feront dans les jours qui précèdent le 25 décembre), tandis que les plus de 55 ans préfèrent acheter à l’avance. Les femmes anticipent davantage que les hommes. Pour les commerçants, ces achats de dernière minute représentent 25 % de leurs ventes de fêtes, sans que la crise du pouvoir d’achat ne les inquiète. En parallèle, une enquête de Cofidis indique que 60 % des Français sentent la pression du réveillon, mais maintiennent un budget moyen de 581 € pour Noël en 2026, contre 491 € en 2025.",
-   "points_cles": [
-    "40 % des Français achètent à la dernière minute",
-    "Les 25‑34 ans sont les plus procrastinateurs",
-    "Les femmes anticipent plus que les hommes",
-    "Les achats de dernière minute représentent 25 % des ventes des commerçants",
-    "Le budget moyen de Noël passe de 491 € à 581 € entre 2025 et 2026"
-   ],
-   "mots_cles": [
-    "procrastination",
-    "budget Noël",
-    "achats de dernière minute",
-    "générations",
-    "commerce"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "75e794126053ae8c3268cccd08826eb9",
-   "titre": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-06T14:16",
-   "recap": "Edouard Philippe, candidat d’Horizons, a admis dans l’émission \"Franc-Jeu\" que sa campagne présidentielle est difficile et que les sondages sont mauvais, mais il refuse de renoncer à ses idées et ne veut pas changer son ton. Il a précisé qu’il ne souhaite pas faire de clash. Marine Le Pen a rencontré Giorgia Meloni à Rome pour explorer des alliances européennes. François Bayrou a critiqué David Lisnard et Philippe pour leurs positions sur l’organisation de la France. Raphaël Glucksmann tient son premier grand meeting à Paris, tandis que Fabien Roussel organise un meeting à Avion, Pas‑de‑Calais. 187 parlementaires appellent à un débat collectif des quatre principaux candidats de droite et centre en janvier. Les meetings de Glucksmann et Roussel sont annoncés mais leurs horaires précis ne sont pas mentionnés dans le texte.",
-   "points_cles": [
-    "Philippe reconnaît la faiblesse des sondages mais ne veut pas abandonner",
-    "Le Pen et Meloni cherchent des alliances européennes",
-    "Bayrou critique Lisnard et Philippe sur l’organisation de la France",
-    "Glucksmann et Roussel organisent des meetings pour dynamiser leur campagne",
-    "187 parlementaires demandent un débat collectif en janvier"
-   ],
-   "mots_cles": [
-    "Edouard Philippe",
-    "Marine Le Pen",
-    "Giorgia Meloni",
-    "Raphaël Glucksmann",
-    "Fabien Roussel"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5439f4bbb230fde7c304ea3796389fb8",
-   "titre": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
-   "lien": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-06T14:16",
-   "recap": "Trois cas de diphtérie ont été diagnostiqués dans une même famille à Lille, dans le Nord, le 4 décembre. L'enfant admis aux urgences pédiatriques a présenté des symptômes, et son diagnostic a été confirmé. Un adulte et un autre enfant de la famille ont également été testés positifs. L'Agence Régionale de Santé (ARS) a lancé une campagne de dépistage élargie à l'école de l'un des enfants et a informé la famille et le personnel scolaire pour un dépistage, un traitement antibiotique préventif et la vérification du statut vaccinal. La diphtérie est une maladie rare mais potentiellement mortelle, caractérisée par une angine volumineuse pouvant entraîner une asphyxie et un arrêt cardiaque, ainsi que des complications cardiaques ou neurologiques. Les autorités soulignent l'importance de la vaccination obligatoire, qui est efficace à plus de 95 %, et expriment leur inquiétude face à la montée du refus vaccinal. Au total, cinq patients ont été atteints de diphtérie dans le Nord durant l'hiver 2026.",
-   "points_cles": [
-    "Trois cas de diphtérie détectés dans une même famille à Lille",
-    "L'ARS a lancé une campagne de dépistage à l'école",
-    "La diphtérie est rare mais potentiellement mortelle",
-    "Vaccination obligatoire et efficace à 95 %",
-    "Inquiétude face au refus vaccinal"
-   ],
-   "mots_cles": [
-    "diphtérie",
-    "Lille",
-    "ARS",
-    "vaccination",
-    "dépistage"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "6445cec905fdb8fe3c09c60f3e1f0245",
-   "titre": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
-   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-06T14:16",
-   "recap": "Les nageurs français Lysander Osman, Carl Aitkaci, Léon Marchand et Maxime Grousset ont remporté le bronze au relais 4×100 m 4 nages aux Mondiaux de natation de Pékin, le 6 décembre. La France a terminé troisièmes au tableau des médailles avec six titres, dont quatre or, un argent et un bronze. Le relais français a battu le record national en 3 min 18 s 37, après une remontée spectaculaire de Léon Marchand sur le 100 m papillon et un final de Maxime Grousset en crawl de 43 s 84. Les États‑Unis ont dominé l’épreuve avec un nouveau record du monde de 3 min 14 s 79, suivis de la Russie. La performance française s’inscrit dans une série de succès individuels et collectifs de la délégation en Chine.",
-   "points_cles": [
-    "Bronze au 4×100 m 4 nages pour la France",
-    "Record national battu en 3 min 18 s 37",
-    "Léon Marchand et Maxime Grousset ont mené la remontée",
-    "Les États‑Unis ont établi un nouveau record du monde",
-    "France termine troisièmes au tableau des médailles"
-   ],
-   "mots_cles": [
-    "France",
-    "Mondiaux de natation",
-    "Bronze",
-    "4×100 m 4 nages",
-    "Record national"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ed9fe72cd769380c4cfd50f71fec8c77",
-   "titre": "« Nous payons des décennies de récession de l’enseignement des maths » : crise de recrutement dans les écoles d’ingénieurs",
-   "lien": "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-06T14:15",
-   "recap": "Les écoles d’ingénieurs font face à une baisse du recrutement parmi les lycéens, qui montrent moins d’intérêt pour les sciences. Cette diminution crée une crise de recrutement dans ces institutions. Les écoles doivent donc chercher à attirer de nouveaux profils pour compenser la perte de candidats traditionnels.",
-   "points_cles": [
-    "Baisse du recrutement parmi les lycéens",
-    "Intérêt décroissant pour les sciences",
-    "Crise de recrutement dans les écoles d’ingénieurs",
-    "Besoin d’attirer de nouveaux profils"
-   ],
-   "mots_cles": [
-    "recrutement",
-    "lycéens",
-    "sciences",
-    "écoles d’ingénieurs",
-    "crise"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "a938c6bc8b1c66a525b9f59566bf105a",
-   "titre": "Pierre Tallet, l’égyptologue qui affectionne les chemins de traverse",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-06T14:15",
-   "recap": "Pierre Tallet est un chercheur discret et amoureux des déserts. Il est l’auteur de la découverte de papyrus. Ces papyrus contiennent des enseignements sur la construction de la pyramide de Khéops. La découverte a été faite dans un contexte de recherche égyptologique. Les papyrus apportent de nouvelles informations sur les techniques de construction. La découverte est considérée comme un événement important dans le domaine de l’égyptologie.",
-   "points_cles": [
-    "Pierre Tallet est un chercheur discret.",
-    "Il a découvert des papyrus sur la pyramide de Khéops.",
-    "Les papyrus contiennent des enseignements sur la construction.",
-    "La découverte est importante pour l’égyptologie."
-   ],
-   "mots_cles": [
-    "Pierre Tallet",
-    "papyrus",
-    "pyramide de Khéops",
-    "construction",
-    "égyptologie"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9d3a5d0f6486b661ce259457b11ac35f",
-   "titre": "Sur les réseaux sociaux, la multiplication des « médias indépendants » gérés par IA et pas tout à fait neutres",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/sur-les-reseaux-sociaux-la-multiplication-des-medias-independants-geres-par-ia-et-pas-tout-a-fait-neutres_6818565_823448.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-06T14:15",
-   "recap": "Des comptes de médias indépendants sur les réseaux sociaux, tels que Blik, Kaïros, Phyz, L’astérisque et Cervo, diffusent des vidéos générées par intelligence artificielle. Ces contenus sont parfois largement repris par des militants de divers horizons. La diffusion se fait sans grande transparence quant à la provenance ou à la neutralité des vidéos.",
-   "points_cles": [
-    "Médias indépendants utilisent l’IA pour créer du contenu",
-    "Les vidéos sont reprises par militants de tous bords",
-    "Transparence limitée sur la provenance des vidéos"
-   ],
-   "mots_cles": [
-    "IA",
-    "médias indépendants",
-    "réseaux sociaux",
-    "transparence",
-    "militants"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "747783a564deaa05bf0884fae7e6d07c",
-   "titre": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-06T14:14",
-   "recap": "Le 14 décembre 2025, Naveed Akram et son père Sajid ont ouvert le feu pendant une dizaine de minutes sur la plage de Bondi, à Sydney, ciblant une foule rassemblée pour célébrer Hanoukka. Sixteen personnes ont été tuées. Un an après l’attentat, des milliers de personnes se sont réunies pour rendre hommage aux victimes.",
-   "points_cles": [
-    "Attentat antisémite à Bondi le 14 décembre 2025",
-    "Naveed Akram et son père Sajid responsables",
-    "16 morts",
-    "Homage collectif un an après"
-   ],
-   "mots_cles": [
-    "Bondi",
-    "Sydney",
-    "Hanoukka",
-    "Naveed Akram",
-    "Sajid",
-    "attentat antisémite"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ce5fb72de64b9c746d42b4540b2518cd",
-   "titre": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-06T14:13",
-   "recap": "L’initiative de l’ingénieur Jean‑Marc Jancovici, une assemblée citoyenne, est à mi‑parcours. En février, 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets environnementaux, sociétaux ou économiques.",
-   "points_cles": [
-    "Initiative de Jean‑Marc Jancovici",
-    "Assemblée citoyenne à mi‑parcours",
-    "150 citoyens tirés au sort",
-    "Décisions sur sujets environnementaux, sociétaux, économiques"
-   ],
-   "mots_cles": [
-    "Jean‑Marc Jancovici",
-    "assemblée citoyenne",
-    "citoyens",
-    "sujets environnementaux",
-    "sociétaux",
-    "économiques"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "95e2907bcd958d02f7e44d8da49f8de7",
-   "titre": "La biscuiterie La Mère Poulard se met aux sablés apéritifs",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-06T14:13",
-   "recap": "La biscuiterie La Mère Poulard, reprise il y a un an par l’ancien patron des bonbons Têtes Brulées, a annoncé une diversification de son activité en se lançant dans la production de sablés apéritifs.",
-   "points_cles": [
-    "La Mère Poulard reprend son activité après un an de reprise",
-    "Le nouveau dirigeant est l’ancien patron de Têtes Brulées",
-    "La biscuiterie diversifie son offre en sablés apéritifs"
-   ],
-   "mots_cles": [
-    "La Mère Poulard",
-    "Têtes Brulées",
-    "sablés apéritifs",
-    "diversification"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ac13a323901f205da4a7b52f8d663c5b",
-   "titre": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-06T14:13",
-   "recap": "Les héritiers disposent de six mois pour déclarer la succession et régler les droits. Le processus commence par l’ouverture du testament. Ensuite, le notaire évalue le patrimoine du défunt. Le notaire joue un rôle-clé tout au long de ces étapes. Les héritiers doivent respecter les délais pour éviter des pénalités.",
-   "points_cles": [
-    "Six mois pour déclarer la succession",
-    "Ouverture du testament",
-    "Évaluation du patrimoine",
-    "Rôle clé du notaire",
-    "Respect des délais"
-   ],
-   "mots_cles": [
-    "succession",
-    "héritiers",
-    "notaire",
-    "déclaration",
-    "patrimoine",
-    "délai"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "bb181adc938fa126e4a8e8d95ccd3284",
-   "titre": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-06T14:12",
-   "recap": "En décembre 2024, Ulrich Siegmund, candidat très populaire de l’AfD, se présente au poste de ministre-président du Land Saxe-Anhalt, une région de l’ex‑Allemagne de l’Est. Le scrutin se tient le 8 décembre devant le parlement local, et le résultat reste incertain. Cette élection marque les débuts chaotiques de l’extrême droite dans la région, après la victoire récente de l’AfD. Les enjeux incluent la stabilité politique et la gestion des tensions sociales. La situation est suivie de près par les médias et les observateurs politiques.",
-   "points_cles": [
-    "Saxe-Anhalt, Land de l’ex‑Allemagne de l’Est",
-    "Ulrich Siegmund, candidat de l’AfD",
-    "Scrutin du 8 décembre, résultat incertain",
-    "Débuts chaotiques de l’extrême droite",
-    "Enjeux de stabilité politique"
-   ],
-   "mots_cles": [
-    "AfD",
-    "Saxe-Anhalt",
-    "Ulrich Siegmund",
-    "scrutin",
-    "extrême droite"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d3608f77c6368c63887e948d14cc2154",
-   "titre": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-06T14:12",
-   "recap": "Mariana Mazzucato, économiste, déclare dans une tribune au « Monde » que la fiscalité sur les milliardaires ne suffit pas à corriger les inégalités extrêmes. Elle propose une « pré‑distribution » : l’État, les travailleurs et la société partageraient en amont la richesse qu’ils contribuent à créer. L’objectif est de modifier les règles qui permettent la constitution de fortunes colossales plutôt que de poursuivre les oligarques.",
-   "points_cles": [
-    "La fiscalité actuelle est insuffisante pour réduire les inégalités.",
-    "Mazzucato préconise une pré‑distribution de la richesse.",
-    "L’État, les travailleurs et la société doivent partager la valeur créée.",
-    "L’idée vise à changer les règles favorisant les fortunes colossales.",
-    "La tribune apparaît dans le journal « Monde ».",
-    "Il s’agit d’une proposition d’orientation politique, pas d’une mesure concrète."
-   ]
-  },
-  {
-   "id": "a4ae33a268eb1e6858bd47a2d0f7f0d9",
-   "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-06T14:12",
-   "recap": "Le porte-parole du gouvernement a appelé le député LFI Raphaël Arnault à démissionner après la mort de Quentin Deranque. L’avocate d’Arnault a précisé que le député n’est ni impliqué dans les faits ni partie à la procédure pénale. L’enquête du Figaro a indiqué qu’Arnault aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, ce qui contredit ses affirmations.",
-   "points_cles": [
-    "Porte-parole du gouvernement appelle Arnault à démissionner",
-    "Arnault n’est pas impliqué ni pénalement responsable",
-    "Enquête du Figaro indique qu’Arnault a été informé rapidement",
-    "Arnault conteste cette information"
-   ],
-   "mots_cles": [
-    "Quentin Deranque",
-    "Raphaël Arnault",
-    "LFI",
-    "Figaro",
-    "lynchage",
-    "démission"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "500374f7914b8b8a0316986f5ae6af6e",
-   "titre": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-06T14:11",
-   "recap": "Deux députés macronistes ont soutenu David Lisnard dimanche matin. François Bayrou a appelé les forces du centre à se rassembler pour la présidentielle de 2027. Marine Le Pen est attendue en Italie aux côtés de Giorgia Meloni.",
-   "points_cles": [
-    "Soutien de deux députés macronistes à David Lisnard",
-    "Bayrou appelle à l'unité du centre pour 2027",
-    "Le Pen attendue en Italie avec Meloni"
-   ],
-   "mots_cles": [
-    "David Lisnard",
-    "François Bayrou",
-    "Marine Le Pen",
-    "Giorgia Meloni",
-    "présidentielle 2027"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b0379fb0ffcd31ebf3e24f3065dd6636",
-   "titre": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-06T14:11",
-   "recap": "Sébastien Ledoux, historien, affirme que le déni des violences policières reste très fort, ce qui rend la mémoire de Malik Oussekine toujours d'actualité. Il rappelle que Malik Oussekine a été tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986. Les circonstances de sa mort ont un long héritage national. L'interview a eu lieu dans le magazine « Monde ».",
-   "points_cles": [
-    "Le déni des violences policières est fort",
-    "La mémoire de Malik Oussekine reste d'actualité",
-    "Il a été tué par deux policiers voltigeurs",
-    "Les circonstances ont un héritage national",
-    "Interview dans le Monde"
-   ],
-   "mots_cles": [
-    "Sébastien Ledoux",
-    "Malik Oussekine",
-    "violences policières",
-    "déni",
-    "mémoire",
-    "1986"
    ],
    "nature": "fait"
   }
