@@ -1,6 +1,524 @@
 {
- "maj": "2026-12-16T01:06",
+ "maj": "2026-12-16T15:56",
  "articles": [
+  {
+   "id": "5330da83926abe6dc8e0da01bfc18583",
+   "titre": "Mauvais score de la Twingo électrique au crash-test : la réaction de Renault",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/357282-mauvais-score-de-la-twingo-electrique-au-crash-test-la-reaction-de-renault/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-16T15:56",
+   "recap": "La Renault Twingo électrique a obtenu la pire note de 2 étoiles lors du crash‑test Euro NCAP, la première fois qu’elle atteint ce niveau depuis la nouvelle grille d’évaluation début 2026. Renault affirme que la voiture reste sûre pour le conducteur et les passagers, citant une protection des occupants de 4 étoiles et une sécurité après accident de 5 étoiles selon les critères Euro NCAP. Le constructeur explique que la note basse reflète le manque d’aides à la conduite, qu’il juge non essentielles pour une citadine dont 96 % des trajets se font hors autoroute. Il justifie l’absence de systèmes supplémentaires de série par le souci de garder le prix abordable, tout en offrant des options pour ceux qui souhaitent plus d’aides. Renault n’a pas commenté les différences de traitement entre la Twingo et d’autres modèles comme la C3 électrique.",
+   "points_cles": [
+    "Twingo électrique : 2 étoiles Euro NCAP",
+    "Renault défend la sécurité des occupants",
+    "Note basse due aux aides à la conduite limitées",
+    "Choix de garder le prix abordable",
+    "Pas de commentaire sur traitement différencié"
+   ],
+   "mots_cles": [
+    "Twingo électrique",
+    "Euro NCAP",
+    "2 étoiles",
+    "aides à la conduite",
+    "prix abordable"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f38362a65c3c0a6f8e7735d8af297d78",
+   "titre": "Voitures électriques : le Parlement européen revoit ses ambitions à la baisse pour 2035",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/politique/357192-voitures-electriques-le-parlement-europeen-revoit-ses-ambitions-a-la-baisse-pour-2035/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-16T15:56",
+   "recap": "Le Parlement européen a adopté, le 15 décembre 2026, une position visant à réduire les émissions de CO₂ des voitures neuves de 95 % d’ici 2035, contre les 90 % proposés par la Commission. Cette réduction inclut 7,5 points grâce à l’acier bas carbone, laissant aux constructeurs une cible de 87,5 % de baisse. Le texte abolit les quotas d’électriques pour les véhicules d’entreprise mais conserve les aides pour les modèles « made in Europe ». Il élargit la définition des véhicules zéro émission aux voitures thermiques utilisant des carburants renouvelables, sous conditions environnementales. Des « supercrédits » favorisent les véhicules européens de moins de 4,20 m, avec un coefficient de 1,4, et un multiplicateur de 1,2 pour les modèles très sobres en énergie, afin d’encourager l’efficacité.",
+   "points_cles": [
+    "Réduction CO₂ ciblée à 95 % en 2035",
+    "Acier bas carbone couvre 7,5 points",
+    "Abolition des quotas électriques pour véhicules d’entreprise",
+    "Supercrédits pour voitures européennes <4,20 m",
+    "Multiplicateur 1,2 pour véhicules sobres"
+   ],
+   "mots_cles": [
+    "Réduction CO₂",
+    "Acier bas carbone",
+    "Supercrédits",
+    "Véhicules zéro émission",
+    "Efficience énergétique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7663cb31b7c4416cc73752ec206e0b5b",
+   "titre": "Tout ce qui cloche dans Avengers: Doomsday",
+   "lien": "https://www.numerama.com/pop-culture/2402771-tout-ce-qui-cloche-dans-avengers-doomsday.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-16T15:55",
+   "recap": "Avengers: Doomsday, sorti le 16 décembre 2023, est le film de la saga Avengers le plus mal noté sur Rotten Tomatoes, avec environ 49 % de critiques positives, bien en dessous des 60 % qui définissent un film « rotten ». Les frères Russo n’ont pas réussi à reproduire l’excellence d’Infinity War, et le film est critiqué pour son spectacle visuel raté, son scénario rempli de raccourcis et d’incohérences. Parmi les incohérences, on note l’absence de Dr Doom dans Les Quatre Fantastiques, la présence de Gambit comme star des X‑Men malgré son rôle limité, l’absence d’attaque des X‑Men contre les deux Terres restantes, l’absence de civils et de nombreuses planètes, ainsi que l’absence de personnages clés du MCU comme America Chavez, Vision, Star‑Lord, etc. Le film ne mentionne pas Kang, pourtant lié au multivers, et le lien entre Steve Rogers et Dr Doom est présenté de façon incohérente. Le film avance rapidement sur le multivers sans explication claire, ce qui rend le plan de Doom bancal.",
+   "points_cles": [
+    "Avengers: Doomsday obtient 49 % de critiques positives, le plus bas de la saga.",
+    "Le film est critiqué pour des incohérences majeures (Dr Doom, Gambit, X‑Men, civils).",
+    "De nombreux personnages du MCU sont absents sans explication.",
+    "Kang, lié au multivers, n’est jamais évoqué.",
+    "Le lien entre Steve Rogers et Dr Doom est présenté de façon incohérente."
+   ],
+   "mots_cles": [
+    "Avengers: Doomsday",
+    "Dr Doom",
+    "X‑Men",
+    "multivers",
+    "Kang",
+    "incohérences"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "78773ae71d2282fcdb1ba951465c53b3",
+   "titre": "Qui est vraiment mort à la fin d’Avengers Doomsday ? On fait le point sur les survivants avant Secret Wars",
+   "lien": "https://www.numerama.com/pop-culture/2402919-qui-est-vraiment-mort-a-la-fin-davengers-doomsday-on-fait-le-point-sur-les-survivants-avant-secret-wars.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-16T15:55",
+   "recap": "Le film Avengers: Doomsday voit la mort de nombreux héros, notamment Ant‑Man, Thor, Loki, Mobius, Professeur X, le Fauve, Diablo, Mystique, Cyclope, James Rogers, Yelena Belova et la famille de Doom. D’autres personnages sont tués indirectement par la destruction des planètes, comme Spider‑Man (Tobey Maguire), Magneto, Shang‑Chi, Sentry, Gambit, Namor, M’Baku, Red Guardian et Ghost. Certains survivants sont capturés par Doom pour alimenter son Battleworld : Doctor Strange, Wong, Wanda Maximoff, Spider‑Man (Tom Holland), Captain Marvel, Hulk, Peggy Carter, Steve Rogers (transformé en Nomad) et les Quatre Fantastiques. Le film ne précise pas le sort des habitants des planètes détruites, mais laisse entendre qu’ils sont morts. La suite attendue est le film Secret Wars, où les survivants du Battleworld seront confrontés aux conséquences de l’univers réécrit par Doom.",
+   "points_cles": [
+    "Ant‑Man, Thor, Loki et d’autres héros principaux sont tués à l’écran.",
+    "La destruction des planètes tue indirectement plusieurs personnages majeurs.",
+    "Doom capture de nombreux survivants pour créer son Battleworld.",
+    "Le sort des habitants des planètes détruites reste incertain.",
+    "La prochaine étape est le film Secret Wars, où les survivants seront testés."
+   ],
+   "mots_cles": [
+    "Avengers: Doomsday",
+    "Doomsday",
+    "Battleworld",
+    "Survivants",
+    "Mort",
+    "Secret Wars"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2abcaf59256dd00ba8bbe07a84096676",
+   "titre": "Coup dur pour DS et Lancia : la production des nouveaux SUV arrêtée plusieurs semaines",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/production/357215-coup-dur-pour-ds-et-lancia-la-production-des-nouveaux-suv-arretee-plusieurs-semaines/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-16T15:55",
+   "recap": "Stellantis suspend la production de son usine de Melfi, en Italie, du 21 décembre 2026 au 10 février 2027, afin de résoudre des problèmes d’approvisionnement et de réaliser des travaux. L’usine assemble les nouveaux SUV électriques de Jeep, DS et Lancia, mais plusieurs sous‑traitants ne peuvent plus livrer régulièrement. Le bilan 2026 montre moins de 60 000 véhicules assemblés, loin des 250 000 visés par Carlos Tavares. La suspension survient alors que le lancement commercial de la Lancia Gamma est prévu en janvier 2027, et que le DS N°7, best‑seller électrique, doit encore trouver sa clientèle. Les syndicats craignent les conséquences financières pour les salariés et les sous‑traitants, tandis que Stellantis compte sur son carnet de commandes pour couvrir février‑mars 2027 et augmenter les cadences si les fournisseurs suivent.",
+   "points_cles": [
+    "Suspension de production à Melfi du 21 déc. 2026 au 10 fév. 2027",
+    "Problèmes d’approvisionnement de plusieurs sous‑traitants",
+    "Bilan 2026 : <60 000 véhicules, cible 250 000",
+    "Impact sur le lancement de la Lancia Gamma et du DS N°7",
+    "Stellantis prévoit de couvrir février‑mars 2027 via son carnet de commandes"
+   ],
+   "mots_cles": [
+    "Stellantis",
+    "Melfi",
+    "SUV électriques",
+    "Sous‑traitants",
+    "Suspension"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "41fb0718d10ff52c878242ff64469e6c",
+   "titre": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
+   "lien": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-16T15:54",
+   "recap": "Marine Le Pen a été chahutée le dernier jour de sa visite à La Réunion lorsqu’elle s’est rendue devant un monument commémoratif de l’abolition de l’esclavage. Environ quarante opposants, majoritairement de gauche, ont scandé des slogans hostiles et ont tenté de perturber la cérémonie, tandis que la candidate était entourée de dizaines de policiers. Un homme de 68 ans a été bousculé et a subi une chute, mais a pu continuer à participer. Les manifestants portaient des pancartes anti‑RN et ont dénoncé la présence du parti sur l’île, où le RN a déjà une mauvaise réputation. Le Pen a réagi en accusant l’extrême gauche de vouloir troubler les hommages et a tenté de présenter son passage comme une démarche de mixité. La situation a mis en lumière les tensions persistantes entre le RN et les militants de gauche à La Réunion.",
+   "points_cles": [
+    "Marine Le Pen chahutée devant monument de l’esclavage",
+    "Quarante opposants hostiles, slogans anti‑RN",
+    "Un homme bousculé, chute de 68 ans",
+    "Le Pen accuse l’extrême gauche de troubler les hommages",
+    "Le RN cherche à améliorer son image à La Réunion"
+   ],
+   "mots_cles": [
+    "Marine Le Pen",
+    "Réunion",
+    "Rassemblement national",
+    "esclavage",
+    "manifestation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "8dbcdce318fcd97661d6ec03ad678007",
+   "titre": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
+   "lien": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-16T15:54",
+   "recap": "Le président français Emmanuel Macron, lors de la visite de Volodymyr Zelensky à Paris le 16 décembre, a appelé les pays disposant d’intercepteurs balistiques à les fournir à l’Ukraine, qui manque de moyens pour contrer les frappes russes. Il a cité sept pays européens, la Corée du Sud, le Japon, les Émirats arabes unis, l’Arabie saoudite et les États‑Unis comme sources potentielles. La France a déjà livré 24 missiles Aster pour le système SAMP/T ukrainien et des avions Mirage. Le projet européen « Freyja » vise à développer un intercepteur à prix compétitif, avec un premier test prévu début 2027. Macron a également réaffirmé son soutien à la paix et à un armistice durable, en réponse aux déclarations de Donald Trump.",
+   "points_cles": [
+    "Macron appelle les pays disposant d’intercepteurs à les livrer à l’Ukraine",
+    "La France a déjà fourni 24 missiles Aster et des avions Mirage",
+    "Le projet européen Freyja vise un intercepteur d’ici 2027",
+    "Macron soutient la paix et un armistice durable"
+   ],
+   "mots_cles": [
+    "intercepteurs balistiques",
+    "Ukraine",
+    "France",
+    "Freyja",
+    "SAMP/T",
+    "Aster"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2169af0d20be6c9d85539d48f09d1610",
+   "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-16T15:53",
+   "recap": "L’influenceuse Lou Suco, suivie sur Instagram par 45 000 personnes, a été placée en garde à vue à Marseille pour menaces de mort contre le milliardaire franco‑libanais Rodolphe Saadé. Le parquet a indiqué qu’elle avait publié, le 6 décembre, un portrait de Saadé accompagné d’un émoji « pistolet » et de la mention « kill the rich ». Elle comparera en mars 2027 à la cour.",
+   "points_cles": [
+    "Lou Suco placée en garde à vue",
+    "Publication du 6 décembre avec émoji pistolet",
+    "Cible : Rodolphe Saadé",
+    "Comparution prévue mars 2027"
+   ],
+   "mots_cles": [
+    "Lou Suco",
+    "Rodolphe Saadé",
+    "menaces de mort",
+    "Instagram",
+    "garde à vue"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6471b3a08a9af9b79b3ce4dda8aa4cac",
+   "titre": "Kiev et Moscou échangent 502 prisonniers de guerre en présence des émissaires américains en Biélorussie",
+   "lien": "https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-16T15:53",
+   "recap": "Le 16 décembre 2024, Kiev et Moscou ont échangé 502 prisonniers de guerre chacun, en présence des émissaires américains Steve Witkoff et Jared Kushner, à la frontière biélorusse de Novaïa Gouta. Cet échange fait partie d’une série de trois opérations d’échange totalisant 3 404 prisonniers depuis le début du conflit. Les pourparlers ont été médiatisés par Washington et les Émirats arabes unis. Les émissaires ont appelé les deux camps à « sortir de leur zone de confort » pour parvenir à la paix. L’opération a été saluée comme une avancée diplomatique, bien que les combats se poursuivent et que les deux parties aient convenu de courts cessez‑le‑feu pour les fêtes de fin d’année. La médiation américaine reste limitée, mais elle a permis de libérer des soldats ukrainiens détenus depuis 2022.",
+   "points_cles": [
+    "Échange de 502 prisonniers par camp le 16 décembre",
+    "Médiation américaine et des Émirats arabes unis",
+    "Total de 3 404 prisonniers échangés depuis le début du conflit",
+    "Appel à la paix et à sortir de la zone de confort",
+    "Conflit persiste malgré les échanges"
+   ],
+   "mots_cles": [
+    "Échange de prisonniers",
+    "Kiev",
+    "Moscou",
+    "Emissaires américains",
+    "Biélorussie",
+    "Médiation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "48200b538a5355bd9acc875336e3104a",
+   "titre": "« La mise en péril financier du CNRS par l’Etat condamne de jeunes scientifiques à renoncer à une carrière dans la recherche publique française »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/16/la-mise-en-peril-financier-du-cnrs-par-l-etat-condamne-de-jeunes-scientifiques-a-renoncer-a-une-carriere-dans-la-recherche-publique-francaise_6822186_3232.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-16T15:52",
+   "recap": "La conférence des présidents du Comité national (CPCN) du CNRS exprime son inquiétude face à la réduction du nombre de postes ouverts au prochain concours chercheurs, comme indiqué dans une tribune publiée au « Monde ». Les présidents alertent sur les conséquences durables de ces décisions budgétaires, qui menacent la pérennité de la recherche publique française.",
+   "points_cles": [
+    "Réduction du nombre de postes au prochain concours chercheurs",
+    "Inquiétude des présidents du CPCN",
+    "Conséquences durables sur la recherche publique",
+    "Tribune publiée au « Monde "
+   ],
+   "mots_cles": [
+    "CNRS",
+    "CPCN",
+    "concours chercheurs",
+    "budget",
+    "recherche publique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "eed164b57b5823f69ce388b2b454fe3b",
+   "titre": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-16T15:52",
+   "recap": "Une étude sur une large cohorte d’enfants français a trouvé un lien entre la consommation d’aliments biologiques par les bébés âgés de 3 à 10 mois et une réduction de l’indice de masse corporelle (IMC) observée jusqu’à l’âge de 10 ans.",
+   "points_cles": [
+    "Consommation bio entre 3 et 10 mois liée à un IMC plus bas à 10 ans",
+    "Étude réalisée sur une large cohorte française",
+    "Lien observé entre alimentation précoce et risque d’obésité infantile"
+   ],
+   "mots_cles": [
+    "alimentation bio",
+    "bébés",
+    "IMC",
+    "obésité infantile",
+    "cohorte française"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "98096c633134d705f275a9d38f339d94",
+   "titre": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-16T15:52",
+   "recap": "Cdiscount a annoncé qu’un piratage a eu lieu, mais aucune intrusion dans son système d’information n’a été confirmée. Les données personnelles des clients – noms, prénoms, dates de naissance, adresses et mots de passe – auraient pu être récupérées. Les coordonnées bancaires des clients ne sont pas compromises.",
+   "points_cles": [
+    "Piratage signalé sans intrusion du système d’information",
+    "Données personnelles (nom, prénom, date de naissance, adresse, mot de passe) potentiellement récupérées",
+    "Coordonnées bancaires non touchées"
+   ],
+   "mots_cles": [
+    "Cdiscount",
+    "piratage",
+    "données personnelles",
+    "coordonnées bancaires",
+    "intrusion",
+    "système d’information"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "4db93fa060c35ceaa2a162bd8fb25992",
+   "titre": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-16T15:51",
+   "recap": "La ville d’Amagasaki, au Japon, a annoncé le 15 décembre son intention de faire appel d’une décision récente qui l’obligeait à reconnaître le certificat de mariage d’un couple franco‑japonais, Rei Watanabe‑Prosper et Coralie Watanabe‑Prosper. Cette décision fait partie du débat national sur la reconnaissance du mariage homosexuel. Le couple, composé d’une Japonaise et d’une Française, a obtenu un certificat de mariage, mais la municipalité a contesté sa validité. L’affaire soulève des questions juridiques et sociales concernant les droits des couples de même sexe au Japon. La suite attendue est un recours judiciaire qui pourrait influencer la législation future sur le mariage homosexuel dans le pays.",
+   "points_cles": [
+    "Amagasaki conteste la reconnaissance d’un mariage homosexuel",
+    "Décision rendue début décembre oblige la ville à reconnaître le certificat",
+    "Couple franco‑japonais, Rei et Coralie Watanabe‑Prosper",
+    "Affaire liée au débat national sur le mariage homosexuel",
+    "Recours judiciaire attendu"
+   ],
+   "mots_cles": [
+    "Amagasaki",
+    "Mariage homosexuel",
+    "Rei Watanabe‑Prosper",
+    "Coralie Watanabe‑Prosper",
+    "Recours",
+    "Japon"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d6e2e525cd7d4f2618755bbe2a53bf02",
+   "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-16T15:51",
+   "recap": "Stephen Yaxley‑Lennon, connu sous le nom de Tommy Robinson, est un militant d’extrême droite britannique. Il a été condamné à un an de prison avec sursis. La peine concerne des actes de harcèlement envers des journalistes. Il est considéré comme l’un des militants d’extrême droite les plus influents en Europe. Il a été à l’origine des émeutes islamophobes d’août 2024 qui ont secoué le Royaume‑Uni.",
+   "points_cles": [
+    "Tommy Robinson condamné à un an de prison avec sursis",
+    "Harcelage de journalistes comme motif de la peine",
+    "Il est l’un des militants d’extrême droite les plus influents en Europe",
+    "Il a déclenché les émeutes islamophobes d’août 2024"
+   ],
+   "mots_cles": [
+    "Tommy Robinson",
+    "extrême droite",
+    "prison avec sursis",
+    "harcèlement",
+    "émeutes islamophobes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "1ad8ee851bf0a54e19e5313838bd0042",
+   "titre": "Quand un jeu vidéo aide à traquer les bactéries de l’intestin",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/16/quand-un-jeu-video-aide-a-traquer-les-bacteries-de-l-intestin_6822191_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-16T15:51",
+   "recap": "Le jeu de tir « Borderlands 3 » a hébergé une expérience de science participative menée par des chercheurs en bio‑informatique. Cette initiative a mobilisé plus de 6 millions de participants. L’expérience visait à aider à traquer les bactéries de l’intestin. Le projet a été intégré dans le jeu, permettant aux joueurs de contribuer à la recherche scientifique. Les résultats de cette collaboration entre l’industrie du jeu vidéo et la communauté scientifique ont été publiés. L’expérience a démontré l’efficacité de la science participative dans le domaine de la microbiologie.",
+   "points_cles": [
+    "Borderlands 3 héberge une expérience de science participative",
+    "Plus de 6 millions de participants ont contribué",
+    "L’objectif est de traquer les bactéries intestinales",
+    "Les chercheurs en bio‑informatique ont mené l’étude",
+    "Les résultats ont été publiés"
+   ],
+   "mots_cles": [
+    "Borderlands 3",
+    "science participative",
+    "bactéries intestin",
+    "bio‑informatique",
+    "participants"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2fcd28f12471ad9f4482636ea3172c59",
+   "titre": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-16T15:50",
+   "recap": "La plateforme Booking.com a été condamnée pour plusieurs manquements, notamment l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021 à Oléron. L’amende initiale a été augmentée lors de l’appel, rendant la sanction plus lourde. Le tribunal a jugé que Booking n’avait pas respecté ses obligations fiscales envers la commune d’Oléron. Cette décision souligne l’importance de la conformité des plateformes de réservation aux réglementations locales. La suite attendue est la mise en place des paiements de la taxe par Booking et le paiement de l’amende augmentée.",
+   "points_cles": [
+    "Booking.com condamnée pour non-déclaration de taxe de séjour 2020-2021",
+    "Amende augmentée en appel",
+    "Tribunal souligne obligation fiscale locale",
+    "Sanction plus lourde pour non-conformité",
+    "Obligation de paiement de la taxe et de l’amende"
+   ],
+   "mots_cles": [
+    "Booking.com",
+    "taxe de séjour",
+    "Oléron",
+    "sanction",
+    "appel"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9c4ffe597afcf7d0c7e4235b7180d629",
+   "titre": "Chez Marionnaud, les salariés redoutent une casse sociale",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/chez-marionnaud-les-salaries-redoutent-une-casse-sociale_6822214_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-16T15:50",
+   "recap": "Le personnel de l’enseigne de parfumerie Marionnaud s’inquiète de la reprise de l’entreprise par David Konckier, principal actionnaire du groupe Bogart, finalisée début novembre, motivée par les ventes de fin d’année.",
+   "points_cles": [
+    "Reprise par David Konckier finalisée début novembre",
+    "Marionnaud est une enseigne de parfumerie",
+    "Les salariés redoutent une casse sociale"
+   ],
+   "mots_cles": [
+    "Marionnaud",
+    "David Konckier",
+    "Bogart",
+    "reprise",
+    "casse sociale"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "6ef51b99aa2ccdaa7051bf7711fe8423",
+   "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-16T15:50",
+   "recap": "Le territoire de Plaine Commune, composé de huit villes de Seine‑Saint‑Denis, a voté un moratoire sur l’installation de nouveaux centres de données. Cette décision intervient alors que la Seine‑Saint‑Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+   "points_cles": [
+    "Plaine Commune vote moratoire sur data centers",
+    "Huit villes concernées",
+    "Seine‑Saint‑Denis historique eldorado pour data centers"
+   ],
+   "mots_cles": [
+    "Plaine Commune",
+    "Seine‑Saint‑Denis",
+    "data centers",
+    "moratoire"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "83fe997b107e301415f7f210213265d1",
+   "titre": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-16T15:49",
+   "recap": "Lors d’une séance de questions au gouvernement, le sénateur Mathieu Darnaud des Républicains a interrompu son intervention pour protester contre le 49.3. Il a déclaré qu’il ne s’épancherait pas davantage sur le contenu de la mesure, soulignant l’écart entre ce qui avait été proposé et ce qui a été adopté. Cette interruption a marqué la fin de la participation de plusieurs sénateurs LR à la séance.",
+   "points_cles": [
+    "Sénateur Mathieu Darnaud des Républicains a interrompu la séance",
+    "Il critique le 49.3 pour son écart par rapport aux propositions initiales",
+    "Il refuse de détailler davantage le contenu de la mesure",
+    "La protestation a entraîné le retrait de plusieurs sénateurs LR"
+   ],
+   "mots_cles": [
+    "49.3",
+    "Sénateur Mathieu Darnaud",
+    "Les Républicains",
+    "proposition",
+    "adoption"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "3b19c10f23aecc98a030a735e62683dc",
+   "titre": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-16T15:49",
+   "recap": "À Saint-Pierre, une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage. L’action a perturbé le déplacement de trois jours de Marine Le Pen, candidate du RN à la présidentielle 2027, sur l’île. Le déplacement a été verrouillé et maintenu à une bonne distance de la population.",
+   "points_cles": [
+    "Manifestation d’une trentaine d’opposants",
+    "Dépôt d’une gerbe devant monument de l’abolition",
+    "Perturbation du déplacement de Marine Le Pen",
+    "Déplacement verrouillé et éloigné de la population"
+   ],
+   "mots_cles": [
+    "Marine Le Pen",
+    "RN",
+    "esclavage",
+    "manifestation",
+    "Saint-Pierre",
+    "déplacement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e32841e77e37c81b2d5e0381b7428169",
+   "titre": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
+   "lien": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-16T15:49",
+   "recap": "Lors d’une conférence de presse conjointe avec le président ukrainien Volodymyr Zelensky, le président français Emmanuel Macron a rétorqué l’affirmation de Donald Trump, qui, lors du G20, avait déclaré que Zelensky ne souhaitait pas conclure d’accord de paix. Macron a souligné que l’Ukraine cherche la paix, tout en continuant à défendre ses intérêts. La déclaration de Trump a été contestée par Macron, qui a insisté sur la volonté ukrainienne de négocier. Aucun détail supplémentaire sur les termes d’un éventuel accord n’a été fourni. La situation reste donc en suspens, avec les deux dirigeants français et ukrainien affirmant leur engagement à poursuivre les discussions.",
+   "points_cles": [
+    "Macron conteste Trump sur la volonté ukrainienne de paix",
+    "Zelensky et Macron affirment la recherche de paix par l’Ukraine",
+    "Trump a déclaré que Zelensky ne voulait pas conclure d’accord",
+    "La conférence de presse a mis en lumière les divergences de position",
+    "La situation reste incertaine sans détails d’accord"
+   ],
+   "mots_cles": [
+    "Macron",
+    "Trump",
+    "Zelensky",
+    "G20",
+    "paix",
+    "Ukraine"
+   ],
+   "nature": "analyse"
+  },
   {
    "id": "71af1491b9429a39120b0b8258acd85e",
    "titre": "Microverdi : la plus fun des voitures électriques sans permis ? Voilà tout ce qu'il faut savoir",
