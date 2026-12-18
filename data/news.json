@@ -1,6 +1,722 @@
 {
- "maj": "2026-12-17T11:36",
+ "maj": "2026-12-18T11:06",
  "articles": [
+  {
+   "id": "e9f0df5dbd51d30b2c9c555b3badf6e1",
+   "titre": "Lancée en septembre, cette aide à la voiture électrique d'occasion est déjà sur la sellette",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/357537-lancee-en-septembre-cette-aide-a-la-voiture-electrique-doccasion-est-deja-sur-la-sellette/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-18T11:06",
+   "recap": "Le 1er septembre 2026, le gouvernement a lancé une prime CEE pour faciliter l’achat de voitures électriques d’occasion, mais le 17 décembre 2026, le Conseil supérieur de l’énergie a approuvé un arrêté visant à supprimer cette prime, bien que le texte initial prévoyait sa continuité jusqu’au 1er septembre 2030. Le retrait est motivé par une influence jugée trop limitée sur le marché de l’occasion et par plusieurs cas de fraude signalés. La prime, accessible sans condition de revenus pour l’achat ou la location d’une voiture immatriculée entre 2017 et 2023, exige que le véhicule soit conservé au moins trois ans. Mobilians, représentant les professionnels de l’automobile, critique le manque d’ambition du gouvernement, estimant qu’une enveloppe d’environ 300 € par voiture (2 % d’une voiture d’occasion à 15 000 €) est insuffisante. Une prime majorée d’environ 2 000 € existe pour les professionnels de l’aide à domicile, mais Mobilians souhaite qu’elle profite à davantage de Français. La suppression effective de la prime sera confirmée par la publication de l’arrêté au Journal officiel.",
+   "points_cles": [
+    "Prime CEE arrêtée le 17 décembre 2026",
+    "Motifs : influence limitée et fraude",
+    "Prime accessible sans condition de revenus, 3 ans de conservation",
+    "Mobilians critique le montant de 300 €",
+    "Prime majorée de 2 000 € réservée aux professionnels"
+   ],
+   "mots_cles": [
+    "prime CEE",
+    "voitures électriques d’occasion",
+    "fraude",
+    "Mobilians",
+    "suppression"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7fe0e78563e1e7f4ce2d46e4e326e82f",
+   "titre": "Recharge rapide du BMW iX3 : ce bridage qui peut rallonger vos longs trajets",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/actualites-recharge/357441-recharge-rapide-du-bmw-ix3-ce-bridage-qui-peut-rallonger-vos-longs-trajets/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-18T11:06",
+   "recap": "BMW a introduit un dispositif de protection de batterie sur ses modèles iX3 et iX5, limitant la puissance de recharge après plusieurs sessions rapides pour éviter le lithium plating. Le iX3 50 xDrive accepte jusqu’à 400 kW, passant de 10 % à 80 % en 21 min, mais peut atteindre 35 min après plusieurs chargements. Le iX5 60 xDrive, capable de 460 kW, voit sa puissance chuter à 100‑140 kW après une quinzaine de sessions. BMW confirme que la limitation est active automatiquement ou manuellement, plafonnant la puissance à ~200 kW lorsque la batterie sort de sa plage thermique optimale. La marque prévoit une notification en 2027 pour informer les conducteurs, mais n’a pas précisé le nombre de chargements rapides nécessaires pour déclencher la protection.",
+   "points_cles": [
+    "Dispositif de protection limite la puissance après plusieurs chargements rapides",
+    "iX3 50 xDrive passe de 21 min à 35 min après plusieurs sessions",
+    "iX5 60 xDrive chute de 460 kW à 100‑140 kW après 15 sessions",
+    "BMW prévoit notification en 2027, mais nombre de sessions non communiqué"
+   ],
+   "mots_cles": [
+    "BMW",
+    "iX3",
+    "iX5",
+    "recharge rapide",
+    "lithium plating",
+    "protection batterie"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f6362777f7f49925d7199fd5f7d169b2",
+   "titre": "Cdiscount remet en stock la PS5 Slim à son prix officiel, une semaine avant Noël",
+   "lien": "https://www.numerama.com/tech/2391311-cdiscount-remet-en-stock-la-ps5-slim-a-son-prix-officiel-une-semaine-avant-noel.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-18T11:05",
+   "recap": "Cdiscount a remis en stock la PS5 Slim à son prix officiel (649 € pour la version lecteur, 599 € pour l’édition numérique) juste avant Noël, après une indisponibilité temporaire. Les deux modèles sont vendus et expédiés par l’enseigne, avec livraison garantie avant Noël. Les vendeurs tiers sur la marketplace proposent les mêmes consoles à 1 100–1 200 €, d’où l’avertissement de vérifier l’affichage « Vendu par Cdiscount ». La PS5 Slim lecteur intègre un lecteur de disque et un SSD de 1 To, tandis que l’édition numérique, sans lecteur, possède un SSD de 825 Go. Le prix de 649 € est considéré comme le plancher du marché actuel, bien que Sony ait augmenté ses prix depuis 2022.",
+   "points_cles": [
+    "Cdiscount remet en stock la PS5 Slim à 649 € (lecteur) et 599 € (édition numérique).",
+    "Les vendeurs tiers facturent 1 100–1 200 € pour les mêmes modèles.",
+    "Livraison garantie avant Noël si acheté chez Cdiscount.",
+    "La version lecteur inclut un SSD de 1 To, l’édition numérique 825 Go. ",
+    "Le prix de 649 € est le plancher du marché actuel."
+   ],
+   "mots_cles": [
+    "Cdiscount",
+    "PS5 Slim",
+    "prix officiel",
+    "livraison avant Noël",
+    "marketplace"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e609bb0014eb43af29c29f7a283710db",
+   "titre": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier",
+   "lien": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-18T11:05",
+   "recap": "Claude, l’IA d’Anthropic, a généré 2,3 millions de pistes de recherche en biologie à partir de 600 milliards de lettres d’ADN. Après un tri interne, 331 000 pistes ont été jugées prometteuses, puis 60 000 ont été soumises aux chercheurs, dont 270 ont été retenues dans le catalogue Claude Conjectures. Anthropic a annoncé un financement de 100 millions de dollars pour tester ces hypothèses. Parmi les pistes, on trouve la possibilité d’un 23e acide aminé chez certaines bactéries, une variation de la synthèse du glutamate, et l’identification de 1 270 récepteurs olfactifs chez le requin‑zèbre, suggérant un sens de l’odorat plus complexe que prévu.",
+   "points_cles": [
+    "Claude a identifié 2,3 millions de pistes biologiques",
+    "331 000 pistes ont été jugées prometteuses",
+    "270 hypothèses retenues dans Claude Conjectures",
+    "Anthropic propose 100 millions de dollars de financement",
+    "Des pistes suggèrent un 23e acide aminé et un sens olfactif élargi"
+   ],
+   "mots_cles": [
+    "Claude",
+    "Anthropic",
+    "biologie",
+    "pistes de recherche",
+    "financement",
+    "odorat"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "7decee24952860d0b79531dbcadb472b",
+   "titre": "Voilà comment Renault peut transformer les voitures électriques en hybrides",
+   "lien": "https://www.bevolt.com/fr-fr/automobile/actualites/production/357564-voila-comment-renault-peut-transformer-les-voitures-electriques-en-hybrides/",
+   "source": "Automobile Propre",
+   "domaine": "Automobile",
+   "partiel": false,
+   "date": "2026-12-18T11:05",
+   "recap": "Horse Powertrain, co‑entreprise de Renault (45 %) et Geely (45 %) avec Aramco (10 %), a dévoilé le groupe motopropulseur Horse F20, capable de transformer une voiture 100 % électrique en hybride, hybride rechargeable ou électrique à prolongateur d’autonomie. Le F20, présenté en 2025 sous le nom F15, sera produit à partir de 2028 à l’usine de Skövde, en Suède, et combine un moteur quatre‑cylindres turbo de 2 L, deux machines électriques et une transmission à un ou quatre rapports, délivrant 252 ch (185 kW) et 400 Nm, avec une électronique fonctionnant à 800 V. La conception vise à limiter les modifications structurelles et les coûts de production, permettant aux constructeurs de proposer jusqu’à quatre motorisations (BEV, HEV, PHEV, REEV) sur une même plateforme, notamment pour les grandes voitures haut de gamme. Aucun constructeur n’a encore annoncé son intention d’intégrer le F20 dans un modèle.",
+   "points_cles": [
+    "Horse F20 remplace le moteur électrique d’une BEV pour créer des variantes hybrides.",
+    "Il délivre 252 ch et 400 Nm avec une électronique à 800 V.",
+    "La production débutera en 2028 à Skövde, Suède.",
+    "Aucune annonce officielle d’intégration par un constructeur.",
+    "Le projet vise à réduire les coûts et les modifications structurelles.",
+    ""
+   ],
+   "mots_cles": [
+    "Horse F20",
+    "hybride rechargeable",
+    "production 2028",
+    "Skövde",
+    "Aramco"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d8e9d3e8e42d0990d2fc8488ca3a0ce2",
+   "titre": "Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans",
+   "lien": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-18T11:04",
+   "recap": "William Sheller, chanteur et compositeur français né à Paris en 1943, est décédé le 17 décembre 2023 à l'âge de 80 ans, subitement dans son sommeil. Il a commencé sa formation musicale au conservatoire, puis s'est inspiré du rock des années 60, collaborant avec Gérard Manset et la chanteuse Barbara. Son premier succès commercial est venu avec l'album *Rock’n’dollars* en 1975, suivi de *Dans un vieux rock’n’roll* (1976) et *Symphoman* (1977). Après une période sombre, il se reconvertit en musique symphonique, publiant *Univers* (1987) et des pièces classiques comme *Suite française* (1985) et un concerto pour violoncelle (1990). Son album solo *Un homme heureux* (1991) a remporté deux Victoires de la Musique. Il a continué à produire des œuvres éclectiques, entre rock, piano-voix et symphonies, jusqu'à son retrait de la scène pour vivre en Sologne. Sa mort a été confirmée par sa fille Johanna Hand.",
+   "points_cles": [
+    "Décès subit à 80 ans",
+    "Carrière oscillant entre rock et musique classique",
+    "Succès avec *Un homme heureux* et Victoires de la Musique",
+    "Vie retirée en Sologne",
+    "Collaboration notable avec Barbara"
+   ],
+   "mots_cles": [
+    "William Sheller",
+    "Décès",
+    "Rock’n’dollars",
+    "Un homme heureux",
+    "Victoire de la Musique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "73b52a97ea38ab2fadbe9068ef3dc385",
+   "titre": "UE: le processus d'adhésion de l'Ukraine, vraie négociation ou posture diplomatique?",
+   "lien": "https://www.rfi.fr/fr/europe/20261218-ue-le-processus-d-adh%C3%A9sion-de-l-ukraine-vraie-n%C3%A9gociation-ou-posture-diplomatique",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-18T11:04",
+   "recap": "Le 18 décembre, les 27 États membres de l’Union européenne ont convenu d’ouvrir les derniers chapitres de négociation de l’adhésion de l’Ukraine, couvrant l’agriculture, l’environnement, l’énergie et les transports. Cette décision est présentée comme un signal politique de soutien à l’Ukraine face à la Russie et à la politique américaine, notamment après le G20 où le président Zelensky n’a pas été invité. Selon le spécialiste Sébastien Maillard, l’ouverture de ces chapitres ne garantit pas une adhésion immédiate mais montre que le processus reste crédible et que l’Europe veut soutenir Kiev, tout en soulignant que la guerre rend la situation urgente. L’adhésion de l’Ukraine soulève des enjeux complexes, notamment en matière de défense européenne, car son entrée signifierait une frontière directe avec la Russie. L’UE dispose de la capacité d’accueillir de nouveaux membres, mais la ratification du traité d’adhésion reste un exercice politique délicat, surtout en France où une majorité qualifiée ou un référendum est requis.",
+   "points_cles": [
+    "Ouverture des derniers chapitres de négociation le 18 décembre",
+    "Signal politique de soutien à l’Ukraine face à la Russie et aux États‑Unis",
+    "L’adhésion n’est pas immédiate mais le processus reste crédible",
+    "La défense européenne est un facteur déterminant pour l’adhésion",
+    "La ratification du traité reste un défi politique"
+   ],
+   "mots_cles": [
+    "adhésion Ukraine",
+    "Union européenne",
+    "défense européenne",
+    "chapitres de négociation",
+    "G20",
+    "Zelensky"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "948049b2e89b2833f4678f483729a101",
+   "titre": "App Apple Watch, accès à Rappels, Maison et Alarmes… ChatGPT déclare la guerre à Siri",
+   "lien": "https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html",
+   "source": "Numerama",
+   "domaine": "Tech",
+   "partiel": false,
+   "date": "2026-12-18T11:04",
+   "recap": "OpenAI a annoncé trois nouveautés pour les utilisateurs Apple en décembre 2026 : une application Apple Watch qui permet d’interagir uniquement avec les agents IA personnels appelés dots, un accès direct aux applications natives de l’iPhone (Rappels, Maison, Contacts, Alarmes) sans passer par un connecteur cloud, et un raccourci dans la barre des menus du Mac pour épingler son dot. L’application Watch nécessite watchOS 26, la dernière version de ChatGPT sur l’iPhone et un dot actif, et est réservée aux abonnés Plus, Pro et Business de 18 ans et plus. Les nouvelles fonctionnalités font de ChatGPT un assistant intégré à l’écosystème Apple, rivalisant avec Siri, notamment en Europe où Siri AI n’est pas encore disponible. OpenAI a également présenté Skydive, une fonction qui transforme le Mac en ordinateur piloté à la voix.",
+   "points_cles": [
+    "Application Watch limitée aux dots",
+    "Accès direct aux apps natives iPhone",
+    "Raccourci Mac pour épingler le dot",
+    "OpenAI rivalise avec Siri",
+    "Fonctionnalités exclusives pour abonnés"
+   ],
+   "mots_cles": [
+    "OpenAI",
+    "Apple Watch",
+    "dots",
+    "iPhone",
+    "Siri"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "52f42d00ef8c41cd4192be6e9ffe18bf",
+   "titre": "Les Japonaises vont pouvoir retourner à la mine",
+   "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-18T11:03",
+   "recap": "Le Japon, confronté à une baisse des naissances et à un manque de main-d’œuvre, a annoncé la levée des dernières restrictions interdisant aux femmes d’exercer certains métiers, notamment dans les mines et les chantiers souterrains. Cette décision s’inscrit dans une volonté de moderniser le droit du travail, qui, depuis 1947, limitait les femmes à des activités jugées trop dangereuses. Les autorités estiment que les conditions de travail ont évolué grâce aux progrès technologiques, rendant ces métiers moins périlleux. Bien que la loi n’interdise plus de métier aux femmes, certaines pratiques culturelles ou religieuses continuent de limiter leur présence dans des domaines comme le sumo ou la cuisine de sushi. La mesure vise à répondre à la pénurie de main-d’œuvre dans les secteurs les plus touchés, tout en ouvrant de nouvelles opportunités professionnelles aux femmes japonaises.",
+   "points_cles": [
+    "Levée des restrictions pour femmes dans les mines et chantiers souterrains",
+    "Origine des règles : lois de 1947 visant à protéger les femmes"
+   ],
+   "mots_cles": [
+    "Japon",
+    "main-d’œuvre",
+    "mines",
+    "chantiers souterrains",
+    "lois de 1947"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "cf79bf5759bfd1dcf895ae3391dafe88",
+   "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
+   "lien": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-18T11:03",
+   "recap": "La dette publique française a atteint 119,6 % du PIB à la fin du troisième trimestre 2023, un nouveau record, après une hausse de 37,4 milliards d’euros par rapport au deuxième trimestre. Le ratio d’endettement a progressé de 0,7 point de PIB, passant de 118,9 % à 119,6 %. La contribution de l’État à la dette a augmenté de 45,2 milliards d’euros. La France reste le troisième pays le plus endetté de l’UE, derrière la Grèce et l’Italie. Le gouvernement prévoit que la dette atteindra 121,7 % du PIB en 2027. Les taux d’intérêt ont récemment grimpé, dépassant les 5 % sur les emprunts à dix ans, ce qui a suscité des inquiétudes de crise financière.",
+   "points_cles": [
+    "Dette publique à 119,6 % du PIB, record",
+    "Hausse de 37,4 milliards d’euros au 3ᵉ trimestre",
+    "France troisième pays endetté de l’UE",
+    "Prévision de 121,7 % du PIB en 2027",
+    "Taux d’intérêt à 5 % sur 10 ans, inquiétudes financières"
+   ],
+   "mots_cles": [
+    "dette publique",
+    "PIB",
+    "France",
+    "UE",
+    "taux d’intérêt",
+    "déficit"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "a3e8cc92f5f788314fedbf532a040fe5",
+   "titre": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+   "lien": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
+   "source": "RFI",
+   "domaine": "International",
+   "partiel": false,
+   "date": "2026-12-18T11:03",
+   "recap": "Le pont de Crimée, inauguré en 2018 et symbole de l'annexion russe de la péninsule, a été attaqué par l'Ukraine pour la troisième fois en novembre et à nouveau le 18 décembre, entraînant une suspension temporaire de la circulation et des dégâts sur la travée principale. L'attaque a été annoncée par Sergueï Axionov, chef des autorités locales nommées par Moscou, qui a indiqué que les services compétents étaient mobilisés. Le président russe Vladimir Poutine a dénoncé ces frappes comme ciblant une infrastructure « exclusivement civile » et a promis des représailles plus sévères. Parallèlement, une frappe ukrainienne à Louhansk a fait trois morts et huit blessés, selon le dirigeant prorusse Léonid Passetchnik. Ces incidents s'inscrivent dans une escalade des frappes à longue portée entre les deux pays, alors que les États-Unis tentent de négocier des trêves et un échange de prisonniers, dont 502 personnes de chaque camp ont été échangées le 16 décembre en Biélorussie.",
+   "points_cles": [
+    "Pont de Crimée attaqué trois fois en novembre",
+    "Attaque du 18 décembre suspend la circulation",
+    "Poutine promet des représailles",
+    "Frappe à Louhansk fait 3 morts",
+    "Échanges de prisonniers en Biélorussie"
+   ],
+   "mots_cles": [
+    "Pont de Crimée",
+    "Ukraine",
+    "Moscou",
+    "Louhansk",
+    "trêve"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "76057abd8cc86d7fc14bd098650e4684",
+   "titre": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
+   "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-18T11:02",
+   "recap": "Le 19 décembre, une journée de manifestations est prévue, jugée par le ministre de l'Education nationale, Edouard Geffray, comme distincte de la mobilisation lycéenne. Le gouvernement redoute une réédition du 17 octobre, marquée par des violences urbaines, et a organisé un conseil de défense et de sécurité nationale présidé par Emmanuel Macron à l’Élysée. Le ministre de l’Intérieur, Laurent Nuñez, a qualifié la mobilisation de « à haut risque » et a interdit les rassemblements dans les centres-villes de Paris, proposant un rassemblement statique à Vincennes. L’Union nationale des étudiants de France (Unef) a dénoncé cette interdiction comme une mesure liberticide et a saisi le tribunal administratif. Les forces de l’ordre se préparent à un dispositif robuste, tandis que les commerçants et les citoyens expriment leurs inquiétudes quant aux possibles débordements.",
+   "points_cles": [
+    "Mobilisation du 19 décembre jugée distincte de la mobilisation lycéenne",
+    "Conseil de défense présidé par Emmanuel Macron",
+    "Interdiction de manifestations en centre-ville de Paris",
+    "Réaction de l’Unef et saisine du tribunal administratif",
+    "Préparation d’un dispositif de sécurité robuste"
+   ],
+   "mots_cles": [
+    "mobilisation 19 décembre",
+    "conseil de défense",
+    "interdiction manifestations",
+    "Unef",
+    "sécurité"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "af4993e93992e09b55e30c4a1ae1c7f1",
+   "titre": "Mort de William Sheller : six chansons inoubliables de l'orfèvre de la chanson française",
+   "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-18T11:02",
+   "recap": "William Sheller, décédé le 17 décembre à 80 ans, laisse un héritage majeur dans la chanson française, actif de 1970 à 2010. Son œuvre comprend des titres emblématiques comme « Un homme heureux » (1991, Victoires 1992), « Les Filles de l'aurore » (1983), « Le Carnet à spirale » (1976), « Dans un vieux rock'n'roll » (1976), « Oh ! J'cours tout seul » (1979) et « Les Miroirs dans la boue » (1987). Ces chansons illustrent son style poétique, mélancolique et raffiné, souvent accompagnées de piano-voix. Sheller a également collaboré une fois avec Muriel Solal et a intégré des thèmes personnels comme l’abandon et les rêves. Son influence se ressent dans la mémoire collective et son travail reste un point de référence pour la musique française.",
+   "points_cles": [
+    "Décès de William Sheller à 80 ans le 17 décembre",
+    "« Un homme heureux » son plus grand succès, Victoires 1992",
+    "Six titres emblématiques couvrant 1976‑1991",
+    "Style poétique, mélancolique, piano‑voix",
+    "Collaboration unique avec Muriel Solal",
+    "Influence durable sur la chanson française"
+   ],
+   "mots_cles": [
+    "William Sheller",
+    "Un homme heureux",
+    "Victoires de la musique",
+    "Piano‑voix",
+    "Collaboration Muriel Solal",
+    "Chanson française"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d5f0982f68afec88b2371541b4fd5141",
+   "titre": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, une association interpelle le Premier ministre dans un courrier \"pour l'instant sans réponse\"",
+   "lien": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "franceinfo",
+   "domaine": "Économie",
+   "partiel": false,
+   "date": "2026-12-18T11:02",
+   "recap": "Le 10 décembre, une rame d’essai Oxygène s’est déraillée à Montauban sur la ligne Paris‑Orléans‑Limoges‑Toulouse (POLT), endommageant 200 km de voies. L’association Urgence Ligne POLT, présidée par le sénateur PS Jean‑Marc Vayssouze‑Faure, a adressé un courrier au Premier ministre Sébastien Lecornu le 11 décembre, dénonçant la gravité de la situation et demandant la mise en place urgente d’un comité de suivi de la ligne. À ce jour, aucune réponse n’a été reçue. L’association rappelle que trois enquêtes sont en cours et exprime des inquiétudes quant à la modernisation des rames. La circulation a été rétablie progressivement, avec des reprises prévues jusqu’au 29 décembre.",
+   "points_cles": [
+    "Déraillement d’une rame d’essai Oxygène le 10 décembre",
+    "200 km de voies endommagés",
+    "Association Urgence Ligne POLT interpellée le 11 décembre",
+    "Pas de réponse du Premier ministre à ce jour",
+    "Enquêtes en cours et inquiétudes sur la modernisation des rames"
+   ],
+   "mots_cles": [
+    "déraillement",
+    "ligne POLT",
+    "SNCF",
+    "Sébastien Lecornu",
+    "enquêtes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "495af65e577d357bdc434f82362e515b",
+   "titre": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+   "source": "Le Monde",
+   "domaine": "Tech",
+   "partiel": true,
+   "date": "2026-12-18T11:01",
+   "recap": "Octave Klaba, PDG d’OVHcloud, a reconnu que le groupe, leader européen de l’hébergement pour entreprises, lance ses propres modèles et services d’IA afin de garantir une indépendance stratégique. Il estime qu’il n’existe pas d’autre option que de maîtriser les technologies en Europe pour protéger les intérêts du pays et de ses clients. Cette démarche s’inscrit dans un contexte de montée des exigences en matière de souveraineté numérique et de concurrence accrue sur le marché mondial de l’IA.",
+   "points_cles": [
+    "OVHcloud lance ses propres modèles d’IA",
+    "Indépendance stratégique comme objectif principal",
+    "Maîtrise des technologies en Europe est indispensable",
+    "Réponse à la concurrence mondiale de l’IA"
+   ],
+   "mots_cles": [
+    "OVHcloud",
+    "Octave Klaba",
+    "IA",
+    "indépendance stratégique",
+    "souveraineté numérique"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bd6376c602a14bfa0668098ec159f05f",
+   "titre": "\"Je suis là pour vous aider\" : l'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "domaine": "Actualité",
+   "partiel": false,
+   "date": "2026-12-18T11:01",
+   "recap": "Le 18 décembre, l’ancien Premier ministre Bernard Cazeneuve a annoncé son soutien à Raphaël Glucksmann pour la présidentielle lors d’une conférence de presse conjointe à Paris, déclarant « Je suis là pour vous aider ». Cette annonce intervient dans un contexte de tensions politiques, avec des débats sur les motions de censure, les dates de l’élection et les positions de divers partis. Glucksmann est présenté comme candidat PS‑Place publique, tandis que d’autres figures politiques, comme Sébastien Lecornu et Bruno Retailleau, expriment leurs propres positions sur la présidentielle. L’annonce de Cazeneuve est donc un acte de soutien public à un candidat spécifique dans un climat électoral tendu.",
+   "points_cles": [
+    "Bernard Cazeneuve soutient Raphaël Glucksmann",
+    "Annonce faite lors d’une conférence de presse conjointe",
+    "Contexte politique marqué par des motions de censure et des débats sur les dates de l’élection",
+    "Glucksmann est candidat PS‑Place publique",
+    "Cazeneuve déclare « Je suis là pour vous aider "
+   ],
+   "mots_cles": [
+    "Bernard Cazeneuve",
+    "Raphaël Glucksmann",
+    "présidentielle",
+    "soutien",
+    "conférence de presse"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "42cfa7ce97ea46e1ac94c876d5a334fb",
+   "titre": "« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-18T11:00",
+   "recap": "Neuf professeurs ont publié une tribune au « Monde » dénonçant la mise sur le marché de dispositifs d’intelligence artificielle (IA) sans preuve d’efficacité. Ils soulignent que les exigences de preuve s’appliquent à tous les produits de santé, y compris les outils numériques destinés aux soins. Selon eux, la France pourrait devenir pionnière en imposant des normes strictes pour l’IA médicale.",
+   "points_cles": [
+    "Exigences de preuve obligatoires pour tous les produits de santé",
+    "Dispositifs d’IA sans preuve d’efficacité critiqués",
+    "France peut devenir pionnière en matière de régulation",
+    "Tribune publiée dans le journal « Monde »"
+   ],
+   "mots_cles": [
+    "intelligence artificielle",
+    "produits de santé",
+    "preuve d’efficacité",
+    "France",
+    "pionnière",
+    "régulation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "12c44317280e20c291518221eb953ba2",
+   "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-18T11:00",
+   "recap": "La start‑up californienne Anthropic a annoncé jeudi la publication de 270 conjectures en biologie moléculaire. Elle propose aux chercheurs de tester ces hypothèses en offrant une bourse de 120 000 $ en numéraire et 100 000 $ en crédits d’utilisation de son intelligence artificielle. L’objectif est de soutenir la recherche et de favoriser la validation de ces pistes de découvertes.",
+   "points_cles": [
+    "270 conjectures publiées",
+    "bourse de 120 000 $ + 100 000 $ de crédits IA",
+    "cible les chercheurs en biologie moléculaire"
+   ],
+   "mots_cles": [
+    "Anthropic",
+    "biologie moléculaire",
+    "conjectures",
+    "bourse",
+    "intelligence artificielle"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "25c990286dcf446dfd8d2557f5aa3585",
+   "titre": "La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html",
+   "source": "Le Monde",
+   "domaine": "Sciences",
+   "partiel": true,
+   "date": "2026-12-18T11:00",
+   "recap": "Le portail Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents, a été désactivé mercredi après une « action des autorités », sans préciser quelles autorités ont agi. Le site rassemblait des centaines de millions d’ouvrages et de fichiers textes, allant du roman à l’étude scientifique.",
+   "points_cles": [
+    "Anna’s Archive était un site majeur de téléchargement illégal.",
+    "Il contenait des centaines de millions d’ouvrages.",
+    "Il a été désactivé mercredi.",
+    "La désactivation résulte d’une action des autorités, non identifiées.",
+    "Aucune information supplémentaire n’est disponible sur la suite attendue."
+   ],
+   "mots_cles": [
+    "Anna’s Archive",
+    "découverte",
+    "décision des autorités",
+    "livres illégaux",
+    "site de téléchargement"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "987d7ff924f8a15f2dc73601c19d1567",
+   "titre": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-18T10:59",
+   "recap": "La Cour administrative suprême finlandaise a statué le 17 décembre en faveur de deux ONG environnementales qui reprochaient à la coalition de droite et d’extrême droite de violer la loi climatique. La loi fixe l’objectif de neutralité carbone d’ici 2035, objectif jugé insuffisant par les ONG. La décision oblige le gouvernement à renforcer son plan climat.",
+   "points_cles": [
+    "Cour administrative suprême finlandaise a donné raison aux ONG",
+    "Coalition de droite et d’extrême droite accusée d’enfreindre la loi climatique",
+    "Loi fixe neutralité carbone en 2035",
+    "Décision oblige le gouvernement à muscler son plan climat"
+   ],
+   "mots_cles": [
+    "Finlande",
+    "Cour administrative suprême",
+    "neutralité carbone",
+    "2035",
+    "ONG environnementales",
+    "plan climat"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "9d75e3b68498afb10e5e417c6199860c",
+   "titre": "Serbie : deux mois après sa victoire dans les urnes, le mouvement étudiant fissuré par des tensions internes",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/18/serbie-deux-mois-apres-sa-victoire-dans-les-urnes-le-mouvement-etudiant-fissure-par-des-tensions-internes_6822803_3210.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-18T10:59",
+   "recap": "Deux mois après la victoire électorale en Serbie, le mouvement étudiant est en pleine crise interne. La nomination d’un premier ministre, attendue d’ici le 23 décembre, a déclenché des tensions entre les étudiants et leurs représentants parlementaires. Un premier député a quitté le mouvement après avoir reçu des reproches pour des tweets jugés non conformes au programme.",
+   "points_cles": [
+    "Nomination du premier ministre attendue d’ici le 23 décembre",
+    "Tensions internes entre étudiants et représentants parlementaires",
+    "Départ d’un député suite à des critiques sur ses tweets"
+   ],
+   "mots_cles": [
+    "Serbie",
+    "mouvement étudiant",
+    "premier ministre",
+    "tensions internes",
+    "départ député"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5ebce63c3701647c441c9c99bf2cf0c1",
+   "titre": "Succession d’Antonio Guterres à l’ONU : une alarmante impasse",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/18/succession-d-antonio-guterres-a-l-onu-une-alarmante-impasse_6822801_3232.html",
+   "source": "Le Monde",
+   "domaine": "International",
+   "partiel": true,
+   "date": "2026-12-18T10:59",
+   "recap": "Un onzième scrutin a eu lieu le 16 décembre sans aboutir à une candidature pour le poste de secrétaire‑général de l’ONU. Les membres permanents du Conseil de sécurité n’ont pas réussi à proposer un nom, ce qui met en évidence une impasse qui rappelle l’impuissance ressentie pendant la guerre froide. Cette situation menace le multilatéralisme et soulève des inquiétudes quant à la capacité de l’ONU à fonctionner efficacement.",
+   "points_cles": [
+    "Onzième scrutin le 16 décembre sans résultat",
+    "Les membres permanents ne proposent pas de candidat",
+    "Impasse rappelant la guerre froide",
+    "Menace pour le multilatéralisme"
+   ],
+   "mots_cles": [
+    "ONU",
+    "secrétaire‑général",
+    "Conseil de sécurité",
+    "impasse",
+    "multilatéralisme",
+    "guerre froide"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "e957ccfc104ca8340d0104b7c0b616ef",
+   "titre": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-18T10:58",
+   "recap": "Le grossiste Metro, acteur majeur du secteur de la restauration en France, a enregistré un chiffre d’affaires annuel de 5,328 milliards d’euros. Depuis le 17 octobre, il observe un \"à-coup sur les ventes\" dans le secteur de la restauration, indiquant des turbulences économiques. Les données précises sur l’ampleur de la baisse ne sont pas fournies, mais la tendance suggère une contraction des ventes pour les restaurateurs. Metro se positionne comme un observateur clé de ces changements, bien qu’il ne détaille pas les causes sous-jacentes. La situation reste à surveiller pour comprendre les impacts à long terme sur la chaîne d’approvisionnement alimentaire.",
+   "points_cles": [
+    "Metro réalise 5,328 milliards d’euros de chiffre d’affaires annuel en France.",
+    "Depuis le 17 octobre, ventes de restauration en baisse.",
+    "Metro est un observateur du secteur.",
+    "Détails de la baisse non précisés.",
+    "Situation à surveiller pour l’avenir."
+   ],
+   "mots_cles": [
+    "Metro",
+    "restauration",
+    "chiffre d’affaires",
+    "baisse des ventes",
+    "turbulences"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "af72fadb4face59dacc49e6f5f9dd3d4",
+   "titre": "Le sud de la Sarthe aux prises avec les fermetures d’entreprise : « Ça a duré un quart d’heure, on nous a présenté trois slides et c’était terminé »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html",
+   "source": "Le Monde",
+   "domaine": "Économie",
+   "partiel": true,
+   "date": "2026-12-18T10:58",
+   "recap": "Le sud de la Sarthe fait face à de nombreuses fermetures d’entreprises, aggravant les pertes d’emplois industrielles qui s’accumulent depuis vingt ans. Le dernier coup dur est l’arrêt du fabricant d’emballages de luxe Pusterla à Mayet, qui a laissé la région encore plus vulnérable. Les responsables locaux ont présenté une brève présentation de trois diapositives pour expliquer la situation, mais la décision de fermer l’usine a été prise rapidement, sans délai prolongé.",
+   "points_cles": [
+    "Pertes d’emplois industrielles depuis 20 ans",
+    "Arrêt de Pusterla à Mayet",
+    "Réponse rapide des autorités"
+   ],
+   "mots_cles": [
+    "Sarthe",
+    "fermeture d’entreprise",
+    "Pusterla",
+    "pertes d’emplois",
+    "industrialisation"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "5898935c4985e2d9097bca378910452b",
+   "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-18T10:57",
+   "recap": "Stellantis a suspendu 40 % de ses usines en Europe et aux États‑Unis en raison d’une demande anémique. Les sites français de Sochaux et Mulhouse ferment pour trois semaines, mettant les salariés en chômage technique. Les usines italiennes de Fiat sont également durement touchées.",
+   "points_cles": [
+    "40 % des usines suspendues",
+    "Sochaux et Mulhouse fermées 3 semaines",
+    "Chômage technique pour les salariés",
+    "Usines italiennes de Fiat touchées"
+   ],
+   "mots_cles": [
+    "Stellantis",
+    "Suspension",
+    "Chômage technique",
+    "Demandes faibles",
+    "Usines italiennes"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "2a6890d7927add9fc16ebd3ac4c28a69",
+   "titre": "Violences sexuelles dans le périscolaire à Paris : des parents se rassemblent pour dénoncer la « culture du déni » et l’inaction de la mairie",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/18/violences-sexuelles-dans-le-periscolaire-a-paris-des-parents-se-rassemblent-pour-denoncer-la-culture-du-deni-et-l-inaction-de-la-mairie_6822809_3224.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-18T10:57",
+   "recap": "Le maire de Paris, Emmanuel Grégoire, a répondu aux accusations de violences sexuelles dans le périscolaire en affirmant que son travail consiste à mettre en place des mesures préventives, qu’il estime déjà existantes presque partout. Les parents se sont rassemblés pour dénoncer une « culture du déni » et l’inaction de la mairie face à ces incidents. Grégoire a défendu la mairie sur RTL, soulignant l’importance de la prévention. Le débat met en lumière la tension entre les parents et les autorités municipales concernant la sécurité périscolaire à Paris.",
+   "points_cles": [
+    "Maire défend la mairie sur RTL",
+    "Parents dénoncent une culture du déni",
+    "Mesures préventives déjà en place"
+   ],
+   "mots_cles": [
+    "violences sexuelles",
+    "périscolaire",
+    "Paris",
+    "mairie",
+    "prévention"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "f5c1ed8051c320658f3cf3a7a4f304d0",
+   "titre": "Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html",
+   "source": "Le Monde",
+   "domaine": "Politique",
+   "partiel": true,
+   "date": "2026-12-18T10:57",
+   "recap": "Le candidat de La France Insoumise, Jean-Luc Mélenchon, a tenu un meeting devant près de 3 000 personnes à la Guadeloupe le 17 décembre, où il a présenté un plan d’ampleur sur l’eau et a exprimé ses inquiétudes concernant les dates de l’élection présidentielle de 2027, qu’il juge « menacée de chaos ».",
+   "points_cles": [
+    "Mélenchon présente un plan d’eau à la Guadeloupe",
+    "Il s’inquiète des dates de l’élection présidentielle",
+    "Le meeting a rassemblé environ 3 000 personnes",
+    "Il souligne les risques de chaos électoral"
+   ],
+   "mots_cles": [
+    "Jean-Luc Mélenchon",
+    "Guadeloupe",
+    "plan d’eau",
+    "élection 2027",
+    "chaos électoral"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "bbba50f57d1d5fc05d5870e353674080",
+   "titre": "EN DIRECT, présidentielle 2027 : « Il y a beaucoup moins que jadis un “profil type” des électeurs RN »",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-18T10:56",
+   "recap": "À quatre mois de la présidentielle 2027, Le Monde, en collaboration avec Verian, publie un baromètre sur l'image du Rassemblement national dans l'opinion publique. L'interviewée est Nicolas Lebourg, historien et spécialiste des extrêmes droites. Le baromètre se concentre sur la perception du RN et son profil type d'électeurs. Le texte indique que l'image du RN est en train de changer, avec moins de « profil type » que par le passé. Le baromètre est présenté comme une source d'information pour comprendre les tendances électorales. La publication vise à éclairer le public sur les évolutions de l'opinion autour du RN.",
+   "points_cles": [
+    "Baromètre Le Monde/Verian sur le RN",
+    "Nicolas Lebourg interviewé",
+    "Image du RN change",
+    "Moins de profil type d'électeurs",
+    "Objectif d'éclairer l'opinion publique"
+   ],
+   "mots_cles": [
+    "Rassemblement national",
+    "Baromètre",
+    "Opinion publique",
+    "Électeurs",
+    "Présidentielle 2027"
+   ],
+   "nature": "fait"
+  },
+  {
+   "id": "d329481b2689376b87ba987a1a81c001",
+   "titre": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
+   "source": "Le Monde",
+   "domaine": "Actualité",
+   "partiel": true,
+   "date": "2026-12-18T10:56",
+   "recap": "William Sheller, chanteur et compositeur français, est décédé à l’âge de 80 ans. Il était l’auteur d’« Un homme heureux » et du « Carnet à spirale ». Sa formation musicale était très poussée en musique classique, bien qu’il se soit orienté vers la variété assez tôt. Emmanuel Macron a réagi en le qualifiant de monument de la chanson française.",
+   "points_cles": [
+    "Décès de William Sheller à 80 ans",
+    "Auteur de « Un homme heureux » et « Carnet à spirale »",
+    "Formation classique poussée, orientation vers la variété",
+    "Réaction d’Emmanuel Macron comme monument de la chanson française"
+   ],
+   "mots_cles": [
+    "William Sheller",
+    "chanson française",
+    "musique classique",
+    "variety",
+    "Emmanuel Macron"
+   ],
+   "nature": "fait"
+  },
   {
    "id": "f120d375c9da03049a90aafc51e6e75a",
    "titre": "Record sur le Nürburgring : la Porsche Taycan nettement battue par ce coupé électrique chinois !",
@@ -4838,757 +5554,6 @@
     "taxe grandes entreprises",
     "Caisse des dépôts",
     "déficit"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "f1c46a14f6748fa69eb2f4e661873a0f",
-   "titre": "Le retour des boutons, Alpine en panne d'électrique… et nos voitures de l'année !",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/podcasts/356434-le-retour-des-boutons-alpine-en-panne-delectrique-et-nos-voitures-de-lannee/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-10T20:45",
-   "recap": "Le podcast Électrochoc aborde trois thèmes : le retour des boutons physiques sur les véhicules électriques, les doutes concernant la stratégie électrique d'Alpine et les choix de voitures marquantes de 2026 par les membres de l’équipe. Les constructeurs réagissent aux critiques d’ergonomie en réintroduisant des boutons physiques (Volkswagen) ou en réduisant la taille des écrans (Audi), tandis que Euro NCAP introduit de nouveaux critères de pénalité pour les modèles trop dépendants du tactile. Alpine, autrefois portée par Luca de Meo, a réduit ses ambitions électriques sous François Provost, avec un échec notable du crossover A390 (1 800 unités vendues en Europe contre 17 000 Macan électriques de Porsche) et une production limitée à Dieppe. La marque doit remplacer l’A110 thermique en 2027 par un modèle électrique, alors que Renault annonce une réorganisation qui réduit son autonomie. Le podcast conclut par un bilan de fin d’année où chaque intervenant défend sa voiture préférée de 2026.",
-   "points_cles": [
-    "Retour des boutons physiques sur les véhicules électriques",
-    "Euro NCAP pénalise les modèles trop tactiles",
-    "Échec du crossover électrique A390 d’Alpine",
-    "Réorganisation de Renault réduisant l’autonomie d’Alpine",
-    "Bilan de fin d’année avec choix de voitures 2026"
-   ],
-   "mots_cles": [
-    "Alpine",
-    "Euro NCAP",
-    "Volkswagen",
-    "Audi",
-    "Porsche",
-    "Renault"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "43da9ad4f16357df807c1cb2a3c15b1a",
-   "titre": "Camions électriques : Milence allège la facture des transporteurs en France au 1er janvier",
-   "lien": "https://www.bevolt.com/fr-fr/entreprises/actualites/camions-electriques/356060-camions-electriques-milence-allege-la-facture-des-transporteurs-en-france-au-1er-janvier/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-10T20:45",
-   "recap": "Milence, coentreprise de recharge créée par Daimler Truck, Traton et Volvo, va réduire ses tarifs de recharge pour camions électriques en France à partir du 1er janvier 2027, passant de 33,9 à 31,9 centimes hors taxes (≈6 % de baisse). Le tarif standard s’appliquera notamment sur le nouveau site de Sorigny, sur l’A10, ouvert début décembre. L’objectif est d’améliorer la rentabilité des camions électriques alors que les constructeurs ont revu à la baisse leurs prévisions de ventes. En Allemagne, le tarif passera de 39,9 à 37,9 centimes par kWh, lié à la réduction de la taxe sur l’électricité outre‑Rhin ; aux Pays‑Bas, le tarif restera à 39,9 centimes. Milence prévoit d’atteindre 70 parcs de recharge en Europe d’ici fin 2027. La recharge en itinérance reste plus chère que la recharge au dépôt, ce qui limite l’impact de la baisse sur les transporteurs, qui privilégient souvent les bornes internes pour maîtriser leurs coûts.",
-   "points_cles": [
-    "Baisse de 6 % du tarif standard en France à partir de 2027",
-    "Milence vise 70 parcs de recharge en Europe d’ici 2027",
-    "Tarif réduit en Allemagne grâce à la baisse de taxe",
-    "Les transporteurs privilégient la recharge au dépôt pour maîtriser les coûts",
-    "La baisse n’affecte pas les tarifs aux Pays‑Baux"
-   ],
-   "mots_cles": [
-    "Milence",
-    "camions électriques",
-    "tarif standard",
-    "baisse de prix",
-    "réseau de recharge"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2128fbb8f2e8e2af6abf86a6e958f2ae",
-   "titre": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les systèmes qui délivrent les visas et passeports de plusieurs États",
-   "lien": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-10T20:44",
-   "recap": "En septembre 2025, le chercheur indépendant en cybersécurité Eaton Zveare découvre, via une recherche Bing, des back‑office de passeports et visas non protégés dans six pays (Nigéria, Fidji, Éthiopie, Ghana, Sri Lanka, Zambie). Il identifie cinq types de failles classiques (BOLA, BFLA, absence d’authentification, code côté client, divulgation de CAPTCHA) qui permettent d’accéder à des millions de dossiers, de modifier des e‑visas et de récupérer des mots‑de‑passe. Le Nigéria est le plus touché, avec 2,47 millions de demandes de passeport et un nouveau système BMIS exposant 5 millions de fiches passagers. Zveare a signalé les vulnérabilités à partir de décembre 2025, obtenant des réponses limitées des CERT nigériens et fidjien, et des correctifs rapides dans certains pays mais des retards de plusieurs mois dans d’autres. Des personnalités internationales, dont Bill Gates, le prince Harry et Emmanuel Macron, figurent parmi les dossiers exposés. Les gouvernements n’ont pas encore réagi publiquement, tandis qu’OpenAI a mentionné un changement de passeport pour Sam Altman.",
-   "points_cles": [
-    "Recherche Bing révèle back‑office non protégés dans six pays",
-    "Failles BOLA/BFLA permettent accès à millions de dossiers",
-    "Nigéria le plus touché avec 2,47 millions de demandes",
-    "Signalement limité, correctifs différés selon pays",
-    "Personnalités internationales exposées"
-   ],
-   "mots_cles": [
-    "cybersécurité",
-    "BOLA",
-    "BFLA",
-    "passports",
-    "visas",
-    "Nigéria"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "1c3602ffee35c12f029de13ad9d65856",
-   "titre": "Design italien, techno Huawei : l’étrange plan de Stellantis pour sauver Maserati",
-   "lien": "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-10T20:44",
-   "recap": "Stellantis a annoncé lors du Maserati Day à Modène un plan de coopération avec des partenaires chinois (JAC, HIMA et Yinwang) pour développer les futures versions électriques de Maserati. Le groupe prévoit de lancer deux nouveaux modèles, un Levante en 2028 et un crossover inspiré de la Quattroporte en 2030, tous équipés d’un moteur V6 hybride dérivé du Nettuno et d’une plateforme Giorgio. En Chine, les véhicules électriques porteront la marque Maextro, créée par JAC et Huawei, tandis que Maserati conservera le design et le réglage du châssis. Le plan vise à réduire de moitié les besoins d’investissement par rapport au FaSTLAne 2030 et à diminuer les coûts de production de 20 %, tout en assemblant les nouveaux modèles à Cassino pour éviter les surtaxes européennes. Les risques incluent la négociation des accords, la décision de lancer les modèles à l’international et les règles liées aux sanctions et aux véhicules connectés, notamment celles affectant Huawei.",
-   "points_cles": [
-    "Stellantis collabore avec JAC, HIMA et Yinwang pour les versions électriques de Maserati.",
-    "Deux nouveaux modèles (Levante 2028, crossover 2030) seront équipés d’un moteur V6 hybride et d’une plateforme Giorgio.",
-    "En Chine, les véhicules électriques porteront la marque Maextro, mais Maserati gardera le design et le châssis.",
-    "Le plan vise à réduire les investissements de moitié et les coûts de production de 20 %.",
-    "Les risques incluent la négociation des accords et les règles sur les sanctions et véhicules connectés."
-   ],
-   "mots_cles": [
-    "Stellantis",
-    "Maserati",
-    "Huawei",
-    "JAC",
-    "Maextro",
-    "électrique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "baae068e466f8be75ecf8d3f0c957592",
-   "titre": "Témoignage – Après trois Tesla Model S, voilà pourquoi Thierry est passé à une Mazda 6e",
-   "lien": "https://www.bevolt.com/fr-fr/automobile/temoignages/355980-temoignage-apres-trois-tesla-model-s-voila-pourquoi-thierry-est-passe-a-une-mazda-6e/",
-   "source": "Automobile Propre",
-   "domaine": "Automobile",
-   "partiel": false,
-   "date": "2026-12-10T20:44",
-   "recap": "Thierry, retraité expatrié, a conduit trois Tesla Model S entre 2014 et 2020, puis a changé pour une Mazda 6e. Il a commencé avec un Hyundai Tucson, puis a acheté sa première Model S au Tesla Center de Gennevilliers en 2014, motivé par l’idée d’une mobilité électrique et la recharge gratuite à vie. Les premières années ont été marquées par des difficultés de recharge en itinérance, notamment à Nice, Montpellier et Narbonne, mais il a finalement réussi à recharger sur les superchargeurs gratuits. Il a remplacé chaque Model S après 2 à 4 ans, sans jamais avoir besoin d’entretien ni de réparations, et a bénéficié de la recharge gratuite même après 2020 grâce à son statut de client. En 2021, il a opté pour une Mazda 6e après avoir tenté d’obtenir une Audi A6 e‑tron sans succès. Il utilise désormais des abonnements Atlante et Electra pour les voyages et une prise renforcée Green’Up à domicile. Ses dépenses principales restent l’achat des véhicules, les recharges étant gratuites ou à tarif réduit.",
-   "points_cles": [
-    "Thierry a conduit trois Tesla Model S entre 2014 et 2020.",
-    "Il a bénéficié de la recharge gratuite à vie, même après 2020.",
-    "Les premières années ont été difficiles pour la recharge en itinérance.",
-    "Il a remplacé chaque Model S après 2‑4 ans sans entretien ni réparation.",
-    "Il a choisi une Mazda 6e après l’échec d’une Audi A6 e‑tron.",
-    ""
-   ],
-   "mots_cles": [
-    "Tesla Model S",
-    "recharge gratuite",
-    "Mazda 6e",
-    "itinérance",
-    "retraité expatrié"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ee8f99ff21a8338df9157630d8337b5f",
-   "titre": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
-   "lien": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-10T20:43",
-   "recap": "Navi Pillay, juriste sud-africaine et ancienne haute‑commissaire des Nations unies aux droits de l’homme, a reçu le prix Nobel de la paix à Oslo en 2026. Lors de son discours, elle a dénoncé les sanctions américaines contre la Cour pénale internationale (CPI) et les mandats d’arrêt russes contre des responsables de la CPI, qualifiant ces actions de « honteuses ». Elle a rappelé que la CPI avait délivré en 2024 des mandats d’arrêt contre le Premier ministre israélien Benyamin Netanyahu et l’ancien ministre de la Défense Yoav Gallant. Pillay a également évoqué la commission d’enquête de l’ONU qui a accusé Israël de génocide à Gaza, ce qui a suscité des réactions hostiles de la part d’Israël et de certains États occidentaux. Le président du comité Nobel a appelé les grandes puissances à lever les sanctions contre les juges de la CPI. La cérémonie a coïncidé avec l’arrivée d’un nouveau gouvernement israélien, et Pillay a exprimé l’espoir que les nouveaux dirigeants respectent les décisions de la Cour internationale de justice.",
-   "points_cles": [
-    "Pillay critique sanctions américaines et mandats russes contre la CPI",
-    "CPI a délivré mandats d’arrêt contre Netanyahu et Gallant",
-    "Commission ONU accuse Israël de génocide à Gaza",
-    "Réactions hostiles d’Israël et de certains États",
-    "Appel à lever les sanctions contre les juges de la CPI"
-   ],
-   "mots_cles": [
-    "Navi Pillay",
-    "Cour pénale internationale",
-    "Sanctions américaines",
-    "Mandats d’arrêt russes",
-    "Accusation génocide Israël"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9f212b75570e8ccd2dbb362e53d343ce",
-   "titre": "Des satellites prêts, trop peu de lanceurs : Amazon s’en remet à la fusée Terran R qui n’a pas encore volé",
-   "lien": "https://www.numerama.com/sciences/2398159-des-satellites-prets-trop-peu-de-lanceurs-amazon-sen-remet-a-la-fusee-terran-r-qui-na-pas-encore-vole.html",
-   "source": "Numerama",
-   "domaine": "Tech",
-   "partiel": false,
-   "date": "2026-12-10T20:43",
-   "recap": "Amazon a signé un accord de 28 lancements fermes avec Relativity Space, qui disposera d'au moins 70 vols Terran R, une fusée à deux étages qui n’a jamais volé et dont le premier vol est prévu en 2027. Cette décision vient après des retards de la Vulcan Centaur et l’indisponibilité de la New Glenn, alors qu’Amazon compte plus de 1 000 satellites Leo mais n’en a placé qu’environ 400, soit 13 % de la première génération de 3 236 satellites. Amazon continue de commander des vols chez Blue Origin (120 vols New Glenn) et chez Arianespace, tout en s’appuyant sur Ariane 6 comme solution à court terme. Le contrat avec Relativity est le plus gros jamais signé par la société, bien que le montant exact reste non divulgué. Le calendrier est serré : la FCC exige que la constellation soit déployée avant juillet 2029, avec une dérogation accordée en juin 2026. Les vols Terran R devront d’abord transporter les derniers satellites de la première génération, puis ceux de Leo Gen 2, avant le prochain lancement prévu le 19 décembre sur une Falcon 9 de SpaceX.",
-   "points_cles": [
-    "Amazon passe 28 lancements à Relativity Space malgré l’absence de vols Terran R.",
-    "La Vulcan Centaur a échoué en novembre, aggravant le manque de lanceurs.",
-    "Amazon maintient des contrats avec Blue Origin, Arianespace et Ariane 6.",
-    "Terran R ne volera pas avant 2027, les missions Amazon débuteront en 2028.",
-    "La FCC exige le déploiement complet de la constellation avant juillet 2029.",
-    ""
-   ],
-   "mots_cles": [
-    "Amazon",
-    "Relativity Space",
-    "Terran R",
-    "Vulcan Centaur",
-    "FCC"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "7328b689c9117648d6eae3805ef51b28",
-   "titre": "\"Je vais aller au lit dans un vrai matelas\" : le témoignage de Dominique, passée de l'errance à un camping-car suite à la diffusion d'un reportage",
-   "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/je-vais-aller-au-lit-dans-un-vrai-matelas-le-temoignage-de-dominique-passee-de-l-errance-a-un-camping-car-suite-a-la-diffusion-d-un-reportage_8324151.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-10T20:42",
-   "recap": "Dominique, 57 ans, ancienne intérimaire, a vécu quatre ans sans domicile après une séparation, maladie et expulsion, dormant sur le bitume et subissant des températures extrêmes. En février, France Télévisions l’a rencontrée alors qu’elle vivait dans une camionnette hors d’usage. Le reportage a suscité une vague de générosité : un consultant parisien a lancé une cagnotte qui a rassemblé 420 donateurs et plus de 18 000 € pour lui offrir un camping‑car d’occasion. Dominique a ainsi acquis un véhicule étanche, avec douche, rangements et espace, ce qui lui permet de dormir sur un vrai matelas et de ne plus être mouillée. Elle consacre désormais la moitié de ses 600 € de RSA à l’essence et à l’assurance du camping‑car, considérant cette amélioration comme un véritable changement de vie.",
-   "points_cles": [
-    "Dominique a vécu 4 ans sans domicile après expulsion.",
-    "France Télévisions a documenté son histoire en février 2025.",
-    "Une cagnotte a permis d’acheter un camping‑car d’occasion.",
-    "Le véhicule offre sécurité, douche et espace, améliorant considérablement sa qualité de vie.",
-    "Elle dépense la moitié de son RSA pour l’entretien du camping‑car."
-   ],
-   "mots_cles": [
-    "sans domicile fixe",
-    "camping-car",
-    "cagnotte",
-    "France Télévisions",
-    "RSA"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "6abca57ff6368b00fa849388499ff660",
-   "titre": "Israël: Gadi Eisenkot est investi Premier ministre par la Knesset",
-   "lien": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-   "source": "RFI",
-   "domaine": "International",
-   "partiel": false,
-   "date": "2026-12-10T20:42",
-   "recap": "Gadi Eisenkot, ancien chef d'état-major, a été investi Premier ministre par la Knesset, mettant fin au mandat de Benjamin Netanyahu. Le vote s'est déroulé devant 120 députés, 58 pour, 50 contre, 12 abstentions ou absences, avec des protestations et l'hymne national chanté par le gouvernement sortant. Eisenkot a promis de stopper l'Iran de développer un arsenal nucléaire, de démanteler le Hamas à Gaza et de lutter contre le terrorisme, tout en visant à « guérir » une société israélienne fracturée. Netanyahu a réagi en l'accusant de diriger un « gouvernement d'imposteurs » et a prédit sa chute rapide. Le président américain Donald Trump a salué Eisenkot comme un excellent dirigeant, tandis que le président palestinien Mahmoud Abbas a exprimé sa volonté de coopérer si les violences en Cisjordanie cessent.",
-   "points_cles": [
-    "Eisenkot investi comme Premier ministre après 19 ans de Netanyahu",
-    "Vote de confiance 58‑50‑12 avec protestations",
-    "Eisenkot cible l'Iran et le Hamas, promet une stratégie de sécurité",
-    "Netanyahu critique sévèrement le nouveau gouvernement",
-    "Trump soutient Eisenkot, Abbas propose coopération conditionnelle"
-   ],
-   "mots_cles": [
-    "Gadi Eisenkot",
-    "Benjamin Netanyahu",
-    "Knesset",
-    "Iran",
-    "Hamas"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d975b8463bcfe825a29f2fd83a0ad9c3",
-   "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-   "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-10T20:41",
-   "recap": "Le Premier ministre Sébastien Lecornu a annoncé un effort budgétaire supplémentaire de 4 milliards d’euros pour 2027, portant les économies prévues à 58 milliards contre 54 milliards initialement prévus. Cette mesure vise à maintenir le déficit public autour de 5 % du PIB, évitant ainsi qu’il ne dépasse les 6,5 %. Lecornu a souligné que les dépenses de l’État, hors sécurité sociale et collectivités territoriales, devront diminuer, rappelant que cette situation ne s’est produite que quatre fois en vingt ans. Il a également indiqué qu’il convoquerait les membres du gouvernement pour finaliser les arbitrages et sécuriser la stabilité financière. Le texte sera soumis à la responsabilité du gouvernement.",
-   "points_cles": [
-    "Effort budgétaire de 4 milliards pour 2027",
-    "Déficit ciblé à 5 % du PIB",
-    "Diminution des dépenses hors SS et collectivités",
-    "Réunion gouvernementale pour arbitrages"
-   ],
-   "mots_cles": [
-    "Sébastien Lecornu",
-    "budget 2027",
-    "déficit",
-    "économies",
-    "responsabilité gouvernement"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9a9504b7eb0e9cdc0404456d147db62d",
-   "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-   "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-10T20:41",
-   "recap": "Le Premier ministre Sébastien Lecornu a annoncé un effort budgétaire supplémentaire de 4 milliards d’euros pour 2027, portant les économies prévues à 58 milliards contre 54 milliards initialement annoncés. Cette mesure vise à maintenir le déficit public autour de 5 % du PIB en 2027, évitant ainsi qu’il ne dépasse les 6,5 %. Lecornu a souligné que les dépenses de l’État, hors sécurité sociale et collectivités territoriales, devront diminuer, rappelant que de telles réductions ne se sont produites que quatre fois en vingt ans. Il a également indiqué qu’une réunion du gouvernement serait tenue pour finaliser les arbitrages et sécuriser la situation financière. Le texte est présenté comme l’une des plus courageuses des vingt dernières années et la responsabilité du gouvernement sera engagée.",
-   "points_cles": [
-    "Effort budgétaire de 4 milliards pour 2027",
-    "Déficit ciblé à 5 % du PIB",
-    "Réduction des dépenses hors SS et collectivités",
-    "Réunion gouvernementale pour arbitrages",
-    "Responsabilité du gouvernement engagée"
-   ],
-   "mots_cles": [
-    "Sébastien Lecornu",
-    "budget 2027",
-    "effort budgétaire",
-    "déficit",
-    "réduction dépenses"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "9986c995a90864bd711ee4039c9522ed",
-   "titre": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
-   "lien": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "franceinfo",
-   "domaine": "Économie",
-   "partiel": false,
-   "date": "2026-12-10T20:41",
-   "recap": "Le Code du travail français compte environ 4 000 pages dans l’édition Dalloz, incluant 11 000 articles et de nombreuses annotations. Sa taille est souvent comparée à celle de la Suisse, qui ne possède pas de code unique : la loi sur le travail (28 pages) doit être complétée par le Code des obligations, la loi sur le travail au noir et la loi sur l’égalité, totalisant environ 1 000 pages. La comparaison est donc trompeuse, car la Suisse répartit ses textes législatifs sur plusieurs documents. Depuis 2000, le code français a gagné 1 700 pages, soit près de la moitié de son volume actuel, principalement grâce à l’ajout d’exceptions (ex. travail du dimanche). Cette multiplication d’exceptions rend le code plus complexe et volumineux. En conséquence, il est difficile de dire de façon définitive que la France possède le code du travail le plus volumineux au monde, car les systèmes juridiques diffèrent.",
-   "points_cles": [
-    "Le Code du travail français compte ~4 000 pages, incluant annotations.",
-    "La Suisse ne possède pas de code unique, ses textes totalisent ~1 000 pages.",
-    "La comparaison est trompeuse en raison de la répartition des textes suisses.",
-    "Depuis 2000, 1 700 pages ont été ajoutées, majoritairement d’exceptions.",
-    "La complexité du code français résulte de la multiplication d’exceptions."
-   ],
-   "mots_cles": [
-    "Code du travail",
-    "France",
-    "Suisse",
-    "volume",
-    "exceptions"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "52b3bb3729961d40f3cec19130bc1ae1",
-   "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-10T20:40",
-   "recap": "Le magazine américain Time a désigné Dario Amodei, patron d’Anthropic, comme « personnalité de l’année ». Anthropic est l’une des plus grandes entreprises d’intelligence artificielle (IA) au monde. Time souligne que Amodei est l’« artisan » d’un « moment vertigineux » lié à l’augmentation rapide des capacités de l’IA prévue pour 2026.",
-   "points_cles": [
-    "Dario Amodei nommé personnalité de l’année par Time",
-    "Anthropic est une grande entreprise d’IA",
-    "Amodei considéré comme l’« artisan » du boom de l’IA en 2026"
-   ],
-   "mots_cles": [
-    "Dario Amodei",
-    "Anthropic",
-    "Time",
-    "intelligence artificielle",
-    "moment vertigineux",
-    "2026"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "61e15529660962bf9f5801f516aed846",
-   "titre": "David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-10T20:40",
-   "recap": "David Lisnard, candidat de droite libérale et maire de Cannes, a déclaré lors de l’émission \"L'Heure de vérité\" sur France 2 qu’il souhaite instaurer la déchéance de nationalité pour les délinquants récemment naturalisés français. Il affirme que cette mesure renforcerait le respect des règles et de la nation. Lisnard est actuellement en troisième position dans les sondages présidentiels, avec un score de 15 à 18 %, derrière Marine Le Pen et Jean‑Luc Mélenchon. Il a également évoqué d’autres propositions controversées, comme la suppression de 400 000 agents publics, la hausse de l’âge de la retraite, l’abrogation de la carte scolaire et la mise en concurrence de la Sécurité sociale. Ses idées sont présentées comme une volonté de réduire la bureaucratie et de libéraliser l’économie, mais elles suscitent des critiques quant à leur impact sur les services publics et la cohésion sociale.",
-   "points_cles": [
-    "Lisnard veut déchérir la nationalité des délinquants naturalisés",
-    "Il est en troisième position des sondages présidentiels",
-    "Il propose de réduire drastiquement la fonction publique",
-    "Il souhaite mettre en concurrence la Sécurité sociale",
-    "Ses propositions sont perçues comme anti‑services publics"
-   ],
-   "mots_cles": [
-    "déchéance de nationalité",
-    "fonction publique",
-    "Sécurité sociale",
-    "libéralisme",
-    "soutien électoral"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "d16a8bab4ce7d0509c2109e3209e2560",
-   "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
-   "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "domaine": "Actualité",
-   "partiel": false,
-   "date": "2026-12-10T20:40",
-   "recap": "Gadi Eisenkot, ancien chef d'état-major, est devenu le quinzième Premier ministre d'Israël après une séance de confiance à la Knesset le 10 décembre 2023, où 58 députés ont voté pour et 50 contre, avec 12 abstentions ou absences. Il a formé un gouvernement d'urgence incluant des partis de gauche à droite nationaliste, après un mois de négociations. Sa réussite est attribuée à ses compétences de négociateur, à son approche réaliste des promesses et à son soutien discret de ses conseillers, notamment Ronen Manelis. Il a dû gérer des tensions internes, notamment les concessions au parti ultraorthodoxe JUT, et la trahison de son allié Naftali Bennett, ainsi que les pressions de Benyamin Nétanyahou, qui a menacé de faire exploser la coalition. Malgré ces défis, Eisenkot a maintenu le soutien de Yashar et a consolidé son pouvoir en évitant les pièges politiques.",
-   "points_cles": [
-    "Eisenkot devient Premier ministre après 58‑50 vote de confiance",
-    "Il forme un gouvernement d'urgence de gauche à droite nationaliste",
-    "Ses compétences de négociateur et son équipe sont clés",
-    "Il gère les concessions au parti ultraorthodoxe JUT",
-    "Il fait face aux menaces de Nétanyahou et à la trahison de Bennett"
-   ],
-   "mots_cles": [
-    "Gadi Eisenkot",
-    "Knesset",
-    "Benyamin Nétanyahou",
-    "Yashar",
-    "JUT"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "15d7c27848d6f7372f5d036849feb770",
-   "titre": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/10/insuline-la-rancon-d-un-miracle-la-saga-d-une-hormone-vitale-en-bd_6820307_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-10T20:39",
-   "recap": "Plus de cent ans après la première injection d’insuline, l’autrice et graphiste Lisa Sanchis revient sur la découverte de ce traitement par le Canadien Frederick Banting. Cette avancée a sauvé la vie de millions de personnes dans le monde. Le texte présente la saga d’une hormone vitale à travers une bande dessinée.",
-   "points_cles": [
-    "Découverte de l’insuline par Frederick Banting",
-    "Plus de cent ans depuis la première injection",
-    "Impact mondial : millions de vies sauvées",
-    "Lisa Sanchis présente l’histoire en BD"
-   ],
-   "mots_cles": [
-    "insuline",
-    "Frederick Banting",
-    "bande dessinée",
-    "sauvetage",
-    "millions"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "68ae5023dca2dee6cfd7b540c9a1ecf7",
-   "titre": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-10T20:39",
-   "recap": "Pendant un mois, les façades du site de Tolbiac, à Paris, sont recouvertes d’immenses appels publicitaires célébrant le lancement de la nouvelle version du jeu vidéo GTA VI, dans le cadre d’un partenariat entre Rockstar Games et la Bibliothèque nationale de France (BNF).",
-   "points_cles": [
-    "Partenariat entre Rockstar Games et la BNF",
-    "Publicité massive sur les façades de Tolbiac",
-    "Promotion du lancement de GTA VI",
-    "Durée d’un mois pour la campagne"
-   ],
-   "mots_cles": [
-    "GTA VI",
-    "Rockstar Games",
-    "BNF",
-    "Tolbiac",
-    "publicité",
-    "partenariat"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "aa7ed092d6dcde9a323914c9a790163c",
-   "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
-   "source": "Le Monde",
-   "domaine": "Tech",
-   "partiel": true,
-   "date": "2026-12-10T20:39",
-   "recap": "La haut-commissaire à l’enfance, Sarah El Haïry, a annoncé qu’elle saisirait la Commission européenne et la CNIL concernant les jouets dotés d’IA. Elle a déjà alerté le 1 er décembre sur les risques que représentent ces jouets conversationnels pour les enfants et a demandé la suspension de leur vente tant que leur innocuité n’est pas démontrée.",
-   "points_cles": [
-    "Sarah El Haïry, haut-commissaire à l’enfance, saisira la Commission européenne et la CNIL.",
-    "Elle a alerté le 1 er décembre sur les risques des jouets IA pour les enfants.",
-    "Demande de suspension des ventes jusqu’à preuve d’innocuité.",
-    "L’enjeu est la protection des enfants contre les risques liés à l’IA.",
-    "La décision vise à réguler les jouets conversationnels avec IA."
-   ],
-   "mots_cles": [
-    "Sarah El Haïry",
-    "jouets IA",
-    "risques enfants",
-    "suspension ventes",
-    "Commission européenne",
-    "CNIL"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "a654a982a8ea5164537a61e9ce443fde",
-   "titre": "Le futur budget européen contraint par les élections nationales",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/le-futur-budget-europeen-pris-en-otage-par-les-elections-nationales_6820388_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-10T20:38",
-   "recap": "Le président du Conseil a repoussé les négociations du futur budget européen à la demande du premier ministre espagnol déchu, Pedro Sanchez. Cette décision met en porte‑à‑faux le président français Emmanuel Macron, qui souhaitait conclure un accord avant la fin de l’année 2026 afin d’éviter les interférences avec les élections françaises.",
-   "points_cles": [
-    "Repousser les négociations du budget européen",
-    "Demande de Pedro Sanchez, premier ministre espagnol déchu",
-    "Macron veut un accord avant fin 2026",
-    "Objectif d’éviter les interférences électorales françaises"
-   ],
-   "mots_cles": [
-    "budget européen",
-    "Pedro Sanchez",
-    "Emmanuel Macron",
-    "élections françaises",
-    "négociations",
-    "repousser"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "0d328a5226ce57729b25aca024d7f12e",
-   "titre": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-10T20:38",
-   "recap": "Un impact a été signalé sur le pont du Sud à Kiev lors d’une attaque russe. Le maire, Vitali Klitschko, a annoncé que l’attaque contre la capitale se poursuit.",
-   "points_cles": [
-    "Pont du Sud touché",
-    "Attaque russe en cours",
-    "Maire Klitschko informe",
-    "Capitale ciblée"
-   ],
-   "mots_cles": [
-    "Kiev",
-    "pont du Sud",
-    "attaque russe",
-    "Vitali Klitschko"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "b9916ae28ea405a63dc78faf9332e127",
-   "titre": "Douze idées de cadeaux de Noël scientifiques à offrir ou à s’offrir",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/10/douze-idees-de-cadeaux-de-noel-scientifiques-a-offrir-ou-a-s-offrir_6820384_1650684.html",
-   "source": "Le Monde",
-   "domaine": "Sciences",
-   "partiel": true,
-   "date": "2026-12-10T20:38",
-   "recap": "Le texte présente une liste de douze idées de cadeaux de Noël à thème scientifique, proposée par les journalistes du service Science du magazine « Monde ». Parmi les suggestions figurent des activités ludiques comme jouer à Marie Curie ou à un cryptographe, ainsi que des projets plus techniques comme créer une sphère armillaire, obtenir un pixel de l’espace ou fabriquer un microscope. L’objectif est d’offrir ou de s’offrir des expériences éducatives et amusantes qui mettent en valeur la science. La liste vise à inspirer les lecteurs à choisir des cadeaux qui stimulent la curiosité et l’apprentissage. Elle suggère des options variées, allant de jeux de rôle à des projets de fabrication DIY. Le ton est informatif et encourageant, sans détailler les spécificités de chaque idée.",
-   "points_cles": [
-    "12 idées de cadeaux scientifiques",
-    "activités ludiques et DIY",
-    "proposées par le service Science du Monde",
-    "ciblent curiosité et apprentissage",
-    "liste variée de projets"
-   ],
-   "mots_cles": [
-    "cadeaux de Noël",
-    "science",
-    "DIY",
-    "Monde",
-    "curiosité"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "1fd745ce83e9a842491ab54dbf53a347",
-   "titre": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-10T20:37",
-   "recap": "EDF a donné son accord financier pour la construction des six premiers réacteurs EPR2, tout en lançant les études pour huit réacteurs supplémentaires. Cette décision a été annoncée à l’issue d’un conseil d’administration, en lien avec le conseil de politique nucléaire tenu mardi à l’Elysée.",
-   "points_cles": [
-    "EDF approuve financement des 6 premiers EPR2",
-    "Études lancées pour 8 réacteurs supplémentaires",
-    "Décision liée au conseil de politique nucléaire de l’Elysée"
-   ],
-   "mots_cles": [
-    "EDF",
-    "EPR2",
-    "réacteurs",
-    "financement",
-    "Études",
-    "Elysée"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "39a8c9dfb58604021f6ffd6fb7406100",
-   "titre": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-10T20:37",
-   "recap": "À Dieppe, la filiale d’Action Logement, In’li, s’engage à construire quatre résidences de 600 logements, dont 69 seront loués par EDF pour accueillir les futurs salariés des réacteurs EPR2 de Penly. EDF prévoit qu’à terme, 1 000 salariés seront nécessaires pour exploiter ces réacteurs. L’entreprise prévoit d’autres opérations similaires pour soutenir le recrutement et le logement des futurs travailleurs.",
-   "points_cles": [
-    "In’li construira 4 résidences de 600 logements à Dieppe",
-    "69 logements seront loués par EDF",
-    "EDF prévoit 1 000 salariés pour les EPR2",
-    "Des projets similaires sont prévus",
-    "Objectif : soutenir le recrutement et le logement"
-   ],
-   "mots_cles": [
-    "In’li",
-    "Action Logement",
-    "EDF",
-    "EPR2",
-    "Penly",
-    "logements"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "917a3422ca141d84f33dd313bf22f470",
-   "titre": "En Israël, après dix-neuf années au pouvoir, le probable crépuscule politique de Benyamin Nétanyahou",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-apres-dix-neuf-annees-au-pouvoir-le-probable-crepuscule-politique-de-benyamin-netanyahou_6820389_3210.html",
-   "source": "Le Monde",
-   "domaine": "International",
-   "partiel": true,
-   "date": "2026-12-10T20:37",
-   "recap": "En Israël, après dix-neuf années de mandat de Benyamin Nétanyahou, la Knesset a investi Gadi Eisenkot comme nouveau Premier ministre, faisant de Netanyahu le chef de l’opposition. Le nouveau gouvernement est donc dirigé par le Likoud, mais Netanyahu, âgé de 77 ans, ne se considère pas vaincu.",
-   "points_cles": [
-    "Netanyahu quitte le pouvoir après 19 ans",
-    "Gadi Eisenkot devient Premier ministre",
-    "Netanyahu devient chef de l’opposition",
-    "Le Likoud conserve son influence politique",
-    "Le futur de Netanyahu reste incertain"
-   ],
-   "mots_cles": [
-    "Netanyahu",
-    "Gadi Eisenkot",
-    "Knesset",
-    "opposition",
-    "Likoud"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "ac7094dac81040f904b84df040f1bcb1",
-   "titre": "Emmanuel Macron annonce une saisie record de sept tonnes de cocaïne dans l’Atlantique, à la veille de sa tournée aux Antilles",
-   "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/10/emmanuel-macron-annonce-une-saisie-record-de-sept-tonnes-de-cocaine-dans-l-atlantique-a-la-veille-de-sa-tournee-aux-antilles_6820390_1840826.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-10T20:36",
-   "recap": "Le 3 décembre, une saisie record de sept tonnes de cocaïne a été effectuée dans l’Atlantique. Emmanuel Macron a salué cette opération comme un coup majeur contre les narcotrafiquants. Le président se prépare à entamer une tournée aux Antilles, débutant en Martinique vendredi.",
-   "points_cles": [
-    "Saisie de 7 t de cocaïne le 3 décembre",
-    "Macron considère l’opération comme un coup majeur",
-    "Tournée aux Antilles prévue, début Martinique vendredi"
-   ],
-   "mots_cles": [
-    "saisie",
-    "cocaïne",
-    "Macron",
-    "Antilles",
-    "Martinique"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "8f7685d8a41bc7bd93a73c8802a46a9c",
-   "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
-   "source": "Le Monde",
-   "domaine": "Politique",
-   "partiel": true,
-   "date": "2026-12-10T20:36",
-   "recap": "L’eurodéputée Rima Hassan, membre de La France Insoumise, a été condamnée le 30 novembre par le tribunal correctionnel de Paris pour apologie du terrorisme, suite à un tweet supprimé qui citait l’auteur japonais d’un attentat meurtrier en Israël. Elle fait appel de cette condamnation et saisit la Cour européenne des droits de l’homme (CEDH) après le classement de sa plainte contre Laurent Nuñez.",
-   "points_cles": [
-    "Condamnation pour apologie du terrorisme",
-    "Tweet supprimé citant un auteur d’attentat",
-    "Appel de la décision",
-    "Saisie de la CEDH",
-    "Plainte contre Laurent Nuñez"
-   ],
-   "mots_cles": [
-    "Rima Hassan",
-    "La France Insoumise",
-    "apologie du terrorisme",
-    "tweet",
-    "CEDH"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "67d009630ccbe7cba20315b4206f93ba",
-   "titre": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
-   "source": "Le Monde",
-   "domaine": "Économie",
-   "partiel": true,
-   "date": "2026-12-10T20:36",
-   "recap": "Un train d’essai Oxygène s’est déraillé sans victimes près de Montauban, ce qui menace le lancement des nouveaux Intercités. Les trains Oxygène remplacent les anciens Corail, qui peinent à assurer les liaisons Intercités Paris‑Clermont et Paris‑Orléans‑Limoges‑Toulouse. Initialement prévus pour 2023, les Oxygène devraient être homologués d’ici l’été 2027.",
-   "points_cles": [
-    "Déraillement sans victimes près de Montauban",
-    "Test d’un train Oxygène menacé",
-    "Impact sur le lancement des Intercités",
-    "Oxygène succède aux Corail",
-    "Homologation prévue pour l’été 2027"
-   ],
-   "mots_cles": [
-    "déraillement",
-    "Oxygène",
-    "Montauban",
-    "Intercités",
-    "homologation",
-    "Corail"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "2d0bae974e002302c4a9a87be228987c",
-   "titre": "EN DIRECT, Israël : Gadi Eizenkot officiellement investi chef du gouvernement par un vote de la Knesset",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-10T20:35",
-   "recap": "Le général Gadi Eizenkot a été investi officiellement premier ministre d'Israël après un vote de confiance à la Knesset, faisant de Benyamin Nétanyahou le chef de l'opposition. Le vote a eu lieu jeudi, et Eizenkot a prononcé un discours au Parlement où il a été chahuté. Il a promis de lutter contre l'Iran et le Hamas palestinien tout en travaillant à «guérir» une société polarisée.",
-   "points_cles": [
-    "Gadi Eizenkot devient premier ministre",
-    "Benyamin Nétanyahou devient chef de l'opposition",
-    "Vote de confiance à la Knesset",
-    "Eizenkot promet action contre l'Iran et le Hamas",
-    "Engagement à réconcilier la société israélienne"
-   ],
-   "mots_cles": [
-    "Gadi Eizenkot",
-    "Benyamin Nétanyahou",
-    "Knesset",
-    "Iran",
-    "Hamas",
-    "polarisé"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "5de81cba8a20dcbd146b61e9d89b7944",
-   "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-10T20:35",
-   "recap": "La Cour de cassation a annoncé que le procès des assistants parlementaires du Front national, dont Marine Le Pen est concernée, devrait se tenir le 4 mars 2027, à condition qu’aucune question prioritaire de constitutionnalité (QPC) ne soit soumise au Conseil constitutionnel la semaine suivante après l’audience spécifique.",
-   "points_cles": [
-    "Date du procès fixée au 4 mars 2027",
-    "Condition : absence de QPC soumise au Conseil constitutionnel",
-    "Audience spécifique prévue la semaine prochaine",
-    "Marine Le Pen impliquée dans le dossier",
-    "Cour de cassation communique via communiqué"
-   ],
-   "mots_cles": [
-    "Cour de cassation",
-    "procès",
-    "assistants parlementaires",
-    "Front national",
-    "Marine Le Pen"
-   ],
-   "nature": "fait"
-  },
-  {
-   "id": "87c20499aa5224d4d21ed3db1ace4310",
-   "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut incarner « un projet qui porte la liberté comme source émancipatrice »",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
-   "source": "Le Monde",
-   "domaine": "Actualité",
-   "partiel": true,
-   "date": "2026-12-10T20:35",
-   "recap": "David Lisnard, candidat de la Nouvelle Énergie, apparaît sur France 2 pour la présidentielle 2027. Il est invité à l’émission « L’Heure de vérité » où il doit expliquer son projet politique. Les points clés de son programme incluent la suppression de 400 000 postes de fonctionnaires, l’augmentation de l’âge de départ à la retraite et l’abrogation de la carte scolaire. L’émission vise à clarifier ses intentions sur ces réformes controversées. La suite attendue est la présentation détaillée de ses propositions et la réaction du public et des médias.",
-   "points_cles": [
-    "Candidat de la Nouvelle Énergie",
-    "Invité sur France 2",
-    "Programme : suppression de 400 000 postes",
-    "Augmentation de l’âge de départ à la retraite",
-    "Abrogation de la carte scolaire"
-   ],
-   "mots_cles": [
-    "David Lisnard",
-    "Nouvelle Énergie",
-    "France 2",
-    "Réformes publiques",
-    "Présidentielle 2027"
    ],
    "nature": "fait"
   }
